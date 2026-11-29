@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-11-28T13:50+00:00",
-  "total_matches": 232,
-  "new_matches": 39,
+  "generated": "2026-11-29T14:02+00:00",
+  "total_matches": 228,
+  "new_matches": 33,
   "companies": [
    {
     "company": "Fortum",
@@ -67,9 +67,9 @@
    {
     "company": "Stora Enso",
     "ats": "workday",
-    "ok": true,
-    "count": 2,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='storaenso.wd502.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/storaenso/Stora_Enso_site_opportunities/jobs (Caused by ResponseError('too",
     "source": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities",
     "careers_url": "https://www.storaenso.com/en/careers",
     "note": "",
@@ -79,9 +79,9 @@
    {
     "company": "Metsä Group",
     "ats": "workday",
-    "ok": true,
-    "count": 1,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='metsagroup.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/metsagroup/MetsaGroup_Careers/jobs (Caused by ResponseError('too many 429",
     "source": "https://metsagroup.wd103.myworkdayjobs.com/en-US/MetsaGroup_Careers",
     "careers_url": "https://metsagroup.com/careers/work-with-us/open-jobs",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -211,9 +211,9 @@
    {
     "company": "Nord Pool",
     "ats": "workday",
-    "ok": true,
-    "count": 11,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='hrhub.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/hrhub/Euronext_Career_Page/jobs (Caused by ResponseError('too many 429 error res",
     "source": "https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page",
     "careers_url": "https://www.euronext.com/en/about/careers/nordpool",
     "note": "",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 6,
+    "count": 5,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -812,7 +812,7 @@
     "company": "OMV",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://careers.omv.com",
     "careers_url": "https://careers.omv.com/",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 258,
+    "count": 254,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1970,7 +1970,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-11-25",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308012"
   },
   {
@@ -5432,71 +5432,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "308309",
-   "title": "Commercial Project Manager / Commercial Supervisor",
-   "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Commercial-Project-Manager-Commercial-Supervisor/308309",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As a Commercial Project Manager / Commercial Supervisor, you will play a key role in driving the commercial success of complex EPC and turnkey energy projects throughout their lifecycle. Working closely with Project Managers and cross-functional teams, you will oversee financial performance, risk management…",
-   "responsibilities": [
-    "Drive commercial project management activities across execution and warranty phases, ensuring achievement of project financial and…",
-    "Manage project financials including revenue, costs, profitability, cash flow, receivables, payables, inventory, forecasting, and reporting…",
-    "Collaborate with Project Managers, customers, suppliers, and internal stakeholders to ensure successful project delivery and customer…",
-    "Lead contract, claim, risk, and opportunity management activities while supporting mitigation and optimization strategies."
-   ],
-   "criteria": [
-    "Experience Level",
-    "Bachelor’s degree in Business Administration, Finance, Accounting, or a related field.",
-    "5–8 years of experience in Commercial Project Management, preferably within EPC, turnkey, energy, infrastructure, or industrial projects.",
-    "Strong financial acumen with proven experience in project controlling, budgeting, forecasting, cash flow management, and financial reporting.",
-    "Advanced proficiency in SAP, Microsoft Excel, PowerPoint, and project financial management tools.",
-    "Strong analytical, communication, organizational, and stakeholder management skills, with a proactive and solution-oriented mindset."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "5–8 years",
-   "languages": [],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "energy transition",
-    "decarbonization",
-    "stakeholder management",
-    "risk management",
-    "optimization",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 87,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: senior ✓",
-    "Professional skills 7/54: energy transition, decarbonization, stakeholder management, risk management, optimization, energy, electricity",
-    "Personal skills 1/10: communication",
-    "CV text similarity 41%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-27",
-   "is_new": true,
-   "key": "avature:Siemens Energy:308309"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "308046",
    "title": "Commercial Project Manager / Gestionnaire de projets commerciaux",
    "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Commercial-Project-Manager-Gestionnaire-de-projets-commerciaux/308046",
@@ -6512,7 +6447,7 @@
    ],
    "deadline_source": "text",
    "first_seen": "2026-11-25",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:304486"
   },
   {
@@ -6575,7 +6510,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-11-25",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:Neste:1453337000"
   },
   {
@@ -6783,7 +6718,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-11-25",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:295081"
   },
   {
@@ -7114,70 +7049,6 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "greenhouse:EQT Infrastructure:4969805101"
-  },
-  {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1460491433",
-   "title": "Strategy Partner in LC&I Office",
-   "url": "https://careers.nordea.com/job/Helsinki-Strategy-Partner-in-LC&I-Office-00500/1460491433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Helsinki, FI, 00500",
-   "department": "",
-   "posted": "2026-11-25",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2026-12-08",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "We are looking for a new Strategy Partner to play a key role in shaping the future strategic agenda of Large Corporates and Institutions (LC&I) by driving development of strategic direction and implementation. This is an opportunity to grow and work closely with the Business Area Leadership Team.",
-   "responsibilities": [
-    "Strategic Analysis & Planning: Support the development of LC&I’s long-term strategy by analysing market, customer and competitor trends…",
-    "Head of LC&I and the LC&I Leadership Team",
-    "Work Across the Organisation: Collaborate with product, segment, country and functional teams to structure and align strategic priorities",
-    "Strategic Initiatives: Contribute to the design, scoping, and follow-up of high-impact strategic initiatives, supporting senior leaders in…"
-   ],
-   "criteria": [
-    "This is the right role for you if you are driven by curiosity, problem solving, and making an impact.",
-    "You enjoy working in fast-paced, unstructured environments and are motivated by turning complex analysis into clear insights and actions.",
-    "Proven track record: Demonstrated capabilities from strategic planning and execution, business development or corporate development roles, ideally with 2-5…",
-    "Problem solving & insight: Proven ability to structure and solve strategic problems, including financial and market analysis, hypothesis-driven problem…",
-    "Experience from Financial Services: Experience from financial services, preferably within investment banking, Markets, large corporate banking, or a similar…",
-    "Leadership & collaboration: Collaborative, proactive, and comfortable working with senior stakeholders in a complex environment, structuring and leading own…"
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "2–5 years",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "business development",
-    "strategy",
-    "market analysis",
-    "english"
-   ],
-   "personal_matched": [
-    "leadership",
-    "strategic thinking",
-    "communication",
-    "presentation skills"
-   ],
-   "score": 83,
-   "reasons": [
-    "Title matches “strategy”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 4/54: business development, strategy, market analysis, english",
-    "Personal skills 4/10: leadership, strategic thinking, communication, presentation skills",
-    "CV text similarity 30%",
-    "Keywords: international",
-    "Location: Helsinki, FI, 00500",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-11-26",
-   "is_new": true,
-   "key": "successfactors:Nordea:1460491433"
   },
   {
    "company": "Siemens Energy",
@@ -8869,6 +8740,73 @@
    "first_seen": "2026-11-26",
    "is_new": true,
    "key": "avature:Siemens Energy:307850"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "301628",
+   "title": "Strategic Buyer (f/m/d)",
+   "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Strategic-Buyer-f-m-d/301628",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-12",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "On a day-to-day basis, you will be responsible for managing the cost-effective supply of materials & services in line with company processes based on customer requirements, while maintaining safety, quality and on-time delivery standards. Internally, you will provide an excellent customer orientated procurement…",
+   "responsibilities": [
+    "Country: Portugal",
+    "State/Province/County: Lisboa",
+    "Country: United Kingdom",
+    "State/Province/County: England"
+   ],
+   "criteria": [
+    "University degree in supply chain, business or a related field",
+    "Long-term relevant professional experience in procurement with engineered products or service provision in a project environment; preferably in international…",
+    "Experience in service or project business and excellent understanding of contract law",
+    "Advanced analytical, negotiation, stakeholder management and communication skills, with excellent English language skills",
+    "Proficiency in Microsoft Office, SAP and analytical tools, with proven success in digital transformation initiatives",
+    "Customer-focused, collaborative and self-motivated working style, with attention to detail, flexibility, prioritization, urgency, problem-solving…"
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English"
+   ],
+   "education": "Degree",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "stakeholder management",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 78,
+   "reasons": [
+    "Title matches “strategic”",
+    "Seniority: not stated",
+    "Professional skills 6/54: energy transition, decarbonization, stakeholder management, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 38%",
+    "Keywords: AI, international, flexibility",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-11-29",
+   "is_new": true,
+   "key": "avature:Siemens Energy:301628"
   },
   {
    "company": "Siemens Energy",
@@ -11778,74 +11716,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "306349",
-   "title": "Head of Gas Turbine Auxiliaries and Controls Engineering - US",
-   "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Head-of-Gas-Turbine-Auxiliaries-and-Controls-Engineering-US/306349",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-11",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "The Systems Engineering Manager leads a multidisciplinary team of engineers responsible for the technical support, design, troubleshooting, and implementation of service solutions for the global gas turbine fleet. This role provides technical leadership across mechanical, controls, instrumentation, and auxiliary…",
-   "responsibilities": [
-    "Lead and develop an international team of systems engineers supporting gas turbine, auxiliary, and control system technologies.",
-    "Provide technical oversight for troubleshooting, root cause investigations, and risk assessments involving operating power plant equipment.",
-    "Drive cross-functional collaboration among mechanical, controls, electrical, commissioning, and field service organizations.",
-    "Oversee Customer Order Engineering (COE) for Auxiliaries scope."
-   ],
-   "criteria": [
-    "Bachelor's degree in Mechanical Engineering, Electrical Engineering, Systems Engineering, or related engineering discipline.",
-    "7+ years experience in power generation, gas turbine systems, controls, instrumentation, auxiliaries, or plant operations.",
-    "Demonstrated leadership experience managing or leading engineering teams or technical organizations.",
-    "Strong communication, organizational, and customer-facing skills and the ability to make sound technical and business decisions in high-pressure situations."
-   ],
-   "nice_to_have": [
-    "Familiarity with T3000/T3K controls and plant control systems preferred"
-   ],
-   "seniority": "executive",
-   "years_experience": "7+ years",
-   "languages": [],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "energy transition",
-    "renewable energy",
-    "decarbonization",
-    "risk management",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 71,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 7/54: energy transition, renewable energy, decarbonization, risk management, energy, gas, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 33%",
-    "Keywords: international",
-    "Location: not stated",
-    "Lower-priority role (“engineering”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:306349"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "307335",
    "title": "Head of PLM Plant Engineering Platforms (f/m/d)",
    "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Head-of-PLM-Plant-Engineering-Platforms-f-m-d/307335",
@@ -13748,76 +13618,6 @@
    "key": "avature:Siemens Energy:304916"
   },
   {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "302719",
-   "title": "Technical Sales Manager - Siemens Energy, Dammam KSA",
-   "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Technical-Sales-Manager-Siemens-Energy-Dammam-KSA/302719",
-   "location": "",
-   "department": "",
-   "posted": "2026-09-06",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As a Technical Sales Manager, you will lead the development of strategic, high-impact proposals for complex high-voltage transmission and GIS solutions that help customers modernize and strengthen critical energy infrastructure. Working closely with sales, engineering, operations, finance, and customers, you will…",
-   "responsibilities": [
-    "Lead the end-to-end bid and proposal process, ensuring the delivery of high-quality, compliant, and competitive technical and commercial…",
-    "Analyze customer requirements and RFPs, developing winning proposal strategies that align customer needs with business objectives.",
-    "Prepare, review, and optimize technical solutions, cost calculations, and commercial proposals for GIS and high-voltage transmission…",
-    "Collaborate across sales, engineering, operations, finance, and legal teams to ensure technically sound and commercially viable submissions."
-   ],
-   "criteria": [
-    "Bachelor's degree in Electrical, Control, Electronics, Mechanical Engineering, or a related technical discipline.",
-    "5+ years of experience in bid management, proposal development, sales engineering, or technical sales, preferably within the energy, power transmission, or…",
-    "Strong technical knowledge of high-voltage transmission systems, substations, power transformers, and Gas Insulated Switchgear (GIS) solutions.",
-    "Proven expertise in end-to-end bid management, technical and commercial offer preparation, proposal strategy development, and contract support.",
-    "Ability to perform market analysis, pricing evaluations, and commercial assessments to develop competitive and profitable proposals.",
-    "Excellent stakeholder management, communication, collaboration, problem-solving, and organizational skills, with professional proficiency in English."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "5+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "energy transition",
-    "decarbonization",
-    "strategy",
-    "stakeholder management",
-    "market analysis",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 62,
-   "reasons": [
-    "Title matches “energy”",
-    "Seniority: senior ✓",
-    "Professional skills 9/54: energy transition, decarbonization, strategy, stakeholder management, market analysis, english, energy, gas",
-    "Personal skills 1/10: communication",
-    "CV text similarity 37%",
-    "Location: not stated",
-    "Lower-priority role (“technical”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:302719"
-  },
-  {
    "company": "Statkraft",
    "ats": "smartrecruiters",
    "job_id": "744000162296454",
@@ -15333,64 +15133,6 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "avature:Siemens Energy:306405"
-  },
-  {
-   "company": "Stora Enso",
-   "ats": "workday",
-   "job_id": "JR113087",
-   "title": "Sales Manager Wood Products, Stora Enso Wood & Energy",
-   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Home-office---United-Kingdom/Sales-Manager-Wood-Products--Stora-Enso-Wood---Energy_JR113087-1",
-   "location": "Home office - United Kingdom",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "2026-12-18",
-   "rating": "B",
-   "segment": "energy_intensive",
-   "segments_secondary": [],
-   "summary": "The position reports to the Sales Operation Lead for the UK. You must be based in the UK where the team work 100% remotely, home based but meet for physical Team meetings monthly.",
-   "responsibilities": [
-    "To promote Stora Enso and increase brand awareness in your region.",
-    "Actively identify and develop sales opportunities across construction, manufacturing, joinery and other relevant timber market sectors…",
-    "Develop and grow sales volumes through both UK landed stock availability and direct sawmill supply.",
-    "Identify, target and secure new customers, while maximising growth opportunities within existing accounts."
-   ],
-   "criteria": [
-    "Proven experience in a sales role within the UK timber or wood products industry.",
-    "Strong knowledge of the UK timber trade, including timber frame and truss manufacturers, timber merchants, and distribution channels.",
-    "Demonstrable experience of selling to timber frame manufacturers, roof truss manufacturers and other timber processing businesses.",
-    "Experience of selling joinery products and/or an understanding of the joinery manufacturing sector.",
-    "A strong technical understanding of timber products, their applications and the UK construction market, including structural and non-structural timber products.",
-    "A proven track record of identifying new business opportunities, winning new customers and growing existing accounts."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "english",
-    "energy"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 47,
-   "reasons": [
-    "Title matches “energy”",
-    "Seniority: not stated",
-    "Professional skills 2/54: english, energy",
-    "Personal skills 1/10: communication",
-    "CV text similarity 17%",
-    "Location: Home office - United Kingdom",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "board",
-   "first_seen": "2026-11-28",
-   "is_new": true,
-   "key": "workday:Stora Enso:JR113087"
   },
   {
    "company": "Siemens Energy",

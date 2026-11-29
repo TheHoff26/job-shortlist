@@ -5,6 +5,7 @@
  "avature:Siemens Energy:300966": "2026-11-11",
  "avature:Siemens Energy:300981": "2026-11-20",
  "avature:Siemens Energy:301112": "2026-11-28",
+ "avature:Siemens Energy:301628": "2026-11-29",
  "avature:Siemens Energy:301630": "2026-11-28",
  "avature:Siemens Energy:301655": "2026-11-11",
  "avature:Siemens Energy:301708": "2026-11-13",
@@ -23,7 +24,6 @@
  "avature:Siemens Energy:302549": "2026-11-11",
  "avature:Siemens Energy:302655": "2026-11-11",
  "avature:Siemens Energy:302700": "2026-11-11",
- "avature:Siemens Energy:302719": "2026-11-11",
  "avature:Siemens Energy:302855": "2026-11-11",
  "avature:Siemens Energy:302881": "2026-11-11",
  "avature:Siemens Energy:302885": "2026-11-11",
@@ -116,7 +116,6 @@
  "avature:Siemens Energy:306200": "2026-11-11",
  "avature:Siemens Energy:306205": "2026-11-11",
  "avature:Siemens Energy:306277": "2026-11-11",
- "avature:Siemens Energy:306349": "2026-11-11",
  "avature:Siemens Energy:306351": "2026-11-11",
  "avature:Siemens Energy:306405": "2026-11-11",
  "avature:Siemens Energy:306414": "2026-11-11",
@@ -183,7 +182,6 @@
  "avature:Siemens Energy:308047": "2026-11-28",
  "avature:Siemens Energy:308059": "2026-11-27",
  "avature:Siemens Energy:308173": "2026-11-28",
- "avature:Siemens Energy:308309": "2026-11-27",
  "greenhouse:EQT Infrastructure:4962404101": "2026-11-10",
  "greenhouse:EQT Infrastructure:4969731101": "2026-11-11",
  "greenhouse:EQT Infrastructure:4969805101": "2026-11-11",
@@ -210,7 +208,6 @@
  "successfactors:Fortum:1377837655": "2026-11-21",
  "successfactors:Neste:1450449500": "2026-11-15",
  "successfactors:Neste:1453337000": "2026-11-25",
- "successfactors:Nordea:1460491433": "2026-11-26",
  "successfactors:OMV:1386412033": "2026-11-27",
  "successfactors:OX2:1376875155": "2026-11-14",
  "successfactors:OX2:1376885755": "2026-11-14",
@@ -229,6 +226,5 @@
  "teamtailor:Ren-Gas:8581956": "2026-11-11",
  "teamtailor:atNorth:8627766": "2026-11-13",
  "teamtailor:atNorth:8640831": "2026-11-02",
- "teamtailor:atNorth:8670021": "2026-11-11",
- "workday:Stora Enso:JR113087": "2026-11-28"
+ "teamtailor:atNorth:8670021": "2026-11-11"
 }
