@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-10T20:26+00:00",
-  "total_matches": 210,
-  "new_matches": 43,
+  "generated": "2026-12-11T21:42+00:00",
+  "total_matches": 212,
+  "new_matches": 45,
   "companies": [
    {
     "company": "Fortum",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 1,
+    "count": 2,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -67,9 +67,9 @@
    {
     "company": "Stora Enso",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='storaenso.wd502.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/storaenso/Stora_Enso_site_opportunities/jobs (Caused by ResponseError('too",
+    "ok": true,
+    "count": 5,
+    "error": "",
     "source": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities",
     "careers_url": "https://www.storaenso.com/en/careers",
     "note": "",
@@ -104,7 +104,7 @@
     "company": "Metso",
     "ats": "successfactors",
     "ok": true,
-    "count": 1,
+    "count": 2,
     "error": "",
     "source": "https://careers.metso.com",
     "careers_url": "https://www.metso.com/careers",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 7,
+    "count": 6,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 7,
+    "count": 6,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -440,7 +440,7 @@
     "company": "Enertrag",
     "ats": "smartrecruiters",
     "ok": true,
-    "count": 6,
+    "count": 7,
     "error": "",
     "source": "ENERTRAG",
     "careers_url": "https://enertrag.com",
@@ -632,8 +632,8 @@
     "company": "Caruna",
     "ats": "teamtailor",
     "ok": true,
-    "count": 1,
-    "error": "",
+    "count": 0,
+    "error": "no matching open positions (or wrong id)",
     "source": "https://minjonoy.teamtailor.com",
     "careers_url": "https://caruna.fi",
     "note": "",
@@ -667,9 +667,9 @@
    {
     "company": "Ardian",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='ardian.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ardian/ArdianCareers/jobs (Caused by ResponseError('too many 429 error respon",
+    "ok": true,
+    "count": 7,
+    "error": "",
     "source": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers",
     "careers_url": "https://www.ardian.com",
     "note": "",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 12,
+    "count": 6,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -812,7 +812,7 @@
     "company": "OMV",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://careers.omv.com",
     "careers_url": "https://careers.omv.com/",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 249,
+    "count": 243,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1617,74 +1617,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "308012",
-   "title": "Vice President Gas Services Sales Distributed Europe & Africa (f/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Vice-President-Gas-Services-Sales-Distributed-Europe-Africa-f-m-d/308012",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-24",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "In this role, you will be responsible for driving sales strategies, enhancing market penetration, and ensuring that Service revenue and growth targets are met across the Europe, Africa and Central Asian markets. This role is pivotal in strengthening our presence and expanding our customer base in a competitive and…",
-   "responsibilities": [
-    "Country: Germany",
-    "State/Province/County: Berlin",
-    "City: Berlin",
-    "Country: Spain"
-   ],
-   "criteria": [
-    "Experience Level",
-    "Bachelor's and master’s degree in engineering or equivalent.",
-    "Extensive experience in the energy industry, with a proven track record of sales leadership roles, preferably related to gas turbines or similar rotating…",
-    "Demonstrated people management experience including experience as manager of managers.",
-    "Strong understanding of the Europe & Africa energy market, regulatory environment, and cultural nuances.",
-    "Demonstrated ability to communicate, present, and influence credibly and effectively at all levels of the organization, especially at executive and C-level."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "Master's (or equivalent)",
-   "skills_matched": [
-    "decarbonization",
-    "strategy",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "coaching",
-    "communication"
-   ],
-   "score": 100,
-   "reasons": [
-    "Title matches “vice president”",
-    "Seniority: executive ✓",
-    "Professional skills 6/54: decarbonization, strategy, english, energy, gas, electricity",
-    "Personal skills 3/10: leadership, coaching, communication",
-    "CV text similarity 27%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-25",
-   "is_new": false,
-   "key": "avature:Siemens Energy:308012"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "302961",
    "title": "R2R FA Team Leader",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/R2R-FA-Team-Leader/302961",
@@ -1955,6 +1887,76 @@
    "key": "avature:Siemens Energy:308146"
   },
   {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309220",
+   "title": "Vice President TI Strategy & Innovation (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Vice-President-TI-Strategy-Innovation-f-m-d/309220",
+   "location": "Germany",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As Vice President Strategy & Innovation for Transformation of Industry (TI), you are a member of the TI Leadership Team and help shape the strategic direction and future of the business as TI is transforming its business model. You lead TI’s Strategy & Innovation agenda and work closely with the Business Units and…",
+   "responsibilities": [
+    "As a member of the TI Leadership Team, shape TI’s overall direction and act as strategic advisor and sparring partner to your fellow LT…",
+    "Drive TI’s strategy agenda and strategic portfolio management, setting priorities and building capabilities required for the transition.",
+    "Partner closely with the Business Units and other functions to co-create strategy, translate it into clear priorities and ensure that…",
+    "Set the direction for innovation, driving TI’s R&D roadmap and leading international teams developing advanced technologies and future…"
+   ],
+   "criteria": [
+    "A Master’s degree or equivalent qualification in Engineering, Business Administration, Economics, Technology Management or a related field.",
+    "Extensive senior leadership experience in strategy and innovation & technology within a global industrial, energy or technology environment.",
+    "A strong track record of translating enterprise strategy into business impact, including portfolio choices, strategic initiatives and investment decisions.",
+    "Experience leading through major transformations.",
+    "Deep understanding of energy and industrial markets, technology trends and the industrial energy transition.",
+    "Proven ability to collaborate across Business Units and functions, balance enterprise and business priorities and align senior stakeholders."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [
+    "English"
+   ],
+   "education": "Master's (or equivalent)",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "electrification",
+    "partnerships",
+    "strategy",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 98,
+   "reasons": [
+    "Title matches “strategy”",
+    "Seniority: executive ✓",
+    "Professional skills 8/54: energy transition, decarbonization, electrification, partnerships, strategy, english, energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 42%",
+    "Keywords: international, electrification",
+    "Location: Germany",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309220"
+  },
+  {
    "company": "Neste",
    "ats": "successfactors",
    "job_id": "1455885800",
@@ -2161,7 +2163,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308714"
   },
   {
@@ -2306,140 +2308,6 @@
    "first_seen": "2026-12-10",
    "is_new": true,
    "key": "avature:Siemens Energy:308965"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "307608",
-   "title": "Head of Finance TI CP MFG - Brazil",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Finance-TI-CP-MFG-Brazil/307608",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Siemens Energy Power and Industrial Applications Ltda.",
-   "responsibilities": [
-    "Direct all plant-level accounting operations, including month-end and year-end closing, general ledger, accounts payable, and accounts…",
-    "Prepare and deliver accurate financial statements, performance reports, ad-hoc analyses, and oversee internal and external audits…",
-    "Lead annual budgeting, periodic forecasting, long-term financial planning, and in-depth financial analysis including variance, cost…",
-    "Provide data-driven insights and strategic recommendations to support operational decision-making, cost reduction initiatives…"
-   ],
-   "criteria": [
-    "Bachelor’s degree in finance, Accounting, or a related field; Master’s degree; or equivalent is an advantage.",
-    "Proven prior experience in finance and accounting, with substantial exposure to manufacturing or plant operations and accountability for senior leadership…",
-    "Proven expertise in financial management, cost accounting, budgeting, financial planning, internal controls, and variance analysis.",
-    "Strong leadership and strategic capabilities, including talent development, cross-functional collaboration, influencing skills, and business acumen.",
-    "Technical proficiency with SAP and other financial systems, with strong analytical, problem-solving, and communication skills to deliver actionable insights…",
-    "Advanced/Fluent English is mandatory."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "Master's (or equivalent)",
-   "skills_matched": [
-    "decarbonization",
-    "electrification",
-    "optimization",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 96,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 6/54: decarbonization, electrification, optimization, english, energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 26%",
-    "Keywords: electrification",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-27",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307608"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "307333",
-   "title": "Head of PLM (f/m/d) - Product Information Management",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-PLM-f-m-d-Product-Information-Management/307333",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-16",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "You collaborate with engineering stakeholders, technical experts, cybersecurity specialists, infrastructure partners, service teams, and external providers to ensure reliable and efficient PLM services. Your day includes reviewing service performance, aligning priorities for projects and platform enhancements…",
-   "responsibilities": [
-    "Country: Romania",
-    "Country: Germany",
-    "State/Province/County: North Rhine Westfalia",
-    "City: Muelheim an der Ruhr"
-   ],
-   "criteria": [
-    "University degree in computer science, business informatics, engineering, or a comparable field",
-    "Extensive professional and leadership experience in IT, digitalization, enterprise applications, and multinational cross-functional environments",
-    "Strong expertise in Product Lifecycle Management and Product Information Management, ideally with Teamcenter, NX, or comparable engineering platforms",
-    "Proven experience in platform ownership, application architecture, lifecycle management, business-critical operations, and management of global projects and…",
-    "Practical knowledge of IT service management, cybersecurity, compliance, business continuity, resilience, and enterprise infrastructure environments",
-    "Strong stakeholder management, communication, and decision-making skills, combined with an outcome-oriented mindset and willingness to travel internationally"
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "Degree",
-   "skills_matched": [
-    "decarbonization",
-    "electrification",
-    "stakeholder management",
-    "risk management",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 96,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 6/54: decarbonization, electrification, stakeholder management, risk management, energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 29%",
-    "Keywords: electrification",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-17",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307333"
   },
   {
    "company": "Siemens Energy",
@@ -2850,6 +2718,71 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "309072",
+   "title": "Head of Production Planning and Control (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Production-Planning-and-Control-f-m-d/309072",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "In our Business Functions we enable our organization to reach their targets by providing best-in class services and solutions in the areas of IT, HR, Finance, Real Estate, Strategy & Technology and more.",
+   "responsibilities": [
+    "Management of production planning and scheduling activities to ensure timely execution of Large Steam and Syncon orders",
+    "Coordination of customer projects, load planning, and manufacturing operations to align production schedules with workshop capabilities",
+    "Optimization of SAP PP and related ERP systems for material requirements planning (MRP), production scheduling, and order tracking",
+    "Leadership and development of a growing Production Control team of approximately 25 employees during a critical ramp-up phase"
+   ],
+   "criteria": [
+    "Bachelor's or Master's degree in Industrial Engineering, Mechanical Engineering, Business Administration with a focus on Operations, or a related technical…",
+    "Extensive professional experience in production planning, production control, or scheduling, ideally within heavy manufacturing or the energy sector",
+    "Several years of proven leadership experience in operational production environments, ideally including critical ramp-up or change management phases",
+    "Expert knowledge of production planning and control, advanced production scheduling, capacity planning, material requirements planning (MRP), and ERP systems…",
+    "Strong capabilities in team leadership, stakeholder communication, cross-functional collaboration, data-driven decision-making, and KPI tracking",
+    "Knowledge of Lean Manufacturing and continuous improvement principles, and ideally certification with APICS CPIM or CSCP"
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [],
+   "education": "Master's",
+   "skills_matched": [
+    "decarbonization",
+    "strategy",
+    "optimization",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 95,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 6/54: decarbonization, strategy, optimization, energy, gas, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 24%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309072"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "308429",
    "title": "Head of Service & Resource Planning",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Service-Resource-Planning/308429",
@@ -2908,7 +2841,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308429"
   },
   {
@@ -2976,6 +2909,78 @@
    "first_seen": "2026-12-03",
    "is_new": false,
    "key": "avature:Siemens Energy:306156"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "308531",
+   "title": "Commodity Manager (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commodity-Manager-f-m-d/308531",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Commodity Manager (f/m/d), you will become part of our global team and play a key role in shaping and optimizing the supply chain for turbine blades and vanes. In this challenging position, you will be responsible for developing and implementing procurement strategies, managing supplier relationships, and…",
+   "responsibilities": [
+    "Supplier relationship management, contract management, and development of long-term supplier partnerships, including commercial issue…",
+    "Leadership of contract lifecycle management for key suppliers, including contract drafting, negotiation, finalization, compliance…",
+    "Development and execution of strategic sourcing activities, including supplier selection, total cost analyses, business case preparation…",
+    "Development, implementation, and continuous enhancement of commodity strategies for turbine castings in alignment with financial…"
+   ],
+   "criteria": [
+    "University degree in Business Administration, Engineering, or a comparable field",
+    "Several years of professional experience in procurement, commercial management, or supplier relationship management within an advanced manufacturing environment",
+    "Expertise in contract drafting, review, negotiation, administration, and management of complex commercial agreements",
+    "Strong analytical capabilities, strategic and results-oriented thinking, as well as a high level of accountability and initiative",
+    "Business-fluent English language skills; German language proficiency considered an advantage",
+    "Willingness to undertake domestic and international business travel of approximately 20%"
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English",
+    "German (plus)"
+   ],
+   "education": "Degree",
+   "skills_matched": [
+    "decarbonization",
+    "partnerships",
+    "optimization",
+    "German",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication",
+    "initiative"
+   ],
+   "score": 94,
+   "reasons": [
+    "Title matches “commodity”",
+    "Seniority: not stated",
+    "Professional skills 8/54: decarbonization, partnerships, optimization, German, english, energy, gas, electricity",
+    "Personal skills 3/10: leadership, communication, initiative",
+    "CV text similarity 38%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:308531"
   },
   {
    "company": "Siemens Energy",
@@ -3114,7 +3119,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:306699"
   },
   {
@@ -3312,6 +3317,71 @@
    "first_seen": "2026-12-08",
    "is_new": true,
    "key": "avature:Siemens Energy:308812"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "308860",
+   "title": "Head of Aftermarket Sales & Account Management",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Aftermarket-Sales-Account-Management/308860",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As Head of Aftermarket Sales & Account Management for Wind Power in North America, you will champion the aftermarket business and lead the teams responsible for account management and parts sales.",
+   "responsibilities": [
+    "Lead the Account Management and Parts Sales teams to deliver excellent customer service, strengthen customer relationships, and…",
+    "Lead cross-functional proposal teams to improve the responsiveness, competitiveness, and overall quality of aftermarket bids and proposals.",
+    "Work closely with Operations and Supply Chain colleagues to improve parts and service lead times, strengthen execution, and enhance the…",
+    "Establish clear team priorities and performance expectations, monitor commercial and customer outcomes, and drive accountability for…"
+   ],
+   "criteria": [
+    "Bachelor’s degree in business, engineering, or a related field, or equivalent relevant experience.",
+    "Significant progressive experience in aftermarket sales, account management, parts sales, service, or commercial leadership — ideally within a complex…",
+    "Demonstrated ability to lead customer-facing teams, build trusted senior-level customer relationships, and improve customer satisfaction and commercial…",
+    "Strong commercial and business acumen, including experience developing profitable growth, managing proposals, and working across pricing, margin, and…",
+    "Proven ability to lead cross-functional teams and influence stakeholders across Sales, Operations, Supply Chain, and other functions to improve responsiveness…",
+    "Excellent communication, leadership, and negotiation skills, with the ability to balance customer priorities, team development, and business results…"
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [],
+   "education": "Bachelor's (or equivalent)",
+   "skills_matched": [
+    "energy transition",
+    "wind",
+    "decarbonization",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 90,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 5/54: energy transition, wind, decarbonization, energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 22%",
+    "Keywords: AI, artificial intelligence",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:308860"
   },
   {
    "company": "Siemens Energy",
@@ -3707,7 +3777,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308815"
   },
   {
@@ -3847,7 +3917,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308431"
   },
   {
@@ -4184,6 +4254,72 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "306498",
+   "title": "Client Manager – Power Generation Services",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Client-Manager-Power-Generation-Services/306498",
+   "location": "",
+   "department": "",
+   "posted": "2026-11-05",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Client Manager - Power Generation Service, you will serve as the primary commercial partner for power generation and data center customers operating Omterra gas turbines. You will build strategic relationships, identify service growth opportunities, and help customers achieve their operational, reliability, and…",
+   "responsibilities": [
+    "Country: United States",
+    "State/Province/County: Florida",
+    "City: Orlando",
+    "Develop and execute territory growth strategies, managing sales pipelines, forecasting, and customer opportunity development."
+   ],
+   "criteria": [
+    "Bachelor’s degree in Engineering, Business, or a related field.",
+    "7 or more years of experience in technical sales, account management, project management, or business development within power generation, energy services…",
+    "Knowledge of long-term service agreements, maintenance strategies, outages, repairs, upgrades, and parts management.",
+    "Proven success growing strategic accounts, managing complex sales cycles, and building executive-level customer relationships.",
+    "Strong collaboration, communication, negotiation, and influencing skills within a matrixed organization.",
+    "Ability to travel up to 50% within the United States with some occasional international travel."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "decarbonization",
+    "data center",
+    "business development",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 87,
+   "reasons": [
+    "Title matches “power”",
+    "Seniority: not stated",
+    "Professional skills 6/54: decarbonization, data center, business development, energy, gas, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 32%",
+    "Keywords: international, data center",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "key": "avature:Siemens Energy:306498"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "306431",
    "title": "Commodity Manager",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commodity-Manager/306431",
@@ -4243,6 +4379,78 @@
    "first_seen": "2026-12-03",
    "is_new": false,
    "key": "avature:Siemens Energy:306431"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "304172",
+   "title": "Global Strategy Manager Maritime – Naval Market (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Global-Strategy-Manager-Maritime-Naval-Market-f-m-d/304172",
+   "location": "",
+   "department": "",
+   "posted": "2026-11-20",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Electrification - Automation - Digitalization",
+   "responsibilities": [
+    "Country: Germany",
+    "State/Province/County: Hamburg",
+    "City: Hamburg",
+    "Develop the global strategy for the Naval market together with the Maritime business leadership, and define clear, actionable measures &…"
+   ],
+   "criteria": [
+    "Master’s degree or equivalent experience in Engineering, and / or economics or MBA required",
+    "Fluent German and effective English language and communication skills to position ideas and deliver key messages to all leadership levels and to customers and…",
+    "Necessarily multiple years of prior working experience in strategy consulting and / or in-house strategy teams with a focus on strategy implementation and…",
+    "Prior experience in the Maritime industry, ideally with a focus on the Naval / Defense market, with understanding of the market mechanics, customer and…",
+    "Strong analytical skills as well as proficiency in MS Office, incl. constructing and delivering executive presentations with multi-layered content; Experience…",
+    "Self-driven, with hands-on experience in interacting with and leading international teams in complex interdisciplinary projects"
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "education": "Master's (or equivalent)",
+   "skills_matched": [
+    "energy transition",
+    "electrification",
+    "partnerships",
+    "strategy",
+    "German",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 87,
+   "reasons": [
+    "Title matches “strategy”",
+    "Seniority: not stated",
+    "Professional skills 9/54: energy transition, electrification, partnerships, strategy, German, english, energy, gas",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 41%",
+    "Keywords: international, electrification",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:304172"
   },
   {
    "company": "Siemens Energy",
@@ -4307,7 +4515,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308427"
   },
   {
@@ -4370,7 +4578,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308428"
   },
   {
@@ -4899,72 +5107,6 @@
    "first_seen": "2026-12-08",
    "is_new": true,
    "key": "avature:Siemens Energy:302885"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "306498",
-   "title": "Client Manager – Power Generation Services",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Client-Manager-Power-Generation-Services/306498",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-05",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As a Client Manager, you will serve as the primary commercial partner for power generation and data center customers operating Omterra gas turbines. You will build strategic relationships, identify service growth opportunities, and help customers achieve their operational, reliability, and long-term business…",
-   "responsibilities": [
-    "Country: United States",
-    "State/Province/County: Florida",
-    "City: Orlando",
-    "Develop and execute territory growth strategies, managing sales pipelines, forecasting, and customer opportunity development."
-   ],
-   "criteria": [
-    "Bachelor’s degree in Engineering, Business, or a related field.",
-    "7 or more years of experience in technical sales, account management, project management, or business development within power generation, energy services…",
-    "Knowledge of long-term service agreements, maintenance strategies, outages, repairs, upgrades, and parts management.",
-    "Proven success growing strategic accounts, managing complex sales cycles, and building executive-level customer relationships.",
-    "Strong collaboration, communication, negotiation, and influencing skills within a matrixed organization.",
-    "Ability to travel up to 50% within the United States."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "decarbonization",
-    "data center",
-    "business development",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 86,
-   "reasons": [
-    "Title matches “power”",
-    "Seniority: not stated",
-    "Professional skills 6/54: decarbonization, data center, business development, energy, gas, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 31%",
-    "Keywords: data center",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-09",
-   "is_new": true,
-   "key": "avature:Siemens Energy:306498"
   },
   {
    "company": "Siemens Energy",
@@ -5577,70 +5719,6 @@
    "key": "teamtailor:Flower:8569556"
   },
   {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1436563333",
-   "title": "Stability & Resilience Transformation, Lead Project Leader",
-   "url": "https://careers.nordea.com/job/Helsinki-Stability-&-Resilience-Transformation%2C-Lead-Project-Leader-00500/1436563333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Helsinki, FI, 00500",
-   "department": "",
-   "posted": "2026-12-09",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2027-01-05",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "Welcome to Group Technology, where we pride ourselves on engineering solutions and direct Nordea’s transformation by providing a holistic technological view and structured understanding of the bank, and its surrounding environment to enable the Customer Vision and the Business Strategy.",
-   "responsibilities": [
-    "Lead selected operational stability and resilience projects and initiatives from planning through execution and implementation, in…",
-    "Support the Programme Manager in maintaining a consolidated view of programme initiatives, including objectives, ownership, milestones…",
-    "Translate programme objectives and priorities into clear project plans, milestones, deliverables and measurable success criteria.",
-    "Coordinate delivery of assigned initiatives focused on incident prevention, monitoring and observability, problem management, service…"
-   ],
-   "criteria": [
-    "This is the right role for you if: you are a delivery-oriented leader who can combine hands-on project execution with disciplined programme management support.",
-    "You create structure and momentum in a complex environment, work effectively under the direction of an appointed Programme Manager, and take ownership of…",
-    "You communicate clearly with senior stakeholders, coordinate across organisational boundaries and turn programme priorities into practical delivery outcomes.",
-    "Proven track record of leading complex technology projects and strategic initiatives in large organisations.",
-    "Experience supporting multi-workstream programmes through integrated planning, governance coordination, reporting, RAID management, action tracking and…",
-    "Strong experience in operational stability, service reliability, operational resilience or enterprise technology transformation."
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "",
-   "skills_matched": [
-    "strategy",
-    "stakeholder management",
-    "english"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication",
-    "presentation skills",
-    "initiative"
-   ],
-   "score": 84,
-   "reasons": [
-    "Title matches “Leader”",
-    "Seniority: lead ✓",
-    "Professional skills 3/54: strategy, stakeholder management, english",
-    "Personal skills 4/10: leadership, communication, presentation skills, initiative",
-    "CV text similarity 18%",
-    "Location: Helsinki, FI, 00500",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-09",
-   "is_new": true,
-   "key": "successfactors:Nordea:1436563333"
-  },
-  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "303048",
@@ -5834,71 +5912,69 @@
    "key": "avature:Siemens Energy:304227"
   },
   {
-   "company": "EQT Infrastructure",
-   "ats": "greenhouse",
-   "job_id": "4969731101",
-   "title": "Team Lead – Evergreen Product Management, Private Capital",
-   "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969731101",
-   "location": "London, England, United Kingdom",
-   "department": "GWS Product Management (Cost Center)",
-   "posted": "2026-09-07",
+   "company": "Wärtsilä",
+   "ats": "successfactors",
+   "job_id": "1465458133",
+   "title": "Development Practices Lead",
+   "url": "https://careers.wartsila.com/job/Helsinki-Development-Practices-Lead-00180/1465458133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Helsinki, FI, 00180",
+   "department": "",
+   "posted": "2026-12-11",
    "workplace": "",
    "employment_type": "",
    "salary": "",
    "deadline": "",
-   "rating": "A",
-   "segment": "pe",
+   "rating": "B",
+   "segment": "oem",
    "segments_secondary": [
-    "portfolio"
+    "energy_services"
    ],
-   "summary": "As Team Lead for Private Capital Evergreen Product Management, you will set the strategic direction for a global team while remaining hands-on in shaping product narratives and fundraising deliverables that resonate with investors and distributors worldwide. You will be the senior point of accountability for private…",
+   "summary": "As a Development Practices Lead your work will include developing and improving common practices for IT-enabled business change, providing practical guidance and training, and facilitating our Community of Practice. The tasks can also be adjusted based on your individual skills and interests.",
    "responsibilities": [
-    "Lead, mentor and develop the global Private Capital EPM team, establishing clear direction, quality standards and a culture of…",
-    "Own product positioning for EQT's private capital evergreen offerings, ensuring a differentiated, consistent narrative across regions and…",
-    "Oversee core fundraising assets and product lifecycle deliverables, ensuring all materials are accurate, compelling and ready for external…",
-    "Lead EPM's contribution to investor diligence, complex product-related RFI responses, distributor onboarding and selected client…"
+    "Develop and maintain practical guidance, templates and trainings for defining, documenting and managing requirements for IT enabled…",
+    "Drive continuous improvement of development practices and processes.",
+    "Provide hands-on support to initiatives when requested, helping teams to apply practices to their context.",
+    "Support our platform teams in improving their development practices and processes."
    ],
    "criteria": [
-    "You are a thoughtful, commercially minded leader with deep private markets knowledge (ideally within private equity) and a genuine commitment to developing…",
-    "You bring both the strategic perspective to set direction and the hands-on rigour to deliver consistently at a high level.",
-    "Significant experience in private markets product management, with a strong understanding of private equitycapital products, fundraising processes and investor…",
-    "Proven experience in a senior product management role, with demonstrated ability to own complex deliverables end-to-end.",
-    "Experience leading and developing a team, with the ability to set clear priorities, foster collaboration and hold high standards.",
-    "Strong commercial judgement and the ability to translate complex information into clear, compelling product narratives for diverse audiences."
+    "You’ll be working as a part of an energetic Enterprise Architecture team with diverse expertise.",
+    "You will not be working on this alone, collaboration with both business and IT colleagues is a key enabler for success, supported by an open Community of…",
+    "Provide hands-on support to initiatives when requested, helping teams to apply practices to their context.",
+    "5+ years of experience in developing requirement management practices in both agile and waterfall models and across multiple platforms",
+    "Bachelor’s or Master’s degree in Computer Science, Information Technology, Software Engineering, or a related field.",
+    "Experience in developing practices in a wide, global IT landscape where over 1000 professionals work"
    ],
-   "nice_to_have": [
-    "Familiarity with evergreen or semi-liquid fund structures and their specific fundraising and distribution dynamics.",
-    "Private wealth experience.",
-    "Experience working across multiple geographies or within a global organisation."
-   ],
+   "nice_to_have": [],
    "seniority": "lead",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
+   "years_experience": "5+ years",
+   "languages": [
+    "English"
+   ],
+   "education": "Master's",
    "skills_matched": [
-    "partnerships",
-    "strategy",
-    "optimisation"
+    "decarbonisation",
+    "stakeholder engagement",
+    "english",
+    "energy"
    ],
    "personal_matched": [
-    "leadership",
     "communication",
-    "entrepreneurial"
+    "initiative"
    ],
-   "score": 83,
+   "score": 84,
    "reasons": [
-    "Title matches “management”",
+    "Title matches “development”",
     "Seniority: lead ✓",
-    "Professional skills 3/54: partnerships, strategy, optimisation",
-    "Personal skills 3/10: leadership, communication, entrepreneurial",
-    "CV text similarity 18%",
-    "Location: London, England, United Kingdom",
-    "Company rated A: +6"
+    "Professional skills 4/54: decarbonisation, stakeholder engagement, english, energy",
+    "Personal skills 2/10: communication, initiative",
+    "CV text similarity 27%",
+    "Location: Helsinki, FI, 00180",
+    "Company rated B: +3"
    ],
    "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "greenhouse:EQT Infrastructure:4969731101"
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "successfactors:Wärtsilä:1465458133"
   },
   {
    "company": "EQT Infrastructure",
@@ -5966,6 +6042,73 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "greenhouse:EQT Infrastructure:4969805101"
+  },
+  {
+   "company": "EQT Infrastructure",
+   "ats": "greenhouse",
+   "job_id": "4969731101",
+   "title": "Team Lead – Evergreen Product Management, Private Capital",
+   "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969731101",
+   "location": "London, England, United Kingdom",
+   "department": "GWS Product Management (Cost Center)",
+   "posted": "2026-09-07",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [
+    "portfolio"
+   ],
+   "summary": "As Team Lead for Private Capital Evergreen Product Management, you will set the strategic direction for a global team while remaining hands-on in shaping product narratives and fundraising deliverables that resonate with investors and distributors worldwide. You will be the senior point of accountability for private…",
+   "responsibilities": [
+    "Lead, mentor and develop the global Private Capital EPM team, establishing clear direction, quality standards and a culture of…",
+    "Own product positioning for EQT's private capital evergreen offerings, ensuring a differentiated, consistent narrative across regions and…",
+    "Oversee core fundraising assets and product lifecycle deliverables, ensuring all materials are accurate, compelling and ready for external…",
+    "Lead EPM's contribution to investor diligence, complex product-related RFI responses, distributor onboarding and selected client…"
+   ],
+   "criteria": [
+    "You are a thoughtful, commercially minded leader with deep private markets knowledge (ideally within private equity) and a genuine commitment to developing…",
+    "You bring both the strategic perspective to set direction and the hands-on rigour to deliver consistently at a high level.",
+    "Significant experience in private markets product management, with a strong understanding of private equitycapital products, fundraising processes and investor…",
+    "Proven experience in a senior product management role, with demonstrated ability to own complex deliverables end-to-end.",
+    "Experience leading and developing a team, with the ability to set clear priorities, foster collaboration and hold high standards.",
+    "Strong commercial judgement and the ability to translate complex information into clear, compelling product narratives for diverse audiences."
+   ],
+   "nice_to_have": [
+    "Familiarity with evergreen or semi-liquid fund structures and their specific fundraising and distribution dynamics.",
+    "Private wealth experience.",
+    "Experience working across multiple geographies or within a global organisation."
+   ],
+   "seniority": "lead",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "partnerships",
+    "strategy",
+    "optimisation"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication",
+    "entrepreneurial"
+   ],
+   "score": 83,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: lead ✓",
+    "Professional skills 3/54: partnerships, strategy, optimisation",
+    "Personal skills 3/10: leadership, communication, entrepreneurial",
+    "CV text similarity 18%",
+    "Location: London, England, United Kingdom",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-11-11",
+   "is_new": false,
+   "key": "greenhouse:EQT Infrastructure:4969731101"
   },
   {
    "company": "Neste",
@@ -6366,8 +6509,8 @@
    "ats": "successfactors",
    "job_id": "1465098233",
    "title": "Strategic Business Risk Manager to TM Risk Management (permanent position)",
-   "url": "https://careers.nordea.com/job/Stockholm-Strategic-Business-Risk-Manager-to-TM-Risk-Management-%28permanent-position%29-111-46/1465098233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Stockholm, SE, 111 46",
+   "url": "https://careers.nordea.com/job/Helsinki-Strategic-Business-Risk-Manager-to-TM-Risk-Management-%28permanent-position%29-00500/1465098233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Helsinki, FI, 00500",
    "department": "",
    "posted": "2026-12-10",
    "workplace": "",
@@ -6416,7 +6559,7 @@
     "Professional skills 4/54: business development, strategy, risk management, english",
     "Personal skills 2/10: strategic thinking, communication",
     "CV text similarity 20%",
-    "Location: Stockholm, SE, 111 46",
+    "Location: Helsinki, FI, 00500",
     "Company rated A: +6"
    ],
    "deadline_source": "text",
@@ -6747,6 +6890,78 @@
    "first_seen": "2026-11-28",
    "is_new": false,
    "key": "smartrecruiters:Statkraft:744000164076050"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309148",
+   "title": "Head of Digital Finance Integration & Enablement",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Digital-Finance-Integration-Enablement/309148",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As Head of Digital Finance Integration & Enablement (m/f/d), you lead the business-facing front door of Digital Finance for FIN GS. Your team is the first point of contact for the finance organization: it analyses end-to-end processes, turns demand into one prioritized portfolio and enables units to build digital and…",
+   "responsibilities": [
+    "Country: Portugal",
+    "State/Province/County: Lisboa",
+    "City: Amadora",
+    "Country: Romania"
+   ],
+   "criteria": [
+    "A university degree in Business Administration, Finance, (Business) Information Systems, Industrial Engineering or a comparable field",
+    "Longstanding professional experience in Finance, Finance Transformation or Digital Finance, with a solid understanding of finance processes and organizations",
+    "Extensive leadership experience, ideally with international and interdisciplinary teams, and a proven track record in building up new teams",
+    "Proven experience in strategy, portfolio and demand management, governance or process transformation, combined with a strong interest in AI, automation and…",
+    "Excellent stakeholder management and communication skills, with the ability to convince senior management and inspire people across the organization.",
+    "A strategic yet pragmatic mindset that balances speed with control, the ability to structure complex topics clearly, and a coaching approach that develops…"
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [
+    "English",
+    "German (plus)"
+   ],
+   "education": "Degree",
+   "skills_matched": [
+    "strategy",
+    "stakeholder management",
+    "German",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "coaching",
+    "communication"
+   ],
+   "score": 81,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 7/54: strategy, stakeholder management, German, english, energy, gas, electricity",
+    "Personal skills 3/10: leadership, coaching, communication",
+    "CV text similarity 29%",
+    "Keywords: AI, international",
+    "Location: not stated",
+    "Lower-priority role (“digital”): −25",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309148"
   },
   {
    "company": "Siemens Energy",
@@ -7645,6 +7860,63 @@
    "key": "avature:Siemens Energy:305701"
   },
   {
+   "company": "Stora Enso",
+   "ats": "workday",
+   "job_id": "JR113215",
+   "title": "Sales Director",
+   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Helsinki/Sales-Director_JR113215-1",
+   "location": "Helsinki",
+   "department": "",
+   "posted": "2026-12-07",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-04",
+   "rating": "B",
+   "segment": "energy_intensive",
+   "segments_secondary": [],
+   "summary": "You will take commercial ownership of a portfolio of international accounts. The role combines two complementary responsibilities:",
+   "responsibilities": [
+    "maintaining and growing existing pulp business",
+    "developing new customers and applications, particularly in electrotechnical and filtration segments.",
+    "developing international customer relationships and pursuing new business",
+    "preparing and negotiating annual and longer-term customer agreements"
+   ],
+   "criteria": [
+    "You may currently work as a Key Account Manager, Senior Sales Manager, Business Development Manager or in a comparable commercial role.",
+    "This could be a natural next step if you are ready for a broader international mandate."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "electrification",
+    "business development",
+    "strategy",
+    "english"
+   ],
+   "personal_matched": [
+    "leadership"
+   ],
+   "score": 78,
+   "reasons": [
+    "Title matches “director”",
+    "Seniority: executive ✓",
+    "Professional skills 4/54: electrification, business development, strategy, english",
+    "Personal skills 1/10: leadership",
+    "CV text similarity 31%",
+    "Keywords: international, electrification",
+    "Location: Helsinki",
+    "Company rated B: +3"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "workday:Stora Enso:JR113215"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "307402",
@@ -8101,73 +8373,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "307926",
-   "title": "Intellectual Property Strategy & Innovation Manager (f/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Intellectual-Property-Strategy-Innovation-Manager-f-m-d/307926",
-   "location": "",
-   "department": "",
-   "posted": "2026-12-03",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As an Intellectual Property Strategy & Innovation Manager (f/m/d), you will play a pivotal role in ensuring business continuity within Grid Technologies Product Management. A typical day involves driving strategic decision-making and managing the end-to-end innovation process for Product Lifecycle Management Solutions…",
-   "responsibilities": [
-    "Country: Germany",
-    "State/Province/County: Berlin",
-    "City: Berlin",
-    "State/Province/County: North Rhine Westfalia"
-   ],
-   "criteria": [
-    "Master’s or Bachelor’s degree in Mechanical Engineering, Industrial Engineering, Electrical Engineering or equivalent technical qualification",
-    "Longterm experience in Intellectual Property (IP) management, patent strategy, or technology innovation within a global engineering environment",
-    "Demonstrated experience in HV Solutions (HVDC, FACTS)",
-    "Strong skills in Intellectual Property Strategy, including patent portfolio management and IP risk assessment",
-    "Proven ability in innovation and ideation management, including workshop moderation and technology scouting",
-    "Excellent collaboration, communication, and stakeholder management skills, with experience in cross-functional environments, technical communication, and the…"
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "Master's (or equivalent)",
-   "skills_matched": [
-    "energy transition",
-    "decarbonization",
-    "strategy",
-    "stakeholder management",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 76,
-   "reasons": [
-    "Title matches “strategy”",
-    "Seniority: not stated",
-    "Professional skills 7/54: energy transition, decarbonization, strategy, stakeholder management, english, energy, electricity",
-    "Personal skills 1/10: communication",
-    "CV text similarity 30%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307926"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "306912",
    "title": "Order Management Professional",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Order-Management-Professional/306912",
@@ -8491,6 +8696,70 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "304062",
+   "title": "Strategic Consultant & Project Implentation",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Strategic-Consultant-Project-Implentation/304062",
+   "location": "",
+   "department": "",
+   "posted": "2026-09-23",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Business Development Strategy & Planning Specialist at Omterra, you will play a crucial role in identifying, evaluating, and negotiating new sales and marketing growth opportunities across various strategic areas. Your work will encompass commercial and pricing strategy, sales channel strategy, and new product…",
+   "responsibilities": [
+    "Negotiate strategic partnerships, including financial arrangements, customer sharing, and intellectual property rights.",
+    "Lead strategic business projects across Supply Chain, Logistics, Procurement and Manufacturing from initiation through to successful…",
+    "Identify and manage project risks, issues, and dependencies while implementing effective mitigation strategies.",
+    "Drive continuous improvement by promoting project management best practices and contributing to the development of project delivery…"
+   ],
+   "criteria": [
+    "A degree in Business Administration, Marketing, or a related field, or equivalent professional experience.",
+    "Strong analytical skills with the ability to evaluate market trends and identify growth opportunities.",
+    "Excellent negotiation and communication skills, with the ability to build relationships with internal and external stakeholders.",
+    "A proactive and strategic mindset, with the ability to think critically and creatively."
+   ],
+   "nice_to_have": [
+    "Experience in project management and integrating new business ideas or acquisitions is a plus."
+   ],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "Degree (or equivalent)",
+   "skills_matched": [
+    "business development",
+    "partnerships",
+    "strategy",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 76,
+   "reasons": [
+    "Title matches “strategic”",
+    "Seniority: not stated",
+    "Professional skills 6/54: business development, partnerships, strategy, energy, gas, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 43%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:304062"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "307199",
    "title": "Tender Management Professional",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Tender-Management-Professional/307199",
@@ -8544,7 +8813,7 @@
     "Seniority: not stated",
     "Professional skills 4/54: business development, energy, gas, electricity",
     "Personal skills 2/10: communication, presentation skills",
-    "CV text similarity 28%",
+    "CV text similarity 29%",
     "Location: not stated",
     "Company rated A: +6"
    ],
@@ -9020,76 +9289,6 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "avature:Siemens Energy:305368"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "306803",
-   "title": "Project Procurement Manager (m/f/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Procurement-Manager-m-f-d/306803",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Electrification - Automation - Digitalization",
-   "responsibilities": [
-    "Act as the single point of contact for Procurement within assigned projects, representing procurement topics throughout project execution.",
-    "Develop, monitor and report the Project Procurement Plan, ensuring procurement activities are aligned with key project milestones.",
-    "Coordinate closely with Commodity Managers and other Procurement functions to ensure timely and effective execution of sourcing activities.",
-    "Identify and manage procurement-related risks and opportunities, supporting the project team in developing appropriate measures."
-   ],
-   "criteria": [
-    "A Bachelor’s or Master’s degree in Business Administration, Engineering or a related field.",
-    "At least 3 years of experience in Procurement and/or Project Management.",
-    "Fluency in German and English.",
-    "Strong project management, planning and prioritization skills, with basic knowledge of KPIs and reporting.",
-    "A structured, responsible and resilient working style, combined with strong communication and stakeholder management skills.",
-    "Ability to collaborate effectively with stakeholders across different functions and organizational levels."
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "3+ years",
-   "languages": [
-    "German",
-    "English"
-   ],
-   "education": "Master's",
-   "skills_matched": [
-    "electrification",
-    "strategy",
-    "stakeholder management",
-    "commodities",
-    "German",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 75,
-   "reasons": [
-    "Title matches “procurement”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 8/54: electrification, strategy, stakeholder management, commodities, German, english, energy, electricity",
-    "Personal skills 1/10: communication",
-    "CV text similarity 24%",
-    "Keywords: international, electrification",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-27",
-   "is_new": false,
-   "key": "avature:Siemens Energy:306803"
   },
   {
    "company": "Siemens Energy",
@@ -9771,73 +9970,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "307335",
-   "title": "Head of PLM Plant Engineering Platforms (f/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-PLM-Plant-Engineering-Platforms-f-m-d/307335",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-16",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "You collaborate with engineering stakeholders, technical experts, cybersecurity specialists, infrastructure partners, project teams, and service providers to ensure a reliable and future-ready COMOS platform environment. Your day includes reviewing service performance, aligning priorities, addressing operational…",
-   "responsibilities": [
-    "Country: Germany",
-    "State/Province/County: North Rhine Westfalia",
-    "City: Muelheim an der Ruhr",
-    "State/Province/County: Bayern"
-   ],
-   "criteria": [
-    "University degree in computer science, business informatics, engineering, or a comparable field",
-    "Extensive experience in IT, digitalization, enterprise applications, and leadership of multinational cross-functional teams",
-    "Strong expertise in plant engineering and Product Lifecycle Management, ideally with COMOS or comparable enterprise engineering platforms",
-    "Proven experience in platform ownership, application architecture, lifecycle management, business-critical operations, and management of global projects and…",
-    "Practical knowledge of IT service management, cybersecurity, compliance, resilience, and enterprise infrastructure environments",
-    "Strong stakeholder management, communication, and decision-making skills, combined with an outcome-oriented mindset and willingness to travel internationally"
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "Degree",
-   "skills_matched": [
-    "decarbonization",
-    "electrification",
-    "stakeholder management",
-    "risk management",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 71,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 6/54: decarbonization, electrification, stakeholder management, risk management, energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 29%",
-    "Keywords: electrification",
-    "Location: not stated",
-    "Lower-priority role (“engineering”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-17",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307335"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "304173",
    "title": "Project Procurement Buyer",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Procurement-Buyer/304173",
@@ -10116,8 +10248,8 @@
    "summary": "In this finance role, as a Commercial Sales Manager, you will work on interesting and challenging opportunities in a highly motivated, cross functional team. You will be managing all commercial and financial aspects throughout the whole sales and bid process and be responsible to produce complex bids from a commercial…",
    "responsibilities": [
     "Country: United States",
-    "State/Province/County: Florida",
-    "City: Orlando",
+    "State/Province/County: Texas",
+    "City: Houston",
     "State/Province/County: North Carolina"
    ],
    "criteria": [
@@ -10730,71 +10862,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "303319",
-   "title": "Commercial Officer",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Officer/303319",
-   "location": "",
-   "department": "",
-   "posted": "2026-09-09",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Siemens Energy Transformer (Jinan) Co., Ltd",
-   "responsibilities": [
-    "Lead the commercial scope during bidding activities, including contract review, pricing strategy, cost calculations, financing concepts…",
-    "Partner with Sales, Offer teams, factories, delivery teams, customers, and consortium partners to identify commercial risks, develop…",
-    "Drive commercial project execution by managing SAP project setup, financial planning, cost controlling, and project commercial performance…",
-    "Manage change orders, claims, insurance claims, invoicing, revenue recognition, accounts receivable, and cash collection, ensuring clear…"
-   ],
-   "criteria": [
-    "You hold a Bachelor’s degree or above in Finance, Accounting, International Trade, Business Administration, Law, Contract Management, or a related field.",
-    "You bring 2+ years of experience in commercial or finance project management, preferably within large-scale infrastructure, transmission, or engineering…",
-    "You have solid knowledge of project finance, commercial management, cost calculation, revenue recognition (IFRS, CCM), contract management, change management…",
-    "You communicate effectively with diverse stakeholders and are comfortable presenting, negotiating, and building relationships across functions and…",
-    "You have strong written and spoken English skills.",
-    "You have experience managing multiple priorities in a dynamic environment. Domestic and international travel may be required. Knowledge of SAP…"
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "2+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "strategy",
-    "risk management",
-    "hedging",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 67,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 6/54: strategy, risk management, hedging, english, energy, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 31%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-10",
-   "is_new": true,
-   "key": "avature:Siemens Energy:303319"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "307891",
    "title": "Commodity Manager",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commodity-Manager/307891",
@@ -10919,7 +10986,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:305338"
   },
   {
@@ -11501,8 +11568,8 @@
    "ats": "successfactors",
    "job_id": "1465098633",
    "title": "Chief Business Risk Manager to TM Risk Management (permanent position)",
-   "url": "https://careers.nordea.com/job/Stockholm-Chief-Business-Risk-Manager-to-TM-Risk-Management-%28permanent-position%29-111-46/1465098633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Stockholm, SE, 111 46",
+   "url": "https://careers.nordea.com/job/Helsinki-Chief-Business-Risk-Manager-to-TM-Risk-Management-%28permanent-position%29-00500/1465098633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Helsinki, FI, 00500",
    "department": "",
    "posted": "2026-12-10",
    "workplace": "",
@@ -11549,73 +11616,13 @@
     "Professional skills 3/54: strategy, risk management, english",
     "Personal skills 1/10: communication",
     "CV text similarity 16%",
-    "Location: Stockholm, SE, 111 46",
+    "Location: Helsinki, FI, 00500",
     "Company rated A: +6"
    ],
    "deadline_source": "text",
    "first_seen": "2026-12-10",
    "is_new": true,
    "key": "successfactors:Nordea:1465098633"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "306780",
-   "title": "Commercial Officer",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Officer/306780",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-07",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Location: 湖北省武汉市新洲区阳逻经济开发区金阳大道1号 (半年内会搬至武汉光谷）",
-   "responsibilities": [
-    "Co‑leads the project with the Project Manager to achieve targeted financial results while ensuring alignment with Project Management…",
-    "Supports the PM in minimizing non‑conformance costs (NCCs), assesses project risks and opportunities.",
-    "Co‑leads contracts, claims, and change orders negotiation together with the PM.",
-    "Initiates invoicing according to project milestone and contractual terms."
-   ],
-   "criteria": [
-    "Degree in Accounting, Finance, Business administration or an equivalent.",
-    "3 – 5 years of experience of project accounting / project controlling required.",
-    "Advanced knowledge in SAP and MS Office applications (Excel, Power Point), Power BI knowledge would be an advantage.",
-    "Awareness of Commercial and Contractual issues.",
-    "Good communication & interpersonal skills and proactive approach in search of solutions."
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "3–5 years",
-   "languages": [],
-   "education": "Degree",
-   "skills_matched": [
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 65,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 2/54: energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 28%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:306780"
   },
   {
    "company": "Siemens Energy",
@@ -11795,6 +11802,66 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "avature:Siemens Energy:306073"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "306780",
+   "title": "Service Commercial Officer",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Service-Commercial-Officer/306780",
+   "location": "",
+   "department": "",
+   "posted": "2026-11-07",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Location: 湖北省武汉市新洲区阳逻经济开发区金阳大道1号 (半年内会搬至武汉光谷）",
+   "responsibilities": [
+    "Co‑leads the project with the Project Manager to achieve targeted financial results while ensuring alignment with Project Management…",
+    "Supports the PM in minimizing non‑conformance costs (NCCs), assesses project risks and opportunities.",
+    "Co‑leads contracts, claims, and change orders negotiation together with the PM.",
+    "Initiates invoicing according to project milestone and contractual terms."
+   ],
+   "criteria": [
+    "Degree in Accounting, Finance, Business administration or an equivalent.",
+    "3 – 5 years of experience of project accounting / project controlling required.",
+    "Advanced knowledge in SAP and MS Office applications (Excel, Power Point), Power BI knowledge would be an advantage.",
+    "Awareness of Commercial and Contractual issues.",
+    "Good communication & interpersonal skills and proactive approach in search of solutions."
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "3–5 years",
+   "languages": [],
+   "education": "Degree",
+   "skills_matched": [
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 65,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 2/54: energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 28%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-11-11",
+   "is_new": false,
+   "key": "avature:Siemens Energy:306780"
   },
   {
    "company": "Fortum",
@@ -12138,71 +12205,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "307956",
-   "title": "Head of Process Engineering",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Process-Engineering/307956",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-25",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Customer order engineering is responsible for all our customer projects. We are doing electrical, control and mechanical engineering, as well as engineering project management and customer documentation.",
-   "responsibilities": [
-    "You are a strategic manager, with genuine interest in leadership, people development and great communications skills.",
-    "You can build networks & communicate in all directions.",
-    "You welcome new ideas and value positive & diversified thinking. You are BRAVE!",
-    "You treat people with politeness & kindness because you are nice & a good listener!"
-   ],
-   "criteria": [
-    "Lead process engineering (fuel systems, lube oil systems, acoustics etc.) also includes tools & digitalization making sure our deliveries are according to…",
-    "Develop the strategies for process department & align with the overall strategies.",
-    "Set strategies and drive competence development of own employees, global engineering partners and other Omterra locations.",
-    "Improve our processes, way of working & tools to enable a decrease in engineering hours.",
-    "Develop our products & tools in collaboration with our standard department, D&S, to be worldwide market lead.",
-    "Establish data driven engineering information workflow. This means no pdfs and papers and utilization of AI."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "decarbonization",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 63,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 4/54: decarbonization, energy, gas, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 29%",
-    "Keywords: AI",
-    "Location: not stated",
-    "Lower-priority role (“engineering”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-26",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307956"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "306200",
    "title": "Power Plant Control System Administrator",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Power-Plant-Control-System-Administrator/306200",
@@ -12327,6 +12329,68 @@
    "first_seen": "2026-12-05",
    "is_new": false,
    "key": "avature:Siemens Energy:308839"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "308954",
+   "title": "Export Control & Customs Specialist - Order Management",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Export-Control-Customs-Specialist-Order-Management/308954",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As an Export Control & Customs Specialist, you will coordinate export control and customs-related topics within our Converter Factory in Nuremberg. You will ensure that applicable requirements are understood, addressed and consistently considered throughout customer order and project execution.",
+   "responsibilities": [
+    "Act as the central contact and coordinator for export control and customs topics within the Converter Factory and ensure that relevant…",
+    "Clarify complex cases in close cooperation with the relevant specialist functions and support classifications, documentation, process…",
+    "Strengthen knowledge and consistent application through structured guidance, documented processes, knowledge transfer and practical support…",
+    "Take on a complementary assignment tailored to your profile, for example supporting international HVDC and"
+   ],
+   "criteria": [
+    "A degree or equivalent qualification in business administration, engineering, industrial engineering, supply chain management, logistics, foreign trade or a…",
+    "Professional experience or sound knowledge in export control, customs, international trade compliance or a comparable operational compliance environment.",
+    "Experience in order management, project execution, supply chain, logistics, Aftersales or process management is preferred and will help shape your…",
+    "The ability to understand regulatory and operational requirements, assess their impact and translate them into practical solutions for projects and factory…",
+    "A structured and independent working style, strong ownership and the confidence to coordinate complex topics across functions.",
+    "Very good German and English skills are required; SAP and digital process-management experience are beneficial."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "Degree (or equivalent)",
+   "skills_matched": [
+    "energy transition",
+    "German",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [],
+   "score": 62,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: not stated",
+    "Professional skills 5/54: energy transition, German, english, energy, electricity",
+    "Personal skills 0/10",
+    "CV text similarity 23%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:308954"
   },
   {
    "company": "Statkraft",
@@ -13027,76 +13091,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "305550",
-   "title": "Protection Engineer (f/m/d) for Auxiliary Power Supply Systems",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Protection-Engineer-f-m-d-for-Auxiliary-Power-Supply-Systems/305550",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-21",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Within our organization, we design electrical systems for some of the world's most challenging energy infrastructure projects, including HVDC transmission systems, FACTS solutions, Battery Energy Storage Systems (BESS) and Synchronous Condensers.",
-   "responsibilities": [
-    "Analyze customer specifications and grid code requirements to develop compliant protection and control concepts like automatic transfer…",
-    "Design and review protection schemes, interlocking concepts, communication architectures and automation solutions for MV systems and LV…",
-    "Prepare and review engineering deliverables such as protection and control philosophies, single line diagrams, interface lists, signal…",
-    "Configure and parameterize protection relays and automation devices using engineering tools such as Omterra DIGSI 5"
-   ],
-   "criteria": [
-    "Experience Level",
-    "University degree in electrical engineering and long term experience in protection and automation engineering for medium-voltage systems",
-    "Strong experience with protection relay configuration tools such as Omterra DIGSI 5",
-    "Practical expertise with IEC 61850 substation applications and other relevant tools as well as understanding of applicable IEC Standards and Distribution…",
-    "Experience with other protection platforms (e.g. ABB PCM600/CAP505, Schneider Easergy Studio, Eberle, MR or equivalent) is an advantage",
-    "German and English at professional working proficiency level"
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "German",
-    "English"
-   ],
-   "education": "Degree (or equivalent)",
-   "skills_matched": [
-    "energy transition",
-    "BESS",
-    "German",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication",
-    "initiative"
-   ],
-   "score": 55,
-   "reasons": [
-    "Title matches “power”",
-    "Seniority: not stated",
-    "Professional skills 6/54: energy transition, BESS, German, english, energy, electricity",
-    "Personal skills 2/10: communication, initiative",
-    "CV text similarity 20%",
-    "Keywords: BESS",
-    "Location: not stated",
-    "Lower-priority role (“engineer”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:305550"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "308405",
    "title": "Strategic Buyer",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Strategic-Buyer/308405",
@@ -13228,12 +13222,12 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "308059",
-   "title": "Head of Mechanical Construction (w/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Mechanical-Construction-w-m-d/308059",
+   "job_id": "309049",
+   "title": "Digital Finance Portfolio Manager (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Digital-Finance-Portfolio-Manager-f-m-d/309049",
    "location": "",
    "department": "",
-   "posted": "2026-11-26",
+   "posted": "2026-12-11",
    "workplace": "",
    "employment_type": "",
    "salary": "",
@@ -13243,45 +13237,57 @@
    "segments_secondary": [
     "others"
    ],
-   "summary": "Als Head of Mechanical Construction (w/m/d) verantworten Sie die erfolgreiche Umsetzung der mechanischen Montageaktivitäten für Gas Services-Projekte in Deutschland und Europa. Mit einer Kombination aus ausgezeichneter Führungserfahrung, strategischem Ressourcenmanagement und technischem Know-how stellen Sie sicher…",
+   "summary": "As Digital Finance Portfolio Manager (f/m/d), you keep the overview of everything Digital Finance is working on for FIN GS – from the first idea to the solution in operation. You run the demand funnel, prepare prioritization decisions and make sure that our capacity goes where it creates the most value for the…",
    "responsibilities": [
-    "Leadership und Ressourcenmanagement (40 %)",
-    "Führung, Coaching und Weiterentwicklung eines leistungsstarken Teams aus Fachkräften im Bereich mechanische Montage und Installation.…",
-    "Etablierung und Förderung einer starken Sicherheitskultur im Sinne von „Zero Harm“ sowie Sicherstellung der Einhaltung aller…",
-    "Projektabwicklung und Technische Verantwortung (40 %)"
+    "Country: Germany",
+    "State/Province/County: North Rhine Westfalia",
+    "City: Muelheim an der Ruhr",
+    "State/Province/County: Berlin"
    ],
    "criteria": [
-    "Experience Level",
-    "Abgeschlossenes Hochschulstudium im Bereich Maschinenbau, Wirtschaftsingenieurwesen oder eine vergleichbare technische Qualifikation. Zusätzliche…",
-    "Fundierte Kenntnisse in den Bereichen Maschinenbau, Montage-Methoden, Gasturbinen- und Kraftwerkstechnologien, Qualitätssicherung sowie relevanten…",
-    "Nachweisliche Erfahrung in der Führung und Entwicklung internationaler und interdisziplinärer technischer Teams, einschließlich Ressourcenmanagement…"
+    "A university degree in Business Administration, Finance, (Business) Information Systems, Industrial Engineering or a comparable field",
+    "Extensive professional experience in portfolio, program or project management, PMO or demand management, ideally in a finance or digital transformation…",
+    "Good understanding of finance processes, digital solutions, data and AI, enabling you to assess demands and engage with business and technical stakeholders.",
+    "Experience in establishing and managing planning cycles, prioritization processes and decision boards",
+    "Strong skills in structuring information and creating transparency using tools such as Power BI, Planner, Jira or comparable solutions, combined with hands-on…",
+    "Excellent communication, facilitation and stakeholder management skills, a structured and reliable working style, a collaborative and hands-on mindset, and…"
    ],
    "nice_to_have": [],
-   "seniority": "executive",
+   "seniority": "",
    "years_experience": "",
-   "languages": [],
-   "education": "Degree (or equivalent)",
+   "languages": [
+    "English",
+    "German (plus)"
+   ],
+   "education": "Degree",
    "skills_matched": [
-    "gas"
+    "decarbonization",
+    "stakeholder management",
+    "German",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
    ],
    "personal_matched": [
-    "leadership",
-    "coaching"
+    "communication"
    ],
-   "score": 54,
+   "score": 53,
    "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 1/54: gas",
-    "Personal skills 2/10: leadership, coaching",
-    "CV text similarity 5%",
+    "Title matches “portfolio”",
+    "Seniority: not stated",
+    "Professional skills 7/54: decarbonization, stakeholder management, German, english, energy, gas, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 27%",
+    "Keywords: AI, international",
     "Location: not stated",
+    "Lower-priority role (“digital”): −25",
     "Company rated A: +6"
    ],
    "deadline_source": "",
-   "first_seen": "2026-11-27",
-   "is_new": false,
-   "key": "avature:Siemens Energy:308059"
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309049"
   },
   {
    "company": "Siemens Energy",
@@ -13345,7 +13351,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:306976"
   },
   {
@@ -14221,6 +14227,64 @@
    "key": "avature:Siemens Energy:308773"
   },
   {
+   "company": "Stora Enso",
+   "ats": "workday",
+   "job_id": "JR113087",
+   "title": "Sales Manager Wood Products, Stora Enso Wood & Energy",
+   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Home-office---United-Kingdom/Sales-Manager-Wood-Products--Stora-Enso-Wood---Energy_JR113087-1",
+   "location": "Home office - United Kingdom",
+   "department": "",
+   "posted": "2026-11-26",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2026-12-18",
+   "rating": "B",
+   "segment": "energy_intensive",
+   "segments_secondary": [],
+   "summary": "The position reports to the Sales Operation Lead for the UK. You must be based in the UK where the team work 100% remotely, home based but meet for physical Team meetings monthly.",
+   "responsibilities": [
+    "To promote Stora Enso and increase brand awareness in your region.",
+    "Actively identify and develop sales opportunities across construction, manufacturing, joinery and other relevant timber market sectors…",
+    "Develop and grow sales volumes through both UK landed stock availability and direct sawmill supply.",
+    "Identify, target and secure new customers, while maximising growth opportunities within existing accounts."
+   ],
+   "criteria": [
+    "Proven experience in a sales role within the UK timber or wood products industry.",
+    "Strong knowledge of the UK timber trade, including timber frame and truss manufacturers, timber merchants, and distribution channels.",
+    "Demonstrable experience of selling to timber frame manufacturers, roof truss manufacturers and other timber processing businesses.",
+    "Experience of selling joinery products and/or an understanding of the joinery manufacturing sector.",
+    "A strong technical understanding of timber products, their applications and the UK construction market, including structural and non-structural timber products.",
+    "A proven track record of identifying new business opportunities, winning new customers and growing existing accounts."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "english",
+    "energy"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 47,
+   "reasons": [
+    "Title matches “energy”",
+    "Seniority: not stated",
+    "Professional skills 2/54: english, energy",
+    "Personal skills 1/10: communication",
+    "CV text similarity 17%",
+    "Location: Home office - United Kingdom",
+    "Company rated B: +3"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "workday:Stora Enso:JR113087"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "307666",
@@ -14290,8 +14354,8 @@
    "company": "RWE",
    "ats": "successfactors",
    "job_id": "1465140133",
-   "title": "Data Management & Governance Expert d/f/m",
-   "url": "https://jobs.rwe.com/RWE/job/Essen-Data-Management-&-Governance-Expert-dfm-NW-45141/1465140133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "title": "Data Management & Enablement Expert d/f/m",
+   "url": "https://jobs.rwe.com/RWE/job/Essen-Data-Management-&-Enablement-Expert-dfm-NW-45141/1465140133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "location": "Essen, NW, DE, 45141",
    "department": "",
    "posted": "2026-12-10",
@@ -14360,8 +14424,8 @@
    "company": "RWE Supply & Trading",
    "ats": "successfactors",
    "job_id": "1465140133",
-   "title": "Data Management & Governance Expert d/f/m",
-   "url": "https://jobs.rwe.com/RWE/job/Essen-Data-Management-&-Governance-Expert-dfm-NW-45141/1465140133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "title": "Data Management & Enablement Expert d/f/m",
+   "url": "https://jobs.rwe.com/RWE/job/Essen-Data-Management-&-Enablement-Expert-dfm-NW-45141/1465140133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "location": "Essen, NW, DE, 45141",
    "department": "",
    "posted": "2026-12-10",
@@ -14424,6 +14488,70 @@
    "first_seen": "2026-12-10",
    "is_new": true,
    "key": "successfactors:RWE Supply & Trading:1465140133"
+  },
+  {
+   "company": "Wärtsilä",
+   "ats": "successfactors",
+   "job_id": "1453364433",
+   "title": "Supplier Development Engineer",
+   "url": "https://careers.wartsila.com/job/Vaasa-Supplier-Development-Engineer-65170/1453364433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Vaasa, FI, 65170",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "B",
+   "segment": "oem",
+   "segments_secondary": [
+    "energy_services"
+   ],
+   "summary": "As a Supplier Development Engineer, you’ll be working as part of the impactful Supplier Development and Category teams, with diverse expertise, and your work will consist of:",
+   "responsibilities": [
+    "Managing new product introduction and leading proactive quality assurance activities for the selected commodity (castings, forgings or…",
+    "Analysing supplier performance and capabilities, identifying development opportunities and driving impactful development actions",
+    "Developing and executing supplier development action plans to improve supplier performance",
+    "Supporting suppliers with their operational development initiatives in relation to quality, delivery and cost"
+   ],
+   "criteria": [
+    "As a Supplier Development Engineer, you’ll be working as part of the impactful Supplier Development and Category teams, with diverse expertise, and your work…",
+    "Strong technical expertise in castings, forgings or electronic parts, with a solid understanding of the relevant manufacturing processes, technologies, and key…",
+    "Good understanding of quality management principles, processes, and tools",
+    "Strong personal drive for identifying development potential and proven skills in leading improvement projects or initiatives successfully within…",
+    "Experience within the Production Part Approval Process / experience in quality management, for example in manufacturing processes",
+    "Previous auditing experience or a lead auditor qualification (e.g., ISO 9001)"
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "decarbonisation",
+    "commodities",
+    "english",
+    "energy"
+   ],
+   "personal_matched": [
+    "communication",
+    "initiative"
+   ],
+   "score": 43,
+   "reasons": [
+    "Title matches “development”",
+    "Seniority: not stated",
+    "Professional skills 4/54: decarbonisation, commodities, english, energy",
+    "Personal skills 2/10: communication, initiative",
+    "CV text similarity 20%",
+    "Location: Vaasa, FI, 65170",
+    "Lower-priority role (“engineer”): −25",
+    "Company rated B: +3"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "successfactors:Wärtsilä:1453364433"
   },
   {
    "company": "Siemens Energy",
@@ -14550,6 +14678,68 @@
    "first_seen": "2026-11-10",
    "is_new": false,
    "key": "smartrecruiters:Statkraft:744000157783379"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309132",
+   "title": "Electrical Designer for Power Transformer",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Electrical-Designer-for-Power-Transformer/309132",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-11",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "In electrical design, every project is unique and challenger, and every challenge is solved by all electrical design team together.",
+   "responsibilities": [
+    "Develop test plant",
+    "Create and review technical information",
+    "Basic electrical calculation",
+    "Make design review documents"
+   ],
+   "criteria": [
+    "Bachelor’s degree in electrical engineering.",
+    "Minimum of 1 year of professional experience in electrical machinery.}",
+    "Technical knowledge of the design, manufacturing, and testing of electrical machinery.",
+    "Intermediate English proficiency with professional working capability.",
+    "Proficiency in Microsoft Office, AutoCAD, SAP, and IEEE standards,",
+    "Strong teamwork and collaboration skills."
+   ],
+   "nice_to_have": [],
+   "seniority": "junior",
+   "years_experience": "1+ years",
+   "languages": [
+    "English"
+   ],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [],
+   "score": 39,
+   "reasons": [
+    "Title matches “power”",
+    "Seniority: junior (outside your target)",
+    "Professional skills 3/54: english, energy, electricity",
+    "Personal skills 0/10",
+    "CV text similarity 19%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-11",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309132"
   },
   {
    "company": "Siemens Energy",
@@ -14682,64 +14872,6 @@
    "first_seen": "2026-11-02",
    "is_new": false,
    "key": "teamtailor:Capalo AI:8111587"
-  },
-  {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1464546833",
-   "title": "Associate Investment Analyst, Traineeship, Temporary",
-   "url": "https://careers.nordea.com/job/Helsinki-Associate-Investment-Analyst%2C-Traineeship%2C-Temporary-00500/1464546833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Helsinki, FI, 00500",
-   "department": "",
-   "posted": "2026-12-09",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2027-01-03",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "We are looking for two students from universities of applied sciences or business schools for a full-time traineeship (flexibility for a part-time agreement) for a period of 4 – 6 months.",
-   "responsibilities": [
-    "Support in managing our investment portfolios",
-    "Participate in creating and developing tools to support our portfolio management activities",
-    "Participate in various cross-Nordic initiatives related to our investment processes"
-   ],
-   "criteria": [
-    "You are currently pursuing a bachelor in business administration studies in a university of applied sciences and your studies are related to finance, financial…",
-    "Proficiency in standard Office software, including Microsoft Office Suite",
-    "Fluency in Finnish and English (verbal and written)"
-   ],
-   "nice_to_have": [],
-   "seniority": "intern",
-   "years_experience": "",
-   "languages": [
-    "Finnish",
-    "English"
-   ],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "strategy",
-    "english"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 38,
-   "reasons": [
-    "Title matches “investment”",
-    "Seniority: intern (outside your target)",
-    "Professional skills 2/54: strategy, english",
-    "Personal skills 1/10: communication",
-    "CV text similarity 14%",
-    "Keywords: flexibility",
-    "Location: Helsinki, FI, 00500",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-09",
-   "is_new": true,
-   "key": "successfactors:Nordea:1464546833"
   },
   {
    "company": "Siemens Energy",
