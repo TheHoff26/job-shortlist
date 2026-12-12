@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-11T21:42+00:00",
-  "total_matches": 212,
-  "new_matches": 45,
+  "generated": "2026-12-12T20:18+00:00",
+  "total_matches": 211,
+  "new_matches": 37,
   "companies": [
    {
     "company": "Fortum",
@@ -67,9 +67,9 @@
    {
     "company": "Stora Enso",
     "ats": "workday",
-    "ok": true,
-    "count": 5,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='storaenso.wd502.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/storaenso/Stora_Enso_site_opportunities/jobs (Caused by ResponseError('too",
     "source": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities",
     "careers_url": "https://www.storaenso.com/en/careers",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 6,
+    "count": 5,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 6,
+    "count": 5,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -272,7 +272,7 @@
     "company": "Ørsted",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 5,
     "error": "",
     "source": "https://applyforjob.orsted.com",
     "careers_url": "https://orsted.com/en/careers/vacancies-list",
@@ -667,9 +667,9 @@
    {
     "company": "Ardian",
     "ats": "workday",
-    "ok": true,
-    "count": 7,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='ardian.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ardian/ArdianCareers/jobs (Caused by ResponseError('too many 429 error respon",
     "source": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers",
     "careers_url": "https://www.ardian.com",
     "note": "",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 6,
+    "count": 4,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 243,
+    "count": 246,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1209,7 +1209,7 @@
    "url": "https://jobs.ox2.com/job/Stockholm-Commercial-Manager-111-28/1376875155/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "location": "Stockholm, SE, 111 28",
    "department": "",
-   "posted": "2026-11-13",
+   "posted": "2026-12-12",
    "workplace": "",
    "employment_type": "",
    "salary": "",
@@ -2031,7 +2031,7 @@
    "url": "https://jobs.ox2.com/job/Helsinki-Asset-Manager-to-OX2-Finland-00100/1376885755/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "location": "Helsinki, FI, 00100",
    "department": "",
-   "posted": "2026-11-13",
+   "posted": "2026-12-12",
    "workplace": "",
    "employment_type": "",
    "salary": "",
@@ -2236,6 +2236,74 @@
    "first_seen": "2026-12-10",
    "is_new": true,
    "key": "avature:Siemens Energy:308390"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "300636",
+   "title": "Head Of Tendering and Project Management, Substation Business - Siemens Energy, Cairo Egypt",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-Of-Tendering-and-Project-Management-Substation-Business-Siemens-Energy-Cairo-Egypt/300636",
+   "location": "",
+   "department": "",
+   "posted": "2026-07-29",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "In this highly visible and dynamic role, you will lead offering and project management activities for our Grid Technologies (GT) Substation business in Egypt. Together with your team, you will be responsible for developing and implementing the GT SU strategy and action plan in the country while driving continuous…",
+   "responsibilities": [
+    "Develop and implement project management processes for GT SU to ensure consistent success in Egypt.",
+    "Accurate forecast revenue within GT SU’s running projects.",
+    "Cultivate and monitor essential skill sets in project and offer management, ensuring team members maintain up-to-date skills.",
+    "Align value propositions with customer needs and market trends by collaborating proactively with GT Sales to achieve success."
+   ],
+   "criteria": [
+    "Bachelor’s degree in electrical engineering or a related field of technology.",
+    "Minimum of 15 years of experience in the Grid Transmission and Distribution segment, with strong skills in contract negotiation and client relationship…",
+    "At least 3-4 years of leadership experience managing highly skilled, multicultural professionals in project execution, offer management, and/or field services.",
+    "Strong interpersonal skills for building networks, developing people, and fostering a positive organizational culture, combined with a proactive, innovative…",
+    "Commitment to consistently meet and exceed objectives while taking ownership of complex challenges.",
+    "Fluency in Arabic and English, with proficiency in other regional languages considered a plus; IPMA/PMP certification is preferable."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "15+ years",
+   "languages": [
+    "English"
+   ],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "energy transition",
+    "strategy",
+    "stakeholder management",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 96,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 6/54: energy transition, strategy, stakeholder management, english, energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 33%",
+    "Keywords: AI",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-12",
+   "is_new": true,
+   "key": "avature:Siemens Energy:300636"
   },
   {
    "company": "Siemens Energy",
@@ -3315,7 +3383,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308812"
   },
   {
@@ -5105,7 +5173,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:302885"
   },
   {
@@ -5443,7 +5511,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309028"
   },
   {
@@ -7860,63 +7928,6 @@
    "key": "avature:Siemens Energy:305701"
   },
   {
-   "company": "Stora Enso",
-   "ats": "workday",
-   "job_id": "JR113215",
-   "title": "Sales Director",
-   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Helsinki/Sales-Director_JR113215-1",
-   "location": "Helsinki",
-   "department": "",
-   "posted": "2026-12-07",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "2027-01-04",
-   "rating": "B",
-   "segment": "energy_intensive",
-   "segments_secondary": [],
-   "summary": "You will take commercial ownership of a portfolio of international accounts. The role combines two complementary responsibilities:",
-   "responsibilities": [
-    "maintaining and growing existing pulp business",
-    "developing new customers and applications, particularly in electrotechnical and filtration segments.",
-    "developing international customer relationships and pursuing new business",
-    "preparing and negotiating annual and longer-term customer agreements"
-   ],
-   "criteria": [
-    "You may currently work as a Key Account Manager, Senior Sales Manager, Business Development Manager or in a comparable commercial role.",
-    "This could be a natural next step if you are ready for a broader international mandate."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "electrification",
-    "business development",
-    "strategy",
-    "english"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 78,
-   "reasons": [
-    "Title matches “director”",
-    "Seniority: executive ✓",
-    "Professional skills 4/54: electrification, business development, strategy, english",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 31%",
-    "Keywords: international, electrification",
-    "Location: Helsinki",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "board",
-   "first_seen": "2026-12-11",
-   "is_new": true,
-   "key": "workday:Stora Enso:JR113215"
-  },
-  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "307402",
@@ -8179,67 +8190,6 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "teamtailor:Flower:8572381"
-  },
-  {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1465104033",
-   "title": "Business Developers and Commercial Analysts to Investment Platform Customer Offering",
-   "url": "https://careers.nordea.com/job/Stockholm-Business-Developers-and-Commercial-Analysts-to-Investment-Platform-Customer-Offering-111-46/1465104033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Stockholm, SE, 111 46",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2027-01-10",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "Ready to shape and launch the next generation of digital savings and investment offering for millions of customers across the Nordics? We are looking for several roles and a variety of skills and level of experience, where broad customer centric business development and commercial analysis backgrounds and mindsets are…",
-   "responsibilities": [
-    "Drive/participate in the development and delivery of customer offering proposition and architecture, both short-term and on the long-term…",
-    "Drive/participate in key initiatives for pricing logic and pricing levels across a broad span of products and offering packaging.",
-    "Ensure commercial growth across the full investment offering, in close collaboration with other units. This includes increased customer…",
-    "Commercial analysis of the competitive landscape, our offering strength, trends within the financial sector and other sectors impacting our…"
-   ],
-   "criteria": [
-    "A strong track record of shaping and growing customer-led offerings, using customer, market and pricing insights to strengthen value propositions and…",
-    "Experience working in fast paced and complex projects, could be from large corporates, smaller innovate companies or as a consultant.",
-    "Strong understanding of the commercial drivers within the investment business.",
-    "Good communication skills, including English as working language (both spoken and written)."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "",
-   "skills_matched": [
-    "business development",
-    "strategy",
-    "stakeholder management",
-    "english"
-   ],
-   "personal_matched": [
-    "decision making",
-    "communication"
-   ],
-   "score": 76,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: not stated",
-    "Professional skills 4/54: business development, strategy, stakeholder management, english",
-    "Personal skills 2/10: decision making, communication",
-    "CV text similarity 28%",
-    "Location: Stockholm, SE, 111 46",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-10",
-   "is_new": true,
-   "key": "successfactors:Nordea:1465104033"
   },
   {
    "company": "Siemens Energy",
@@ -9485,7 +9435,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308483"
   },
   {
@@ -9900,6 +9850,69 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "avature:Siemens Energy:305866"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "300084",
+   "title": "Analyst – Order Management",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Analyst-Order-Management/300084",
+   "location": "",
+   "department": "",
+   "posted": "2026-07-24",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Siemens Energy Industrial Turbomachinery India Private Limited",
+   "responsibilities": [
+    "Process Analysis and Automation Strategy Analyze existing order management workflows and operational processes to identify inefficiencies…",
+    "Collaborate with stakeholders within the Generator design, production, and dispatch workstreams to gather business requirements and define…",
+    "Develop and present business cases for proposed automation initiatives, quantifying potential efficiency improvements.",
+    "Design and document optimized, future-state automated processes and workflows. Automation Solution Development and Management Develop…"
+   ],
+   "criteria": [
+    "Engineering Bachelor’s Degree in a related discipline, or an equivalent combination of education and experience. Proficient with computers, especially the use…",
+    "Proficient with business intelligence and data visualization tools such as Power BI, Tableau, etc.",
+    "4 years of successful experience in a related field. Multitasking: Demonstrated ability to multi-task and balance multiple priorities. Communication Skills…",
+    "Work Style: Independent, but team-oriented work style. Work Ethic: Strong work ethic and willingness to do what it takes to get the job done on time, with high…",
+    "Skills: Expert written, verbal, mathematical, and interpersonal skills are a must."
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "4+ years",
+   "languages": [],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "decarbonization",
+    "electrification",
+    "strategy",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 72,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 5/54: decarbonization, electrification, strategy, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 25%",
+    "Keywords: international, electrification",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-12",
+   "is_new": true,
+   "key": "avature:Siemens Energy:300084"
   },
   {
    "company": "Siemens Energy",
@@ -11935,7 +11948,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:Fortum:1380150655"
   },
   {
@@ -13734,7 +13747,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308719"
   },
   {
@@ -14223,66 +14236,8 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-08",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308773"
-  },
-  {
-   "company": "Stora Enso",
-   "ats": "workday",
-   "job_id": "JR113087",
-   "title": "Sales Manager Wood Products, Stora Enso Wood & Energy",
-   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Home-office---United-Kingdom/Sales-Manager-Wood-Products--Stora-Enso-Wood---Energy_JR113087-1",
-   "location": "Home office - United Kingdom",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "2026-12-18",
-   "rating": "B",
-   "segment": "energy_intensive",
-   "segments_secondary": [],
-   "summary": "The position reports to the Sales Operation Lead for the UK. You must be based in the UK where the team work 100% remotely, home based but meet for physical Team meetings monthly.",
-   "responsibilities": [
-    "To promote Stora Enso and increase brand awareness in your region.",
-    "Actively identify and develop sales opportunities across construction, manufacturing, joinery and other relevant timber market sectors…",
-    "Develop and grow sales volumes through both UK landed stock availability and direct sawmill supply.",
-    "Identify, target and secure new customers, while maximising growth opportunities within existing accounts."
-   ],
-   "criteria": [
-    "Proven experience in a sales role within the UK timber or wood products industry.",
-    "Strong knowledge of the UK timber trade, including timber frame and truss manufacturers, timber merchants, and distribution channels.",
-    "Demonstrable experience of selling to timber frame manufacturers, roof truss manufacturers and other timber processing businesses.",
-    "Experience of selling joinery products and/or an understanding of the joinery manufacturing sector.",
-    "A strong technical understanding of timber products, their applications and the UK construction market, including structural and non-structural timber products.",
-    "A proven track record of identifying new business opportunities, winning new customers and growing existing accounts."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "english",
-    "energy"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 47,
-   "reasons": [
-    "Title matches “energy”",
-    "Seniority: not stated",
-    "Professional skills 2/54: english, energy",
-    "Personal skills 1/10: communication",
-    "CV text similarity 17%",
-    "Location: Home office - United Kingdom",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "board",
-   "first_seen": "2026-12-11",
-   "is_new": true,
-   "key": "workday:Stora Enso:JR113087"
   },
   {
    "company": "Siemens Energy",
