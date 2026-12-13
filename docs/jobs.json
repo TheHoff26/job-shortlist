@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-12T20:18+00:00",
+  "generated": "2026-12-13T19:47+00:00",
   "total_matches": 211,
-  "new_matches": 37,
+  "new_matches": 32,
   "companies": [
    {
     "company": "Fortum",
@@ -67,9 +67,9 @@
    {
     "company": "Stora Enso",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='storaenso.wd502.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/storaenso/Stora_Enso_site_opportunities/jobs (Caused by ResponseError('too",
+    "ok": true,
+    "count": 5,
+    "error": "",
     "source": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities",
     "careers_url": "https://www.storaenso.com/en/careers",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 3,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 3,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 246,
+    "count": 249,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -2165,77 +2165,6 @@
    "first_seen": "2026-12-07",
    "is_new": false,
    "key": "avature:Siemens Energy:308714"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "308390",
-   "title": "Cybersecurity Specialist – Asset Compliance Process",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Cybersecurity-Specialist-Asset-Compliance-Process/308390",
-   "location": "",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Find out how can you make a difference at Omterra: https://www.omterra.com/employeevideo",
-   "responsibilities": [
-    "Country: Romania",
-    "State/Province/County: Bucuresti",
-    "City: Bucharest",
-    "Lead the execution of the Asset Classification and Protection (ACP) process across IT assets, applications, and data, ensuring compliance…"
-   ],
-   "criteria": [
-    "At least 5 years of professional experience in a similar role, preferably within cybersecurity governance, IT risk management, compliance, or Asset…",
-    "Strong expertise in Business Impact Analysis (BIA), risk assessment methodologies, and Risk Treatment Plans (RTPs), including their development…",
-    "Solid understanding of cybersecurity governance frameworks and ACP processes, with knowledge of relevant standards and regulations, including ISO 27001 and…",
-    "Experience in IT asset management and application landscapes, combined with proficiency in risk management and reporting tools such as Excel, Power BI…",
-    "Excellent communication, stakeholder management, and analytical skills, with the ability to translate complex cybersecurity requirements into actionable…",
-    "Fluency in English is required, while knowledge of German is considered a plus. Willingness to undertake business travel as needed is also expected."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "5+ years",
-   "languages": [
-    "English",
-    "German (plus)"
-   ],
-   "education": "",
-   "skills_matched": [
-    "energy transition",
-    "decarbonization",
-    "stakeholder management",
-    "risk management",
-    "German",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "coaching",
-    "communication"
-   ],
-   "score": 96,
-   "reasons": [
-    "Title matches “asset”",
-    "Seniority: senior ✓",
-    "Professional skills 8/54: energy transition, decarbonization, stakeholder management, risk management, German, english, energy, electricity",
-    "Personal skills 2/10: coaching, communication",
-    "CV text similarity 30%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-10",
-   "is_new": true,
-   "key": "avature:Siemens Energy:308390"
   },
   {
    "company": "Siemens Energy",
@@ -4382,7 +4311,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:306498"
   },
   {
@@ -4447,78 +4376,6 @@
    "first_seen": "2026-12-03",
    "is_new": false,
    "key": "avature:Siemens Energy:306431"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "304172",
-   "title": "Global Strategy Manager Maritime – Naval Market (f/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Global-Strategy-Manager-Maritime-Naval-Market-f-m-d/304172",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-20",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Electrification - Automation - Digitalization",
-   "responsibilities": [
-    "Country: Germany",
-    "State/Province/County: Hamburg",
-    "City: Hamburg",
-    "Develop the global strategy for the Naval market together with the Maritime business leadership, and define clear, actionable measures &…"
-   ],
-   "criteria": [
-    "Master’s degree or equivalent experience in Engineering, and / or economics or MBA required",
-    "Fluent German and effective English language and communication skills to position ideas and deliver key messages to all leadership levels and to customers and…",
-    "Necessarily multiple years of prior working experience in strategy consulting and / or in-house strategy teams with a focus on strategy implementation and…",
-    "Prior experience in the Maritime industry, ideally with a focus on the Naval / Defense market, with understanding of the market mechanics, customer and…",
-    "Strong analytical skills as well as proficiency in MS Office, incl. constructing and delivering executive presentations with multi-layered content; Experience…",
-    "Self-driven, with hands-on experience in interacting with and leading international teams in complex interdisciplinary projects"
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "German",
-    "English"
-   ],
-   "education": "Master's (or equivalent)",
-   "skills_matched": [
-    "energy transition",
-    "electrification",
-    "partnerships",
-    "strategy",
-    "German",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 87,
-   "reasons": [
-    "Title matches “strategy”",
-    "Seniority: not stated",
-    "Professional skills 9/54: energy transition, electrification, partnerships, strategy, German, english, energy, gas",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 41%",
-    "Keywords: international, electrification",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-11",
-   "is_new": true,
-   "key": "avature:Siemens Energy:304172"
   },
   {
    "company": "Siemens Energy",
@@ -5179,12 +5036,12 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "305567",
-   "title": "Commercial Project Manager",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Project-Manager/305567",
+   "job_id": "299670",
+   "title": "Installation Expert (f/m/d) HVDC and FACTS Portfolio",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Installation-Expert-f-m-d-HVDC-and-FACTS-Portfolio/299670",
    "location": "",
    "department": "",
-   "posted": "2026-10-28",
+   "posted": "2026-07-15",
    "workplace": "",
    "employment_type": "",
    "salary": "",
@@ -5194,57 +5051,56 @@
    "segments_secondary": [
     "others"
    ],
-   "summary": "Position Title: Commercial Project Manager",
+   "summary": "As an Installation Expert (f/m/d), you will support international projects in the field of High Voltage Direct Current (HVDC) transmission and/or FACTS systems. Your focus will be on developing and optimizing installation concepts, project scheduling, and the evaluation and selection of subcontractors.",
    "responsibilities": [
-    "Ensure the accuracy of the cost and pricing calculation during contract negotiations together with the Sales Lead & Project Manager",
-    "Work in collaboration with the project managers to provide commercial support for assigned projects according to PM@SE guidelines and…",
-    "Responsible for all commercial aspects and project financials including monthly revenue recognition, forecasting, risk and opportunity…",
-    "Ensure compliance with accounting rules (IFRS 15 & local GAAP) Legal, Compliance, Tax, Foreign Exchange and business models."
+    "Provide technical support in the development and implementation of installation and execution concepts for international projects",
+    "Manage interfaces between Engineering, Project Management, and Site Execution to ensure effective collaboration and alignment",
+    "Evaluate non-conformance reports (NCRs), conduct root cause analyses, and establish lessons learned processes to drive continuous…",
+    "Support project scheduling activities as well as the coordination and evaluation of subcontractors."
    ],
    "criteria": [
-    "Bachelor’s degree in finance, business administration, accounting or equivalent experience is required.",
-    "3+ years of professional experience in Business Administration or in Finance, preferably with experience in Project Execution",
-    "Knowledge of US GAAP/IFRS, percentage of completion (PoC) accounting, and strong skills with Microsoft Office applications and SAP are required.",
-    "Excellent communication skills with the ability to work independently and in a team-oriented environment.",
-    "Ability to multi-task and work under pressure to meet deadlines is required.",
-    "Fluent in Fluent in Portuguese and English, 3rd language (beneficial)"
+    "Degree in Electrical Engineering or a related field, combined with practical experience at a comparable level",
+    "Several years of experience in site execution, project delivery, and installation/execution planning, ideally within substations, HVDC projects, or FACTS…",
+    "Knowledge of schedule management, subcontractor coordination, and project-related workflows",
+    "Experience in quality management, non-conformance management (NCRs), root cause analysis, and continuous improvement processes",
+    "Strong communication and stakeholder management skills in international project environments, with proficiency in both German and English",
+    "Structured, analytical, and solution-oriented approach to work, combined with a high level of personal responsibility, teamwork, and a coaching mindset"
    ],
-   "nice_to_have": [
-    "Leadership experiences are preferred"
-   ],
-   "seniority": "mid",
-   "years_experience": "3+ years",
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
    "languages": [
-    "Portuguese",
+    "German",
     "English"
    ],
-   "education": "Bachelor's (or equivalent)",
+   "education": "Degree",
    "skills_matched": [
-    "hedging",
+    "energy transition",
+    "stakeholder management",
+    "German",
     "english",
     "energy",
-    "gas",
     "electricity"
    ],
    "personal_matched": [
-    "leadership",
     "coaching",
     "communication"
    ],
    "score": 86,
    "reasons": [
-    "Title matches “commercial”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 5/54: hedging, english, energy, gas, electricity",
-    "Personal skills 3/10: leadership, coaching, communication",
-    "CV text similarity 29%",
+    "Title matches “portfolio”",
+    "Seniority: not stated",
+    "Professional skills 6/54: energy transition, stakeholder management, German, english, energy, electricity",
+    "Personal skills 2/10: coaching, communication",
+    "CV text similarity 26%",
+    "Keywords: international",
     "Location: not stated",
     "Company rated A: +6"
    ],
    "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:305567"
+   "first_seen": "2026-12-13",
+   "is_new": true,
+   "key": "avature:Siemens Energy:299670"
   },
   {
    "company": "Siemens Energy",
@@ -5913,7 +5769,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:305957"
   },
   {
@@ -6380,6 +6236,73 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "299934",
+   "title": "STTJ Strategic Buyer",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/STTJ-Strategic-Buyer/299934",
+   "location": "",
+   "department": "",
+   "posted": "2026-07-17",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Siemens Energy Transformer (Jinan) Co., Ltd",
+   "responsibilities": [
+    "40% Strategic Sourcing & Supplier Management",
+    "Implement commodity strategies and define local/regional material field strategies for non-pooled commodities.",
+    "Analyze local and regional market trends to inform commodity strategy and identify sourcing opportunities.",
+    "Manage relationships with assigned suppliers, aligning with commodity management where applicable, and maintain supplier segmentation."
+   ],
+   "criteria": [
+    "Bachelor's degree or higher in Business, Supply Chain Management, Engineering, or a related field.",
+    "Approximately 3 years of professional experience in procurement, including strategic and operational roles.",
+    "Demonstrated experience in conducting advanced international negotiations and managing strategic sourcing processes.",
+    "Acquired Supply Chain Management, Commercial & Analytical Skills, Business Acumen capability",
+    "Advanced proficiency in English is required for communication with international suppliers and teams"
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "3+ years",
+   "languages": [
+    "English"
+   ],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "strategy",
+    "commodities",
+    "risk management",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 83,
+   "reasons": [
+    "Title matches “strategic”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 6/54: strategy, commodities, risk management, english, energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 30%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-13",
+   "is_new": true,
+   "key": "avature:Siemens Energy:299934"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "307363",
    "title": "Team Lead - Commercial Project Management",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Team-Lead-Commercial-Project-Management/307363",
@@ -6571,69 +6494,6 @@
    "first_seen": "2026-11-02",
    "is_new": false,
    "key": "teamtailor:atNorth:8640831"
-  },
-  {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1465098233",
-   "title": "Strategic Business Risk Manager to TM Risk Management (permanent position)",
-   "url": "https://careers.nordea.com/job/Helsinki-Strategic-Business-Risk-Manager-to-TM-Risk-Management-%28permanent-position%29-00500/1465098233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Helsinki, FI, 00500",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2026-12-24",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "Do you want to help shape the strategic direction for Transaction Monitoring risk management and influence how financial crime prevention evolves across Nordea? We are looking for a Strategic Business Risk Manager to join Transaction Monitoring Risk Management within Group Financial Crime Prevention.",
-   "responsibilities": [
-    "Support the development, articulation and ongoing refinement of the Transaction Monitoring Risk Management strategic agenda, ensuring…",
-    "Translate strategic themes, emerging financial crime risks and regulatory developments into clear priorities, outcome-focused initiatives…",
-    "Represent the Transaction Monitoring risk perspective in cross-GFCP initiatives, identifying dependencies, strategic choices and…",
-    "Structure complex and sometimes ambiguous topics into concise analyses, options, recommendations and decision material for senior…"
-   ],
-   "criteria": [
-    "This role is for someone who combines strategic thinking with a practical delivery mindset.",
-    "You can move comfortably between the big picture and the detail, connect themes across organizational boundaries and create structure where the path forward is…",
-    "You build trusted relationships, challenge constructively and make complex topics easy to understand—particularly through clear, compelling written…",
-    "At least ten years of experience in financial crime, risk management, strategy, business development or a related field.",
-    "Experience supporting strategic planning, transformation or complex cross-functional initiatives in a regulated environment.",
-    "A proven ability to influence senior stakeholders, build alignment across teams and turn broad strategic objectives into clear priorities and actions."
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "10+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "",
-   "skills_matched": [
-    "business development",
-    "strategy",
-    "risk management",
-    "english"
-   ],
-   "personal_matched": [
-    "strategic thinking",
-    "communication"
-   ],
-   "score": 82,
-   "reasons": [
-    "Title matches “strategic”",
-    "Seniority: lead ✓",
-    "Professional skills 4/54: business development, strategy, risk management, english",
-    "Personal skills 2/10: strategic thinking, communication",
-    "CV text similarity 20%",
-    "Location: Helsinki, FI, 00500",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-10",
-   "is_new": true,
-   "key": "successfactors:Nordea:1465098233"
   },
   {
    "company": "Siemens Energy",
@@ -7863,7 +7723,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:301628"
   },
   {
@@ -7926,6 +7786,63 @@
    "first_seen": "2026-12-03",
    "is_new": false,
    "key": "avature:Siemens Energy:305701"
+  },
+  {
+   "company": "Stora Enso",
+   "ats": "workday",
+   "job_id": "JR113215",
+   "title": "Sales Director",
+   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Helsinki/Sales-Director_JR113215-1",
+   "location": "Helsinki",
+   "department": "",
+   "posted": "2026-12-07",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-04",
+   "rating": "B",
+   "segment": "energy_intensive",
+   "segments_secondary": [],
+   "summary": "You will take commercial ownership of a portfolio of international accounts. The role combines two complementary responsibilities:",
+   "responsibilities": [
+    "maintaining and growing existing pulp business",
+    "developing new customers and applications, particularly in electrotechnical and filtration segments.",
+    "developing international customer relationships and pursuing new business",
+    "preparing and negotiating annual and longer-term customer agreements"
+   ],
+   "criteria": [
+    "You may currently work as a Key Account Manager, Senior Sales Manager, Business Development Manager or in a comparable commercial role.",
+    "This could be a natural next step if you are ready for a broader international mandate."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "electrification",
+    "business development",
+    "strategy",
+    "english"
+   ],
+   "personal_matched": [
+    "leadership"
+   ],
+   "score": 78,
+   "reasons": [
+    "Title matches “director”",
+    "Seniority: executive ✓",
+    "Professional skills 4/54: electrification, business development, strategy, english",
+    "Personal skills 1/10: leadership",
+    "CV text similarity 31%",
+    "Keywords: international, electrification",
+    "Location: Helsinki",
+    "Company rated B: +3"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-13",
+   "is_new": true,
+   "key": "workday:Stora Enso:JR113215"
   },
   {
    "company": "Siemens Energy",
@@ -8190,6 +8107,67 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "teamtailor:Flower:8572381"
+  },
+  {
+   "company": "Nordea",
+   "ats": "successfactors",
+   "job_id": "1465104033",
+   "title": "Business Developers and Commercial Analysts to Investment Platform Customer Offering",
+   "url": "https://careers.nordea.com/job/Stockholm-Business-Developers-and-Commercial-Analysts-to-Investment-Platform-Customer-Offering-111-46/1465104033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Stockholm, SE, 111 46",
+   "department": "",
+   "posted": "2026-12-10",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "2027-01-10",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [],
+   "summary": "Ready to shape and launch the next generation of digital savings and investment offering for millions of customers across the Nordics? We are looking for several roles and a variety of skills and level of experience, where broad customer centric business development and commercial analysis backgrounds and mindsets are…",
+   "responsibilities": [
+    "Drive/participate in the development and delivery of customer offering proposition and architecture, both short-term and on the long-term…",
+    "Drive/participate in key initiatives for pricing logic and pricing levels across a broad span of products and offering packaging.",
+    "Ensure commercial growth across the full investment offering, in close collaboration with other units. This includes increased customer…",
+    "Commercial analysis of the competitive landscape, our offering strength, trends within the financial sector and other sectors impacting our…"
+   ],
+   "criteria": [
+    "A strong track record of shaping and growing customer-led offerings, using customer, market and pricing insights to strengthen value propositions and…",
+    "Experience working in fast paced and complex projects, could be from large corporates, smaller innovate companies or as a consultant.",
+    "Strong understanding of the commercial drivers within the investment business.",
+    "Good communication skills, including English as working language (both spoken and written)."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English"
+   ],
+   "education": "",
+   "skills_matched": [
+    "business development",
+    "strategy",
+    "stakeholder management",
+    "english"
+   ],
+   "personal_matched": [
+    "decision making",
+    "communication"
+   ],
+   "score": 76,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: not stated",
+    "Professional skills 4/54: business development, strategy, stakeholder management, english",
+    "Personal skills 2/10: decision making, communication",
+    "CV text similarity 28%",
+    "Location: Stockholm, SE, 111 46",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "text",
+   "first_seen": "2026-12-13",
+   "is_new": true,
+   "key": "successfactors:Nordea:1465104033"
   },
   {
    "company": "Siemens Energy",
@@ -13229,7 +13207,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:305053"
   },
   {
@@ -13871,7 +13849,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309037"
   },
   {
@@ -14240,6 +14218,64 @@
    "key": "avature:Siemens Energy:308773"
   },
   {
+   "company": "Stora Enso",
+   "ats": "workday",
+   "job_id": "JR113087",
+   "title": "Sales Manager Wood Products, Stora Enso Wood & Energy",
+   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Home-office---United-Kingdom/Sales-Manager-Wood-Products--Stora-Enso-Wood---Energy_JR113087-1",
+   "location": "Home office - United Kingdom",
+   "department": "",
+   "posted": "2026-11-26",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2026-12-18",
+   "rating": "B",
+   "segment": "energy_intensive",
+   "segments_secondary": [],
+   "summary": "The position reports to the Sales Operation Lead for the UK. You must be based in the UK where the team work 100% remotely, home based but meet for physical Team meetings monthly.",
+   "responsibilities": [
+    "To promote Stora Enso and increase brand awareness in your region.",
+    "Actively identify and develop sales opportunities across construction, manufacturing, joinery and other relevant timber market sectors…",
+    "Develop and grow sales volumes through both UK landed stock availability and direct sawmill supply.",
+    "Identify, target and secure new customers, while maximising growth opportunities within existing accounts."
+   ],
+   "criteria": [
+    "Proven experience in a sales role within the UK timber or wood products industry.",
+    "Strong knowledge of the UK timber trade, including timber frame and truss manufacturers, timber merchants, and distribution channels.",
+    "Demonstrable experience of selling to timber frame manufacturers, roof truss manufacturers and other timber processing businesses.",
+    "Experience of selling joinery products and/or an understanding of the joinery manufacturing sector.",
+    "A strong technical understanding of timber products, their applications and the UK construction market, including structural and non-structural timber products.",
+    "A proven track record of identifying new business opportunities, winning new customers and growing existing accounts."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "english",
+    "energy"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 47,
+   "reasons": [
+    "Title matches “energy”",
+    "Seniority: not stated",
+    "Professional skills 2/54: english, energy",
+    "Personal skills 1/10: communication",
+    "CV text similarity 17%",
+    "Location: Home office - United Kingdom",
+    "Company rated B: +3"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-13",
+   "is_new": true,
+   "key": "workday:Stora Enso:JR113087"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "307666",
@@ -14306,143 +14342,72 @@
    "key": "avature:Siemens Energy:307666"
   },
   {
-   "company": "RWE",
-   "ats": "successfactors",
-   "job_id": "1465140133",
-   "title": "Data Management & Enablement Expert d/f/m",
-   "url": "https://jobs.rwe.com/RWE/job/Essen-Data-Management-&-Enablement-Expert-dfm-NW-45141/1465140133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Essen, NW, DE, 45141",
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "308591",
+   "title": "Digital Finance Strategy & Governance Expert (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Digital-Finance-Strategy-Governance-Expert-f-m-d/308591",
+   "location": "",
    "department": "",
-   "posted": "2026-12-10",
+   "posted": "2026-12-13",
    "workplace": "",
    "employment_type": "",
    "salary": "",
    "deadline": "",
    "rating": "A",
-   "segment": "eu_utilities",
+   "segment": "oem",
    "segments_secondary": [
-    "developers",
-    "trading"
+    "others"
    ],
-   "summary": "To start as soon as possible, full time / part time, permanent",
+   "summary": "As Expert Finance Digital Strategy & Governance (m/f/d), you shape where Digital Finance in FIN GS is heading and make sure we get there in a controlled and scalable way. You translate the finance strategy into a clear digital roadmap and own the governance framework that guides every solution from idea to operation.",
    "responsibilities": [
-    "Develop and continuously improve the Data Catalogue, ensuring high-quality business and technical metadata, definitions, ownership, data…",
-    "Work closely with Data Owners and Data Stewards to strengthen data ownership, stewardship, documentation and data quality across the…",
-    "Drive adoption and effective use of the Data Catalogue through onboarding, training, communication, user engagement and continuous…",
-    "Establish and support practical Data Management processes and standards covering metadata management, data quality, lineage, data lifecycle…"
+    "Country: Germany",
+    "State/Province/County: Berlin",
+    "City: Berlin",
+    "State/Province/County: North Rhine Westfalia"
    ],
    "criteria": [
-    "Degree in Business Informatics, Information Systems, Computer Science, Data Management, Data Science or a comparable field.",
-    "3–5 years of relevant professional experience in Data Management, Data Governance, Data Catalogues, Data Architecture, Data & Analytics or a related area.",
-    "Good knowledge of Data Management principles, including metadata management, data quality, data lineage, Data Ownership and Data Stewardship.",
-    "Experience with Data Catalogue and metadata management solutions, ideally Microsoft Purview, Collibra or Alation.",
-    "Good understanding of the relationship between business processes, applications, data and technology, with the ability to translate between business and…",
-    "Good technical understanding of data models, data flows, APIs/interfaces, data pipelines, cloud platforms, data lakes and lakehouse architectures."
+    "A university degree in Business Administration, Finance, (Business) Information Systems or a comparable field",
+    "Longstanding professional experience in Finance, Finance Transformation, IT/Digital Strategy or consulting, with a solid understanding of finance processes and…",
+    "Proven experience in establishing governance frameworks, portfolio and demand management processes or operating models for digital solutions.",
+    "Good understanding of AI, low-code and data platforms (e.g., Microsoft Copilot, Power Platform, Snowflake), including their implications for compliance…",
+    "Strong strategic and conceptual thinking, with the ability to structure complex topics and communicate them convincingly to senior management",
+    "A collaborative and pragmatic mindset that balances control with speed, the ability to align stakeholders across functions and countries, and fluency in…"
    ],
    "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "3–5 years",
+   "seniority": "",
+   "years_experience": "",
    "languages": [
     "English",
-    "German"
+    "German (plus)"
    ],
    "education": "Degree",
    "skills_matched": [
-    "hydrogen",
-    "renewable energy",
+    "decarbonization",
+    "strategy",
     "German",
     "english",
     "energy",
-    "gas"
+    "gas",
+    "electricity"
    ],
-   "personal_matched": [
-    "communication"
-   ],
+   "personal_matched": [],
    "score": 43,
    "reasons": [
-    "Title matches “management”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 6/54: hydrogen, renewable energy, German, english, energy, gas",
-    "Personal skills 1/10: communication",
-    "CV text similarity 17%",
+    "Title matches “strategy”",
+    "Seniority: not stated",
+    "Professional skills 7/54: decarbonization, strategy, German, english, energy, gas, electricity",
+    "Personal skills 0/10",
+    "CV text similarity 23%",
     "Keywords: AI, international",
-    "Location: Essen, NW, DE, 45141",
-    "Lower-priority role (“data”): −25",
+    "Location: not stated",
+    "Lower-priority role (“digital”): −25",
     "Company rated A: +6"
    ],
    "deadline_source": "",
-   "first_seen": "2026-12-10",
+   "first_seen": "2026-12-13",
    "is_new": true,
-   "key": "successfactors:RWE:1465140133"
-  },
-  {
-   "company": "RWE Supply & Trading",
-   "ats": "successfactors",
-   "job_id": "1465140133",
-   "title": "Data Management & Enablement Expert d/f/m",
-   "url": "https://jobs.rwe.com/RWE/job/Essen-Data-Management-&-Enablement-Expert-dfm-NW-45141/1465140133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Essen, NW, DE, 45141",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "trading",
-   "segments_secondary": [
-    "eu_utilities"
-   ],
-   "summary": "To start as soon as possible, full time / part time, permanent",
-   "responsibilities": [
-    "Develop and continuously improve the Data Catalogue, ensuring high-quality business and technical metadata, definitions, ownership, data…",
-    "Work closely with Data Owners and Data Stewards to strengthen data ownership, stewardship, documentation and data quality across the…",
-    "Drive adoption and effective use of the Data Catalogue through onboarding, training, communication, user engagement and continuous…",
-    "Establish and support practical Data Management processes and standards covering metadata management, data quality, lineage, data lifecycle…"
-   ],
-   "criteria": [
-    "Degree in Business Informatics, Information Systems, Computer Science, Data Management, Data Science or a comparable field.",
-    "3–5 years of relevant professional experience in Data Management, Data Governance, Data Catalogues, Data Architecture, Data & Analytics or a related area.",
-    "Good knowledge of Data Management principles, including metadata management, data quality, data lineage, Data Ownership and Data Stewardship.",
-    "Experience with Data Catalogue and metadata management solutions, ideally Microsoft Purview, Collibra or Alation.",
-    "Good understanding of the relationship between business processes, applications, data and technology, with the ability to translate between business and…",
-    "Good technical understanding of data models, data flows, APIs/interfaces, data pipelines, cloud platforms, data lakes and lakehouse architectures."
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "3–5 years",
-   "languages": [
-    "English",
-    "German"
-   ],
-   "education": "Degree",
-   "skills_matched": [
-    "hydrogen",
-    "renewable energy",
-    "German",
-    "english",
-    "energy",
-    "gas"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 43,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 6/54: hydrogen, renewable energy, German, english, energy, gas",
-    "Personal skills 1/10: communication",
-    "CV text similarity 17%",
-    "Keywords: AI, international",
-    "Location: Essen, NW, DE, 45141",
-    "Lower-priority role (“data”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-10",
-   "is_new": true,
-   "key": "successfactors:RWE Supply & Trading:1465140133"
+   "key": "avature:Siemens Energy:308591"
   },
   {
    "company": "Wärtsilä",
@@ -14889,7 +14854,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:305387"
   },
   {
