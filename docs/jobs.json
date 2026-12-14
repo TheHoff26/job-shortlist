@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated": "2026-12-13T19:47+00:00",
-  "total_matches": 211,
-  "new_matches": 32,
+  "generated": "2026-12-14T21:51+00:00",
+  "total_matches": 209,
+  "new_matches": 25,
   "companies": [
    {
     "company": "Fortum",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 6,
     "error": "",
     "source": "https://jobs.fortum.com",
     "careers_url": "https://www.fortum.com/careers",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -67,9 +67,9 @@
    {
     "company": "Stora Enso",
     "ats": "workday",
-    "ok": true,
-    "count": 5,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='storaenso.wd502.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/storaenso/Stora_Enso_site_opportunities/jobs (Caused by ResponseError('too",
     "source": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities",
     "careers_url": "https://www.storaenso.com/en/careers",
     "note": "",
@@ -236,7 +236,7 @@
     "company": "Statkraft",
     "ats": "smartrecruiters",
     "ok": true,
-    "count": 21,
+    "count": 22,
     "error": "",
     "source": "Statkraft1",
     "careers_url": "https://careers.smartrecruiters.com/Statkraft1",
@@ -272,7 +272,7 @@
     "company": "Ørsted",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 3,
     "error": "",
     "source": "https://applyforjob.orsted.com",
     "careers_url": "https://orsted.com/en/careers/vacancies-list",
@@ -380,7 +380,7 @@
     "company": "OX2",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 2,
     "error": "",
     "source": "https://jobs.ox2.com",
     "careers_url": "https://www.ox2.com",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 3,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -812,7 +812,7 @@
     "company": "OMV",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 2,
     "error": "",
     "source": "https://careers.omv.com",
     "careers_url": "https://careers.omv.com/",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 249,
+    "count": 247,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1201,77 +1201,6 @@
   }
  },
  "jobs": [
-  {
-   "company": "OX2",
-   "ats": "successfactors",
-   "job_id": "1376875155",
-   "title": "Commercial Manager",
-   "url": "https://jobs.ox2.com/job/Stockholm-Commercial-Manager-111-28/1376875155/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Stockholm, SE, 111 28",
-   "department": "",
-   "posted": "2026-12-12",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "developers",
-   "segments_secondary": [
-    "portfolio"
-   ],
-   "summary": "As Commercial Manager, you will have end-to-end commercial responsibility for a portfolio of operational renewable energy assets.",
-   "responsibilities": [
-    "Own the commercial performance and strategy of a portfolio of renewable energy assets and service agreements.",
-    "Lead negotiations of O&M agreements, land leases, supplier contracts and customer-specific commercial arrangements.",
-    "Manage relationships with clients, investors and key partners.",
-    "Drive contract renewals, tenders and procurement processes."
-   ],
-   "criteria": [
-    "You are a commercially driven professional with strong business acumen and a track record of managing complex commercial relationships.",
-    "You combine strategic thinking with a hands-on approach and enjoy working in a collaborative, fast-paced environment.",
-    "Knowledge of the Swedish electricity market.",
-    "Experience with OEM, BoP and grid O&M agreements as well as land lease contracts."
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "10+ years",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "energy transition",
-    "renewable energy",
-    "wind",
-    "solar",
-    "battery storage",
-    "strategy",
-    "project development",
-    "stakeholder management",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "strategic thinking",
-    "communication",
-    "entrepreneurial"
-   ],
-   "score": 100,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: lead ✓",
-    "Professional skills 11/54: energy transition, renewable energy, wind, solar, battery storage, strategy, project development, stakeholder management",
-    "Personal skills 4/10: leadership, strategic thinking, communication, entrepreneurial",
-    "CV text similarity 42%",
-    "Keywords: international",
-    "Location: Stockholm, SE, 111 28",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-14",
-   "is_new": false,
-   "key": "successfactors:OX2:1376875155"
-  },
   {
    "company": "Siemens Energy",
    "ats": "avature",
@@ -1883,7 +1812,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308146"
   },
   {
@@ -2169,6 +2098,74 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "308571",
+   "title": "Field Service Team Leader",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Field-Service-Team-Leader/308571",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-14",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Join our dynamic Field Service team in Portugal, where you will lead a dedicated group of Field Service technicians to ensure operational excellence and a commitment to safety. Imagine mentoring and developing your team while managing resource allocation and scheduling for various onshore projects across Europe and…",
+   "responsibilities": [
+    "Lead, mentor, and develop a team of Field Service technicians, conducting performance evaluations and supporting their career progression.",
+    "Coordinate staffing and dispatch of personnel to onshore projects, collaborating closely with Project Management to meet operational…",
+    "Monitor resource utilization and scheduling efficiency, resolving conflicts and managing adjustments to support urgent field service…",
+    "Enforce adherence to Environmental, Health, and Safety (EHS) guidelines, promoting a ‘Zero Harm’ culture within your team."
+   ],
+   "criteria": [
+    "A Bachelor’s degree in Engineering (Mechanical, Electrical, or related) or equivalent technical/vocational training.",
+    "Over 5 years of experience in Field Service operations, with at least 1-2 years in a leadership or supervisory role.",
+    "Strong leadership and people management skills, with a focus on team development and performance management.",
+    "Fluent communication skills in both English and Portuguese to effectively collaborate across regional hubs.",
+    "Proven ability in resource planning, scheduling, and conflict resolution within field service operations."
+   ],
+   "nice_to_have": [],
+   "seniority": "lead",
+   "years_experience": "5+ years",
+   "languages": [
+    "English",
+    "Portuguese"
+   ],
+   "education": "Bachelor's (or equivalent)",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 96,
+   "reasons": [
+    "Title matches “Leader”",
+    "Seniority: lead ✓",
+    "Professional skills 6/54: energy transition, decarbonization, english, energy, gas, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 26%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "avature:Siemens Energy:308571"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "300636",
    "title": "Head Of Tendering and Project Management, Substation Business - Siemens Energy, Cairo Egypt",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-Of-Tendering-and-Project-Management-Substation-Business-Siemens-Energy-Cairo-Egypt/300636",
@@ -2303,7 +2300,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308965"
   },
   {
@@ -3642,7 +3639,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:307921"
   },
   {
@@ -4046,7 +4043,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:307845"
   },
   {
@@ -4634,7 +4631,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308000"
   },
   {
@@ -4830,6 +4827,77 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "avature:Siemens Energy:305625"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309144",
+   "title": "Legal Counsel (f/m/d) Commercial and Software Law",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Legal-Counsel-f-m-d-Commercial-and-Software-Law/309144",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-14",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "At Omterra, you become part of an international team of experienced legal counsels and actively shape the digital transformation of industries!",
+   "responsibilities": [
+    "Be a trusted advisor and manage legal matters and risks in relation to general commercial and contract law in international business for…",
+    "Draft, review, and negotiate commercial and IP/IT agreements, including software licensing, cloud services (SaaS, PaaS), software…",
+    "Provide legal guidance on digital regulatory matters and support the business in implementing applicable regulatory requirements.",
+    "Contribute to the development and continuous improvement of legal frameworks, contract templates, internal guidelines, and contracting…"
+   ],
+   "criteria": [
+    "Several years of professional experience in the legal department of an internationally operating company or a law firm, preferably in relation to international…",
+    "Relevant professional experience with a proven track record of successfully managing legal risks in complex transactions.",
+    "Deep knowledge of contract law and international contract practice, with the ability to independently lead strategic contract negotiations.",
+    "Knowledge of IT and software law and practical experience with international software offerings.",
+    "A customer-oriented mindset and a passion for enabling business transactions pragmatically and inspiring change, with the ability to handle multiple demands…",
+    "Enjoyment of teamwork in an international environment, combined with strong communication skills and intercultural sensitivity and competence."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "education": "",
+   "skills_matched": [
+    "electrification",
+    "commercialization",
+    "optimization",
+    "German",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication",
+    "entrepreneurial"
+   ],
+   "score": 87,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: not stated",
+    "Professional skills 8/54: electrification, commercialization, optimization, German, english, energy, gas, electricity",
+    "Personal skills 2/10: communication, entrepreneurial",
+    "CV text similarity 31%",
+    "Keywords: AI, international, electrification",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309144"
   },
   {
    "company": "Siemens Energy",
@@ -5032,75 +5100,6 @@
    "first_seen": "2026-12-08",
    "is_new": false,
    "key": "avature:Siemens Energy:302885"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "299670",
-   "title": "Installation Expert (f/m/d) HVDC and FACTS Portfolio",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Installation-Expert-f-m-d-HVDC-and-FACTS-Portfolio/299670",
-   "location": "",
-   "department": "",
-   "posted": "2026-07-15",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As an Installation Expert (f/m/d), you will support international projects in the field of High Voltage Direct Current (HVDC) transmission and/or FACTS systems. Your focus will be on developing and optimizing installation concepts, project scheduling, and the evaluation and selection of subcontractors.",
-   "responsibilities": [
-    "Provide technical support in the development and implementation of installation and execution concepts for international projects",
-    "Manage interfaces between Engineering, Project Management, and Site Execution to ensure effective collaboration and alignment",
-    "Evaluate non-conformance reports (NCRs), conduct root cause analyses, and establish lessons learned processes to drive continuous…",
-    "Support project scheduling activities as well as the coordination and evaluation of subcontractors."
-   ],
-   "criteria": [
-    "Degree in Electrical Engineering or a related field, combined with practical experience at a comparable level",
-    "Several years of experience in site execution, project delivery, and installation/execution planning, ideally within substations, HVDC projects, or FACTS…",
-    "Knowledge of schedule management, subcontractor coordination, and project-related workflows",
-    "Experience in quality management, non-conformance management (NCRs), root cause analysis, and continuous improvement processes",
-    "Strong communication and stakeholder management skills in international project environments, with proficiency in both German and English",
-    "Structured, analytical, and solution-oriented approach to work, combined with a high level of personal responsibility, teamwork, and a coaching mindset"
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "German",
-    "English"
-   ],
-   "education": "Degree",
-   "skills_matched": [
-    "energy transition",
-    "stakeholder management",
-    "German",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "coaching",
-    "communication"
-   ],
-   "score": 86,
-   "reasons": [
-    "Title matches “portfolio”",
-    "Seniority: not stated",
-    "Professional skills 6/54: energy transition, stakeholder management, German, english, energy, electricity",
-    "Personal skills 2/10: coaching, communication",
-    "CV text similarity 26%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-13",
-   "is_new": true,
-   "key": "avature:Siemens Energy:299670"
   },
   {
    "company": "Siemens Energy",
@@ -5373,6 +5372,74 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "303331",
+   "title": "Project Procurement Manager",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Procurement-Manager/303331",
+   "location": "",
+   "department": "",
+   "posted": "2026-10-12",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "On a day-to-day basis, you will own end-to-end procurement delivery for assigned projects across the full project lifecycle (bid-phase, handover through execution and close-out). You will develop and maintain the project procurement plan and procurement schedule, ensuring the cost-effective and timely supply of…",
+   "responsibilities": [
+    "Country: Lithuania",
+    "Country: Norway",
+    "Drive cost savings and supplier performance to support Grid Technology’s business goals",
+    "Lead supplier negotiations and contract implementation and management, ensuring optimal performance, compliance, safety and customer…"
+   ],
+   "criteria": [
+    "Degree in supply chain, business or related field",
+    "6+ years’ experience in procurement of engineered products and/or services within a project environment",
+    "Advanced analytical, negotiation and stakeholder management skills",
+    "Proficiency in Microsoft Office, SAP (or equivalent ERP), and analytical tools; demonstrated success delivering digitalization/continuous improvement…",
+    "Experience of a service or project business environment",
+    "Demonstrated ability to manage contractual risks, supplier claims and variations, working with project teams to protect schedule"
+   ],
+   "nice_to_have": [
+    "Excellent written and verbal communication skills in English language skills are required with any additional European languages being a…"
+   ],
+   "seniority": "senior",
+   "years_experience": "6+ years",
+   "languages": [
+    "English (plus)"
+   ],
+   "education": "Degree (or equivalent)",
+   "skills_matched": [
+    "strategy",
+    "stakeholder management",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 85,
+   "reasons": [
+    "Title matches “procurement”",
+    "Seniority: senior ✓",
+    "Professional skills 5/54: strategy, stakeholder management, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 26%",
+    "Keywords: international, flexibility",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "avature:Siemens Energy:303331"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "308897",
    "title": "Regional Head of Training– Middle East",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Regional-Head-of-Training-Middle-East/308897",
@@ -5433,7 +5500,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308897"
   },
   {
@@ -5836,6 +5903,74 @@
    "key": "avature:Siemens Energy:304227"
   },
   {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "301630",
+   "title": "Project Procurement Manager",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Procurement-Manager/301630",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-17",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "On a day-to-day basis, you will own end-to-end procurement delivery for assigned projects across the full project lifecycle (bid-phase, handover through execution and close-out). You will develop and maintain the project procurement plan and procurement schedule, ensuring the cost-effective and timely supply of…",
+   "responsibilities": [
+    "Drive cost savings and supplier performance to support Grid Technology’s business goals",
+    "Lead supplier negotiations and contract implementation and management, ensuring optimal performance, compliance, safety and customer…",
+    "Collaborate cross-functionally with Engineering, Project Management, Quality, Sales, Logistics and Legal to deliver best-in-class…",
+    "Develop and execute project procurement plans aligned to the project schedules and work breakdown structure"
+   ],
+   "criteria": [
+    "Degree in supply chain, business or related field",
+    "6+ years’ experience in procurement of engineered products and/or services within a project environment",
+    "Advanced analytical, negotiation and stakeholder management skills",
+    "Proficiency in Microsoft Office, SAP (or equivalent ERP), and analytical tools; demonstrated success delivering digitalization/continuous improvement…",
+    "Experience of a service or project business environment",
+    "Demonstrated ability to manage contractual risks, supplier claims and variations, working with project teams to protect schedule"
+   ],
+   "nice_to_have": [
+    "Excellent written and verbal communication skills in English language skills are required with any additional European languages being a…"
+   ],
+   "seniority": "senior",
+   "years_experience": "6+ years",
+   "languages": [
+    "English (plus)"
+   ],
+   "education": "Degree (or equivalent)",
+   "skills_matched": [
+    "strategy",
+    "stakeholder management",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 84,
+   "reasons": [
+    "Title matches “procurement”",
+    "Seniority: senior ✓",
+    "Professional skills 5/54: strategy, stakeholder management, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 24%",
+    "Keywords: international, flexibility",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "avature:Siemens Energy:301630"
+  },
+  {
    "company": "Wärtsilä",
    "ats": "successfactors",
    "job_id": "1465458133",
@@ -6098,7 +6233,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:Neste:1457459700"
   },
   {
@@ -6236,73 +6371,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "299934",
-   "title": "STTJ Strategic Buyer",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/STTJ-Strategic-Buyer/299934",
-   "location": "",
-   "department": "",
-   "posted": "2026-07-17",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Siemens Energy Transformer (Jinan) Co., Ltd",
-   "responsibilities": [
-    "40% Strategic Sourcing & Supplier Management",
-    "Implement commodity strategies and define local/regional material field strategies for non-pooled commodities.",
-    "Analyze local and regional market trends to inform commodity strategy and identify sourcing opportunities.",
-    "Manage relationships with assigned suppliers, aligning with commodity management where applicable, and maintain supplier segmentation."
-   ],
-   "criteria": [
-    "Bachelor's degree or higher in Business, Supply Chain Management, Engineering, or a related field.",
-    "Approximately 3 years of professional experience in procurement, including strategic and operational roles.",
-    "Demonstrated experience in conducting advanced international negotiations and managing strategic sourcing processes.",
-    "Acquired Supply Chain Management, Commercial & Analytical Skills, Business Acumen capability",
-    "Advanced proficiency in English is required for communication with international suppliers and teams"
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "3+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "strategy",
-    "commodities",
-    "risk management",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 83,
-   "reasons": [
-    "Title matches “strategic”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 6/54: strategy, commodities, risk management, english, energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 30%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-13",
-   "is_new": true,
-   "key": "avature:Siemens Energy:299934"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "307363",
    "title": "Team Lead - Commercial Project Management",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Team-Lead-Commercial-Project-Management/307363",
@@ -6362,72 +6430,6 @@
    "first_seen": "2026-11-18",
    "is_new": false,
    "key": "avature:Siemens Energy:307363"
-  },
-  {
-   "company": "Statkraft",
-   "ats": "smartrecruiters",
-   "job_id": "744000163670230",
-   "title": "Asset Performance Analyst",
-   "url": "https://jobs.smartrecruiters.com/Statkraft1/744000163670230-asset-performance-analyst",
-   "location": "London, England, United Kingdom",
-   "department": "Other",
-   "posted": "2026-11-25",
-   "workplace": "hybrid",
-   "employment_type": "Full-time",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "utilities",
-   "segments_secondary": [
-    "trading"
-   ],
-   "summary": "A career with Statkraft is a career filled with purpose – meaning that every employee is not just making a living, they are making a real difference to the planet, our communities, and the future. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match.",
-   "responsibilities": [
-    "Support the development, improvement, and deployment of power‑based, statistical, and machine‑learning models for solar (and BESS where…",
-    "Support and perform advanced time‑series analysis on large, multi‑dimensional datasets (power, meteorological, and sensor data) to identify…",
-    "Support the design, maintenance , and optimisation of scalable data pipelines (ETL/ELT) for automated data ingestion, quality control, and…",
-    "Support the team to continuously improve backend analytics infrastructure, ensuring robustness, efficiency, and adherence to coding best…"
-   ],
-   "criteria": [
-    "Experience in data analyst role, or similar; preferably in renewable energy field.",
-    "Degree in Data Science, Engineering, Applied Mathematics, Physics, or a related quantitative field.",
-    "Professional experience in renewable energy analytics, with a focus on solar PV and/or BESS and/or Wind performance.",
-    "Proficiency in Python for data science, modelling, and automation (Pandas, NumPy, ML libraries).",
-    "Proven experience working with large‑scale time‑series datasets and complex data architectures.",
-    "Proven experience with code versioning and collaborative development workflows using tools such as GitHub and/or GitLab."
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "",
-   "languages": [],
-   "education": "Degree (or equivalent)",
-   "skills_matched": [
-    "renewable energy",
-    "wind",
-    "solar",
-    "BESS",
-    "optimisation",
-    "energy"
-   ],
-   "personal_matched": [
-    "communication",
-    "presentation skills"
-   ],
-   "score": 83,
-   "reasons": [
-    "Title matches “asset”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 6/54: renewable energy, wind, solar, BESS, optimisation, energy",
-    "Personal skills 2/10: communication, presentation skills",
-    "CV text similarity 24%",
-    "Keywords: international, BESS",
-    "Location: London, England, United Kingdom",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-26",
-   "is_new": false,
-   "key": "smartrecruiters:Statkraft:744000163670230"
   },
   {
    "company": "atNorth",
@@ -7154,68 +7156,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "307552",
-   "title": "Lead Bid Management FACTs UK & IE",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Lead-Bid-Management-FACTs-UK-IE/307552",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-18",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As the Lead for Bid Management for GT FACTs & Storage, you will be at the forefront of driving the bid management function across the Flexible AC Transmission Systems (FACTS) and Storage portfolio in the UK and Ireland. Your primary responsibility will be to develop winning bid strategies that ensure both commercial…",
-   "responsibilities": [
-    "Drive Profitable Order Intake Growth: Achieve annual order intake targets through successful tender execution and develop strategies that…",
-    "Strengthen Tendering Excellence: Implement world-class tender management methodologies, standardise processes, and enhance proposal quality…",
-    "Optimize Risk Management: Conduct thorough risk assessments and lead bid risk review boards to develop mitigation strategies for complex…",
-    "Develop High-Performing Teams: Build and lead a high-performing tender management team, fostering collaboration and promoting a culture of…"
-   ],
-   "criteria": [
-    "Technical Experience: Extensive experience in transmission and grid infrastructure projects, with a strong understanding of FACTS technologies such as STATCOM…",
-    "Commercial Experience: Proven track record of securing large and complex EPC contracts, managing bids exceeding £50-100 million, and a solid understanding of…",
-    "Leadership Experience: Demonstrated ability to lead teams and manage matrix organisations, driving organisational transformation initiatives and building…",
-    "Qualifications: Essential Bachelor’s degree in Electrical Engineering, Power Systems Engineering, Mechanical Engineering, Project Management, or Business…",
-    "Desirable Qualifications: Master’s Degree (MBA, Engineering, or equivalent), Chartered Engineer (CEng) status, and project management certifications such as…"
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "",
-   "languages": [],
-   "education": "Master's (or equivalent)",
-   "skills_matched": [
-    "energy transition",
-    "risk management",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 79,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: lead ✓",
-    "Professional skills 4/54: energy transition, risk management, energy, electricity",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 30%",
-    "Keywords: AI",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-19",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307552"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "306414",
    "title": "Project Development Manager",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Development-Manager/306414",
@@ -7593,7 +7533,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308495"
   },
   {
@@ -7786,63 +7726,6 @@
    "first_seen": "2026-12-03",
    "is_new": false,
    "key": "avature:Siemens Energy:305701"
-  },
-  {
-   "company": "Stora Enso",
-   "ats": "workday",
-   "job_id": "JR113215",
-   "title": "Sales Director",
-   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Helsinki/Sales-Director_JR113215-1",
-   "location": "Helsinki",
-   "department": "",
-   "posted": "2026-12-07",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "2027-01-04",
-   "rating": "B",
-   "segment": "energy_intensive",
-   "segments_secondary": [],
-   "summary": "You will take commercial ownership of a portfolio of international accounts. The role combines two complementary responsibilities:",
-   "responsibilities": [
-    "maintaining and growing existing pulp business",
-    "developing new customers and applications, particularly in electrotechnical and filtration segments.",
-    "developing international customer relationships and pursuing new business",
-    "preparing and negotiating annual and longer-term customer agreements"
-   ],
-   "criteria": [
-    "You may currently work as a Key Account Manager, Senior Sales Manager, Business Development Manager or in a comparable commercial role.",
-    "This could be a natural next step if you are ready for a broader international mandate."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "electrification",
-    "business development",
-    "strategy",
-    "english"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 78,
-   "reasons": [
-    "Title matches “director”",
-    "Seniority: executive ✓",
-    "Professional skills 4/54: electrification, business development, strategy, english",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 31%",
-    "Keywords: international, electrification",
-    "Location: Helsinki",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "board",
-   "first_seen": "2026-12-13",
-   "is_new": true,
-   "key": "workday:Stora Enso:JR113215"
   },
   {
    "company": "Siemens Energy",
@@ -8109,67 +7992,6 @@
    "key": "teamtailor:Flower:8572381"
   },
   {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1465104033",
-   "title": "Business Developers and Commercial Analysts to Investment Platform Customer Offering",
-   "url": "https://careers.nordea.com/job/Stockholm-Business-Developers-and-Commercial-Analysts-to-Investment-Platform-Customer-Offering-111-46/1465104033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Stockholm, SE, 111 46",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2027-01-10",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "Ready to shape and launch the next generation of digital savings and investment offering for millions of customers across the Nordics? We are looking for several roles and a variety of skills and level of experience, where broad customer centric business development and commercial analysis backgrounds and mindsets are…",
-   "responsibilities": [
-    "Drive/participate in the development and delivery of customer offering proposition and architecture, both short-term and on the long-term…",
-    "Drive/participate in key initiatives for pricing logic and pricing levels across a broad span of products and offering packaging.",
-    "Ensure commercial growth across the full investment offering, in close collaboration with other units. This includes increased customer…",
-    "Commercial analysis of the competitive landscape, our offering strength, trends within the financial sector and other sectors impacting our…"
-   ],
-   "criteria": [
-    "A strong track record of shaping and growing customer-led offerings, using customer, market and pricing insights to strengthen value propositions and…",
-    "Experience working in fast paced and complex projects, could be from large corporates, smaller innovate companies or as a consultant.",
-    "Strong understanding of the commercial drivers within the investment business.",
-    "Good communication skills, including English as working language (both spoken and written)."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "",
-   "skills_matched": [
-    "business development",
-    "strategy",
-    "stakeholder management",
-    "english"
-   ],
-   "personal_matched": [
-    "decision making",
-    "communication"
-   ],
-   "score": 76,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: not stated",
-    "Professional skills 4/54: business development, strategy, stakeholder management, english",
-    "Personal skills 2/10: decision making, communication",
-    "CV text similarity 28%",
-    "Location: Stockholm, SE, 111 46",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-13",
-   "is_new": true,
-   "key": "successfactors:Nordea:1465104033"
-  },
-  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "306778",
@@ -8229,6 +8051,71 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "avature:Siemens Energy:306778"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "304869",
+   "title": "Commercial Project Manager",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Project-Manager/304869",
+   "location": "",
+   "department": "",
+   "posted": "2026-10-06",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "This position is created to support the AGORA ERP implementation within Gas Services Distributed in the United Arab Emirates, with a strategic plan to transition the resource into a permanent Commercial Project Manager (CPM) vacancy to retain critical system and business knowledge. Operating within the Gas Services…",
+   "responsibilities": [
+    "Manage and optimize project financial KPIs including revenue, cost, gross profit, cash flow, assets, and financing instruments. Ensure…",
+    "Actively performs asset management, initiates invoicing according to project progress and contractual terms. Ensure payment is received on…",
+    "Manage project guarantees, bonds and project insurance as well as foreign currency risks in alignment with hedging guidelines.",
+    "Act as a key user and data steward to support the smooth and successful implementation of ERP/SAP (S4EUnify / AGORA) within the Commercial…"
+   ],
+   "criteria": [
+    "Bachelor's degree in Business Administration, Finance, or a related qualification. Certified CPM for 'C' Category projects",
+    "Proven experience as a Commercial Project Manager handling long-term or complex 'C' category projects, preferably in the service/LTSA sector",
+    "Experience with ERP/SAP implementations in a project business environment",
+    "Strong background in financial reporting guidelines (FRG) and IFRS, project forecasting, budgeting and reporting, asset and cash flow management, as well as…",
+    "Proficiency in MS Office (Excel and PowerPoint), experience in data stewardship and system implementation, as well as expertise in SAP/ERP implementation.",
+    "Expertise in contract and claim management, project risk and opportunity management, as well as foreign currency hedging and risk mitigation."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "decarbonization",
+    "stakeholder management",
+    "hedging",
+    "optimization",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 76,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: not stated",
+    "Professional skills 7/54: decarbonization, stakeholder management, hedging, optimization, energy, gas, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 31%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "avature:Siemens Energy:304869"
   },
   {
    "company": "Siemens Energy",
@@ -9026,67 +8913,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "308305",
-   "title": "Head of Equipment Project Management",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Equipment-Project-Management/308305",
-   "location": "",
-   "department": "",
-   "posted": "2026-12-04",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "We're looking for people who like rolling up their sleeves and making progress happen. People who are curious, enjoy working with others, and want their work to make a difference.",
-   "responsibilities": [
-    "Country: Poland",
-    "State/Province/County: Pomorskie",
-    "City: Gdansk",
-    "Country: India"
-   ],
-   "criteria": [
-    "A Bachelor’s or Master’s degree in Engineering, Project Management, Business Administration, or a related discipline.",
-    "Significant leadership experience in project management within a technical and global environment.",
-    "Experience in integrating structured development and quality processes into project plans and decision gates, preferably Systems Engineering or APQP4Wind.",
-    "A proven ability to steer external development partners and suppliers, including commercial follow-up, recovery planning, and effective knowledge transfer.",
-    "Proven interpersonal, people and change management skills, with a strong ability to establish clear role interfaces, develop Project Managers, and introduce…"
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "Master's",
-   "skills_matched": [
-    "wind",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 75,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 3/54: wind, energy, electricity",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 28%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "key": "avature:Siemens Energy:308305"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "303712",
    "title": "Infrastructure Project Manager (f/m/d) in Industrial and Specialized Facilities",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Infrastructure-Project-Manager-f-m-d-in-Industrial-and-Specialized-Facilities/303712",
@@ -9283,6 +9109,72 @@
    "first_seen": "2026-11-19",
    "is_new": false,
    "key": "avature:Siemens Energy:307480"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "301381",
+   "title": "Regional Fleet Management Professional",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Regional-Fleet-Management-Professional/301381",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-13",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Join Siemens Energy as a Regional Fleet Management Professional and take charge of managing our vehicle fleet across Southern Europe! Imagine coordinating with leasing companies and overseeing operational aspects in countries like Portugal, Spain, Italy, Greece, Turkey, and Austria.",
+   "responsibilities": [
+    "Country: Spain",
+    "State/Province/County: Navarra/Nafarroa",
+    "City: Pamplona",
+    "You will manage the company’s vehicle fleet for Southern Europe, supporting business area executives and technical teams."
+   ],
+   "criteria": [
+    "You have a minimum of 2-3 years of experience in vehicle management.",
+    "Strong communication skills are essential for effectively managing internal stakeholders and executives.",
+    "Negotiation skills are a must for developing vehicle policies that align with CO2 objectives.",
+    "Proficiency in English is mandatory, as it will be the primary working language.",
+    "A background in business management, purchasing, logistics, engineering, or supply chain is preferred."
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "2–3 years",
+   "languages": [
+    "English"
+   ],
+   "education": "",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "electrification",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 75,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 6/54: energy transition, decarbonization, electrification, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 32%",
+    "Keywords: electrification",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "avature:Siemens Energy:301381"
   },
   {
    "company": "Siemens Energy",
@@ -10533,68 +10425,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "304752",
-   "title": "Process Manager - Monitoring and Event Management (DevOps/SRE)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Process-Manager-Monitoring-and-Event-Management-DevOps-SRE/304752",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-14",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Siemens Energy Industrial Turbomachinery India Private Limited",
-   "responsibilities": [
-    "Assess the maturity of current monitoring and event-management practices across processes, people, tools, data, governance, and operating…",
-    "Identify monitoring coverage gaps, architectural weaknesses, operational risks, recurring failure patterns, alert noise, manual toil, and…",
-    "Define the target-state architecture, standards, roadmap, and measurable outcomes for monitoring, observability, event management, and…",
-    "Establish service-oriented monitoring by mapping applications, infrastructure, cloud services, dependencies, and configuration items to…"
-   ],
-   "criteria": [
-    "Bachelor’s degree in computer science, Information Technology, Engineering, or a related discipline, or equivalent practical experience.",
-    "8+ years of experience in IT operations, DevOps, SRE, observability, monitoring, or platform engineering, including technical leadership or architecture…",
-    "Strong hands-on knowledge of metrics, logs, traces, events, synthetic monitoring, real-user monitoring, application performance monitoring, infrastructure…",
-    "Experience with enterprise observability and monitoring technologies such as OpenTelemetry, Prometheus, Grafana, Elastic, Splunk, Dynatrace, Datadog…",
-    "Practical knowledge of SRE principles, including service-level indicators, service-level objectives, error budgets, the four golden signals, reliability…",
-    "Experience designing or implementing AIOps use cases using machine learning, analytics, or generative AI for anomaly detection, event correlation, root-cause…"
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "8+ years",
-   "languages": [],
-   "education": "Bachelor's (or equivalent)",
-   "skills_matched": [
-    "strategy",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 69,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: lead ✓",
-    "Professional skills 3/54: strategy, energy, electricity",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 19%",
-    "Keywords: AI",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:304752"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "306615",
    "title": "Service Project Management Support (m/f/d)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Service-Project-Management-Support-m-f-d/306615",
@@ -10652,6 +10482,70 @@
    "first_seen": "2026-11-21",
    "is_new": false,
    "key": "avature:Siemens Energy:306615"
+  },
+  {
+   "company": "Nordea",
+   "ats": "successfactors",
+   "job_id": "1465774133",
+   "title": "Nordic Head of Actuaries",
+   "url": "https://careers.nordea.com/job/Helsinki-Nordic-Head-of-Actuaries-00500/1465774133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Helsinki, FI, 00500",
+   "department": "",
+   "posted": "2026-12-14",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "2027-01-15",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [],
+   "summary": "Would you like to lead and develop the actuarial work across the Nordic region in Nordea Life and Pensions? We are looking for a Nordic Head of Actuaries to lead our Nordic actuarial managers in Sweden, Norway and Denmark and take direct responsibility for the Finnish actuarial team.",
+   "responsibilities": [
+    "Lead and develop the Nordic actuarial managers and the Finnish actuarial team, setting clear priorities, establishing a shared direction…",
+    "Drive process development including AI adoption and automation. You will keep up with developments in AI agents and other tools offered by…",
+    "Maintain strong actuarial governance, controls, documentation, review procedures and quality assurance.",
+    "Ensure high-quality technical provisions and regulatory reporting, with particular responsibility for the Finnish team’s deliverables.…"
+   ],
+   "criteria": [
+    "This is the right role for you if you are a confident and curious leader who can set direction, build trust and follow through on results.",
+    "You are willing to get into the detail to understand the work and ask relevant questions, coach and support.",
+    "You combine respect for specialist expertise with the ability to challenge established working practices.",
+    "You drive change collaboratively and understand that quality and regulatory requirements has priority.",
+    "University degree in Actuarial Science, Mathematics or related field.",
+    "Strong experience in actuarial work within life insurance, enabling you to understand, assess and get to grips with the teams’ work. You understand the…"
+   ],
+   "nice_to_have": [
+    "Excellent written and spoken English. Finnish language skills and being based in Helsinki are preferred."
+   ],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [
+    "English",
+    "Finnish"
+   ],
+   "education": "Degree",
+   "skills_matched": [
+    "strategy",
+    "english"
+   ],
+   "personal_matched": [
+    "leadership"
+   ],
+   "score": 68,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 2/54: strategy, english",
+    "Personal skills 1/10: leadership",
+    "CV text similarity 22%",
+    "Keywords: AI",
+    "Location: Helsinki, FI, 00500",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "text",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "successfactors:Nordea:1465774133"
   },
   {
    "company": "Siemens Energy",
@@ -10912,7 +10806,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:307891"
   },
   {
@@ -11482,6 +11376,61 @@
    "key": "avature:Siemens Energy:304751"
   },
   {
+   "company": "Statkraft",
+   "ats": "smartrecruiters",
+   "job_id": "744000166932930",
+   "title": "Senior Project Management Specialist",
+   "url": "https://jobs.smartrecruiters.com/Statkraft1/744000166932930-senior-project-management-specialist",
+   "location": "Oslo, Oslo County, Norway",
+   "department": "Other",
+   "posted": "2026-12-14",
+   "workplace": "hybrid",
+   "employment_type": "Full-time",
+   "salary": "",
+   "deadline": "2027-01-17",
+   "rating": "A",
+   "segment": "utilities",
+   "segments_secondary": [
+    "trading"
+   ],
+   "summary": "We are looking for an experienced project management professional to help shape and improve how projects are managed across Statkraft. The role is part of the Value Delivery Office (VDO), an enterprise-wide enablement function within the Digital Transformation Department.",
+   "responsibilities": [
+    "Develop and continuously improve Statkraft’s project management framework, including project models, methodology, guidelines, templates and…",
+    "Evolve project ways of working to increase agility, improve value delivery and shorten time to value.",
+    "Build project management capability and leadership across the organization through training, onboarding, knowledge sharing and practical…",
+    "Develop and facilitate the Project Management Community of Practice, creating opportunities for project managers across Statkraft to learn…"
+   ],
+   "criteria": [
+    "We are looking for an experienced project management professional with a strong interest in improving how organizations manage projects."
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "english"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 66,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: senior ✓",
+    "Professional skills 1/54: english",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 17%",
+    "Location: Oslo, Oslo County, Norway",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "text",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "smartrecruiters:Statkraft:744000166932930"
+  },
+  {
    "company": "Flower",
    "ats": "teamtailor",
    "job_id": "8704156",
@@ -11555,67 +11504,6 @@
    "key": "teamtailor:Flower:8704156"
   },
   {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1465098633",
-   "title": "Chief Business Risk Manager to TM Risk Management (permanent position)",
-   "url": "https://careers.nordea.com/job/Helsinki-Chief-Business-Risk-Manager-to-TM-Risk-Management-%28permanent-position%29-00500/1465098633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Helsinki, FI, 00500",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2026-12-24",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "Do you want to help shape how one of the Nordic region’s largest banks identifies and responds to financial crime risk? We are looking for a Chief Business Risk Manager to join the Risk Maintenance and Oversight team within Transaction Monitoring, Group Financial Crime Prevention.",
-   "responsibilities": [
-    "You will take ownership of complex risk topics and help turn them into clear decisions and practical action. Your main responsibilities…",
-    "Support impact assessments of new and changing financial crime regulations and define what they mean for Transaction Monitoring.",
-    "Assess how Nordea-wide risk assessments, emerging risks and changes in the control environment affect Transaction Monitoring.",
-    "Support the organisation in assessing and managing incidents from a risk-exposure perspective, helping clarify the potential impact…"
-   ],
-   "criteria": [
-    "This role is for someone who enjoys making the complex simple.",
-    "You combine deep understanding of financial crime risk with the judgement to see the wider picture and the practical mindset to turn analysis into action.",
-    "You are comfortable working in detail, asking challenging questions and explaining your thinking clearly—especially in writing—to audiences with different…",
-    "At least seven years of experience in financial crime, AML or a related risk domain, including hands-on experience of risk assessments.",
-    "A proven ability to influence senior stakeholders, challenge constructively and build alignment around risk-based decisions.",
-    "Experience translating regulatory requirements or risk findings into practical controls, frameworks or improvement actions."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "7+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "",
-   "skills_matched": [
-    "strategy",
-    "risk management",
-    "english"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 65,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: executive ✓",
-    "Professional skills 3/54: strategy, risk management, english",
-    "Personal skills 1/10: communication",
-    "CV text similarity 16%",
-    "Location: Helsinki, FI, 00500",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-10",
-   "is_new": true,
-   "key": "successfactors:Nordea:1465098633"
-  },
-  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "307417",
@@ -11671,7 +11559,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:307417"
   },
   {
@@ -12344,7 +12232,7 @@
     "Act as the central contact and coordinator for export control and customs topics within the Converter Factory and ensure that relevant…",
     "Clarify complex cases in close cooperation with the relevant specialist functions and support classifications, documentation, process…",
     "Strengthen knowledge and consistent application through structured guidance, documented processes, knowledge transfer and practical support…",
-    "Take on a complementary assignment tailored to your profile, for example supporting international HVDC and"
+    "Take on a complementary assignment tailored to your profile, for example supporting international HVDC and FACTS project execution…"
    ],
    "criteria": [
     "A degree or equivalent qualification in business administration, engineering, industrial engineering, supply chain management, logistics, foreign trade or a…",
@@ -12447,6 +12335,67 @@
    "key": "smartrecruiters:Statkraft:744000162296454"
   },
   {
+   "company": "Nordea",
+   "ats": "successfactors",
+   "job_id": "1465828633",
+   "title": "Portfolio Manager/Senior Financial Sector Analyst, Global Team",
+   "url": "https://careers.nordea.com/job/Stockholm-Portfolio-ManagerSenior-Financial-Sector-Analyst%2C-Global-Team-111-44/1465828633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Stockholm, SE, 111 44",
+   "department": "",
+   "posted": "2026-12-14",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "2026-12-28",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [],
+   "summary": "Do you have a passion for global equity investing? We are now looking for a Portfolio Manager/Senior Financial Sector Analyst to join our globally recognized investment team and support our growth plan.",
+   "responsibilities": [
+    "Co-manage an active, high conviction fundamental Global Private Banking Portfolio according to investment mandate requirements",
+    "Serve as the lead analyst for the global financial sector, providing sector expertise and insights across other global portfolios",
+    "Contribute to idea generation and the investment process, incorporating fundamental and sustainability factors into valuation and…",
+    "Consistently reach out for knowledge sharing in the Fundamental Equities team"
+   ],
+   "criteria": [
+    "Across all roles in NAM, we value candidates to demonstrate an openness and curiosity towards AI as part of our strategic commitment to building AI capability…",
+    "Minimum of 10 years’ experience as a fundamental equity PM or sector analyst, preferably within financial sector expertise or fund management",
+    "A well-articulated, thorough, consistent and logical investment process",
+    "Demonstrated skill in assessing and managing risk effectively",
+    "Great client interaction capabilities",
+    "A Bachelor’s or Master's degree within a relevant area"
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "10+ years",
+   "languages": [
+    "English"
+   ],
+   "education": "Master's",
+   "skills_matched": [
+    "strategy",
+    "english"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 61,
+   "reasons": [
+    "Title matches “portfolio”",
+    "Seniority: senior ✓",
+    "Professional skills 2/54: strategy, english",
+    "Personal skills 1/10: communication",
+    "CV text similarity 14%",
+    "Keywords: AI, international, flexibility",
+    "Location: Stockholm, SE, 111 44",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "text",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "successfactors:Nordea:1465828633"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "302881",
@@ -12509,6 +12458,70 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "key": "avature:Siemens Energy:302881"
+  },
+  {
+   "company": "Statkraft",
+   "ats": "smartrecruiters",
+   "job_id": "744000166955556",
+   "title": "Power Platform Expert",
+   "url": "https://jobs.smartrecruiters.com/Statkraft1/744000166955556-power-platform-expert",
+   "location": "Oslo, Oslo County, Norway",
+   "department": "Other",
+   "posted": "2026-12-14",
+   "workplace": "hybrid",
+   "employment_type": "Full-time",
+   "salary": "",
+   "deadline": "2027-01-10",
+   "rating": "A",
+   "segment": "utilities",
+   "segments_secondary": [
+    "trading"
+   ],
+   "summary": "The Power Platform team enables effective and sustainable use of Power Platform across Statkraft. In this role, you will work closely with the Subject Matter Expert, developers, architects, and business users to support platform adoption, citizen development, and knowledge sharing.",
+   "responsibilities": [
+    "Support the adoption of Power Platform, Copilot, and Copilot Studio across Statkraft.",
+    "Work closely with the Subject Matter Expert to implement guidelines and good practices for citizen development.",
+    "Support the Citizen Development community and guide business users and Power Platform champions.",
+    "Provide first- and second-line support for citizen-developed solutions and platform-related questions."
+   ],
+   "criteria": [
+    "Experience with Microsoft Power Platform and a good understanding of its key capabilities and administration.",
+    "Familiarity with Power Platform Admin Center and the Center of Excellence Starter Kit.",
+    "Some knowledge of PowerShell, automation, Microsoft Purview, or related Microsoft technologies is beneficial.",
+    "Basic understanding of risk, security, compliance, and governance in a digital platform environment.",
+    "Strong communication skills in English and an interest in supporting, facilitating, and training users.",
+    "A collaborative, service-minded, and curious approach, with the ability to work with both technical and non-technical stakeholders."
+   ],
+   "nice_to_have": [
+    "Understanding of Microsoft licensing and capacity management is an advantage."
+   ],
+   "seniority": "mid",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "hydrogen",
+    "renewable energy",
+    "english",
+    "energy"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 60,
+   "reasons": [
+    "Title matches “power”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 4/54: hydrogen, renewable energy, english, energy",
+    "Personal skills 1/10: communication",
+    "CV text similarity 19%",
+    "Location: Oslo, Oslo County, Norway",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "text",
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "key": "smartrecruiters:Statkraft:744000166955556"
   },
   {
    "company": "Siemens Energy",
@@ -12578,71 +12591,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "306786",
-   "title": "Head of Business Applications for Engineering & Project Platforms - Solution",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Business-Applications-for-Engineering-Project-Platforms-Solution/306786",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-19",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Imagine shaping the digital solutions that enable engineers and businesses around the world to design, manage and deliver the technologies powering the energy transition.",
-   "responsibilities": [
-    "Country: Romania",
-    "State/Province/County: Bucuresti",
-    "City: Bucharest",
-    "Country: India"
-   ],
-   "criteria": [
-    "Strong leadership experience in PLM, engineering applications or enterprise solution delivery, ideally gained within a complex industrial, engineering or…",
-    "Practical knowledge of PLM-enabled engineering processes, including product structures and BOMs, engineering change, configuration management, document and…",
-    "Proven experience translating business requirements into solution strategies, roadmaps and releases, with accountability from initial demand through…",
-    "Strong understanding of modern product and software delivery, including Agile, SAFe, Scrum, DevOps, CI/CD, quality engineering and release management.",
-    "Solid knowledge of complex enterprise application ecosystems and integrations, particularly across PLM, CAD, ERP, MES and related engineering toolchains…",
-    "An inclusive, collaborative and results-oriented leadership style, with proven experience leading global teams, influencing senior stakeholders and creating a…"
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "energy transition",
-    "partnerships",
-    "strategy",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 59,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 5/54: energy transition, partnerships, strategy, energy, electricity",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 32%",
-    "Keywords: international",
-    "Location: not stated",
-    "Lower-priority role (“engineering”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "key": "avature:Siemens Energy:306786"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "308126",
    "title": "S/4 Hana Program Onboarding & Knowledge Management Specialist",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/S-4-Hana-Program-Onboarding-Knowledge-Management-Specialist/308126",
@@ -12699,7 +12647,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-10",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308126"
   },
   {
@@ -12965,60 +12913,65 @@
    "key": "avature:Siemens Energy:306909"
   },
   {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1465113633",
-   "title": "Head of Funds & Alternatives",
-   "url": "https://careers.nordea.com/job/Stockholm-Head-of-Funds-&-Alternatives-111-46/1465113633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Stockholm, SE, 111 46",
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "306850",
+   "title": "Aftermarket Parts Business Leader",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Aftermarket-Parts-Business-Leader/306850",
+   "location": "",
    "department": "",
-   "posted": "2026-12-10",
+   "posted": "2026-12-14",
    "workplace": "",
    "employment_type": "",
    "salary": "",
-   "deadline": "2026-12-24",
+   "deadline": "",
    "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "We are looking for an investment professional with people leadership experience to lead the Funds & Alternatives team within Savings Products & Offerings. You’ll shape the future of the funds and alternatives offering used in Nordea’s investment advice and oversee its day-to-day delivery and ongoing development.",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Relocation will not be offered for this role.",
    "responsibilities": [
-    "Shape the long-term direction of the funds and alternatives offering within advice, identifying where to expand or refine the range used in…",
-    "Own ongoing product management and the agenda for traditional and alternative funds, balancing operational and long-term priorities.",
-    "Deliver improvements and simplifications across the fund range and in ways of working."
+    "The Aftermarket Business Leader will be measured on sales growth via price & discount strategies and practices, profitability management…",
+    "Opportunities for career advancement and professional growth",
+    "Encouraging work environment",
+    "Company paid Health and wellness benefits"
    ],
    "criteria": [
-    "You bring investment expertise, commercial understanding and a practical approach to delivery.",
-    "You connect daily priorities with longer-term objectives, contribute to product discussions and collaborate to improve ways of working.",
-    "You set clear priorities, follow up on delivery and give experienced colleagues room to contribute.",
-    "You develop the team and help shape the area’s direction in line with Nordea’s wider priorities.",
-    "Deep knowledge of the fund business and documented experience with alternative investment products and of how these solutions can be used in advice.",
-    "Strong knowledge of sustainability and experience working with sustainable products, with a strong understanding of sustainability assessments and regulatory…"
+    "Basic technical familiarity -Understand how to compare internal costs, customer price, and the external value proposition of spare parts, including daily…",
+    "Provide quotes directly to customers, indirectly via commercial leads, and on customer RFQs.",
+    "Meet with customers regularly to troubleshoot issues and keep updated of customer needs.",
+    "Proficiency in SAP requires the ability to determine availability and estimated delivery dates, upload prices for different customers, and quote from SAP.",
+    "Maintain and update customer data within Siemens Gamesa systems.",
+    "Collaterally support sales campaigns and improvement initiatives in the other Aftermarket segments; Mods & Ups and Advanced Maintenance Services."
    ],
-   "nice_to_have": [],
-   "seniority": "executive",
+   "nice_to_have": [
+    "Power Generation and Wind Energy experience preferred"
+   ],
+   "seniority": "",
    "years_experience": "",
    "languages": [],
-   "education": "",
+   "education": "Bachelor's",
    "skills_matched": [
-    "partnerships"
+    "energy transition",
+    "wind",
+    "energy"
    ],
-   "personal_matched": [
-    "leadership"
-   ],
+   "personal_matched": [],
    "score": 55,
    "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 1/54: partnerships",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 15%",
-    "Location: Stockholm, SE, 111 46",
+    "Title matches “Leader”",
+    "Seniority: not stated",
+    "Professional skills 3/54: energy transition, wind, energy",
+    "Personal skills 0/10",
+    "CV text similarity 27%",
+    "Location: not stated",
     "Company rated A: +6"
    ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-10",
+   "deadline_source": "",
+   "first_seen": "2026-12-14",
    "is_new": true,
-   "key": "successfactors:Nordea:1465113633"
+   "key": "avature:Siemens Energy:306850"
   },
   {
    "company": "Siemens Energy",
@@ -14216,64 +14169,6 @@
    "first_seen": "2026-12-08",
    "is_new": false,
    "key": "avature:Siemens Energy:308773"
-  },
-  {
-   "company": "Stora Enso",
-   "ats": "workday",
-   "job_id": "JR113087",
-   "title": "Sales Manager Wood Products, Stora Enso Wood & Energy",
-   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Home-office---United-Kingdom/Sales-Manager-Wood-Products--Stora-Enso-Wood---Energy_JR113087-1",
-   "location": "Home office - United Kingdom",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "2026-12-18",
-   "rating": "B",
-   "segment": "energy_intensive",
-   "segments_secondary": [],
-   "summary": "The position reports to the Sales Operation Lead for the UK. You must be based in the UK where the team work 100% remotely, home based but meet for physical Team meetings monthly.",
-   "responsibilities": [
-    "To promote Stora Enso and increase brand awareness in your region.",
-    "Actively identify and develop sales opportunities across construction, manufacturing, joinery and other relevant timber market sectors…",
-    "Develop and grow sales volumes through both UK landed stock availability and direct sawmill supply.",
-    "Identify, target and secure new customers, while maximising growth opportunities within existing accounts."
-   ],
-   "criteria": [
-    "Proven experience in a sales role within the UK timber or wood products industry.",
-    "Strong knowledge of the UK timber trade, including timber frame and truss manufacturers, timber merchants, and distribution channels.",
-    "Demonstrable experience of selling to timber frame manufacturers, roof truss manufacturers and other timber processing businesses.",
-    "Experience of selling joinery products and/or an understanding of the joinery manufacturing sector.",
-    "A strong technical understanding of timber products, their applications and the UK construction market, including structural and non-structural timber products.",
-    "A proven track record of identifying new business opportunities, winning new customers and growing existing accounts."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "english",
-    "energy"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 47,
-   "reasons": [
-    "Title matches “energy”",
-    "Seniority: not stated",
-    "Professional skills 2/54: english, energy",
-    "Personal skills 1/10: communication",
-    "CV text similarity 17%",
-    "Location: Home office - United Kingdom",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "board",
-   "first_seen": "2026-12-13",
-   "is_new": true,
-   "key": "workday:Stora Enso:JR113087"
   },
   {
    "company": "Siemens Energy",
