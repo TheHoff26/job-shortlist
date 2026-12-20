@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-19T10:36+00:00",
-  "total_matches": 212,
-  "new_matches": 53,
+  "generated": "2026-12-20T10:42+00:00",
+  "total_matches": 214,
+  "new_matches": 42,
   "companies": [
    {
     "company": "Fortum",
@@ -79,9 +79,9 @@
    {
     "company": "Metsä Group",
     "ats": "workday",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": "no matching open positions (or wrong id)",
+    "error": "RetryError: HTTPSConnectionPool(host='metsagroup.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/metsagroup/MetsaGroup_Careers/jobs (Caused by ResponseError('too many 429",
     "source": "https://metsagroup.wd103.myworkdayjobs.com/en-US/MetsaGroup_Careers",
     "careers_url": "https://metsagroup.com/careers/work-with-us/open-jobs",
     "note": "",
@@ -91,9 +91,9 @@
    {
     "company": "Valmet",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='valmet.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/valmet/External/jobs (Caused by ResponseError('too many 429 error responses')",
+    "ok": true,
+    "count": 14,
+    "error": "",
     "source": "https://valmet.wd103.myworkdayjobs.com/en-US/External",
     "careers_url": "https://valmet.com/careers",
     "note": "",
@@ -139,9 +139,9 @@
    {
     "company": "Centrica Energy Trading",
     "ats": "workday",
-    "ok": true,
-    "count": 8,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='centrica.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/centrica/Centrica/jobs (Caused by ResponseError('too many 429 error responses",
     "source": "https://centrica.wd3.myworkdayjobs.com/Centrica",
     "careers_url": "https://centricaenergy.com",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 1,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 1,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -667,9 +667,9 @@
    {
     "company": "Ardian",
     "ats": "workday",
-    "ok": true,
-    "count": 5,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='ardian.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ardian/ArdianCareers/jobs (Caused by ResponseError('too many 429 error respon",
     "source": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers",
     "careers_url": "https://www.ardian.com",
     "note": "",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 6,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -812,7 +812,7 @@
     "company": "OMV",
     "ats": "successfactors",
     "ok": true,
-    "count": 1,
+    "count": 2,
     "error": "",
     "source": "https://careers.omv.com",
     "careers_url": "https://careers.omv.com/",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 245,
+    "count": 244,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1267,7 +1267,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308271"
   },
   {
@@ -1549,7 +1549,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309123"
   },
   {
@@ -1689,7 +1689,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308780"
   },
   {
@@ -2178,7 +2178,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309324"
   },
   {
@@ -3740,7 +3740,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309043"
   },
   {
@@ -3941,6 +3941,70 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "key": "avature:Siemens Energy:308281"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "307921",
+   "title": "Commercial Project Manager",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Project-Manager/307921",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-10",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Commercial Project Manager, you will play a key role in the successful execution of complex industrial projects within Omterra’s New Units Business. Working closely with Project Managers and cross-functional teams, you will oversee the commercial and financial aspects of projects from initiation through…",
+   "responsibilities": [
+    "Partner with Project Managers to deliver complex industrial projects on time, within budget, and in full alignment with contractual…",
+    "Lead all financial aspects of assigned projects, including revenue recognition, budgeting, forecasting, financial planning, and monthly…",
+    "Identify, assess, and manage commercial risks and opportunities to maximize project profitability, cash flow, and overall business outcomes.",
+    "Ensure compliance with contractual requirements, including performance guarantees, insurance, taxation, foreign exchange, and other…"
+   ],
+   "criteria": [
+    "Bachelor's degree in Finance, Accounting, Business Administration, Economics, or a related field. An MBA or Master's degree is considered a plus.",
+    "5+ years of experience in finance, commercial management, project controlling, or business administration, ideally within project-driven industries such as…",
+    "Strong understanding of accounting and financial reporting principles, including IFRS, US GAAP, and Percentage of Completion (PoC) methodologies.",
+    "Experience working with financial systems and business tools such as SAP, along with advanced proficiency in Microsoft Excel and other Microsoft Office…",
+    "A proactive and analytical mindset, with the ability to simplify complex financial and commercial topics and turn data into actionable business insights.",
+    "Strong communication and stakeholder management skills, thriving in cross-functional and multicultural environments while building trusted relationships across…"
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "5+ years",
+   "languages": [],
+   "education": "Master's",
+   "skills_matched": [
+    "energy transition",
+    "stakeholder management",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 88,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: senior ✓",
+    "Professional skills 4/54: energy transition, stakeholder management, energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 38%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-20",
+   "is_new": true,
+   "key": "avature:Siemens Energy:307921"
   },
   {
    "company": "Siemens Energy",
@@ -5802,7 +5866,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309360"
   },
   {
@@ -8999,7 +9063,7 @@
    ],
    "deadline_source": "text",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "greenhouse:EQT Infrastructure:5079367101"
   },
   {
@@ -9333,8 +9397,70 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308432"
+  },
+  {
+   "company": "Valmet",
+   "ats": "workday",
+   "job_id": "R62497",
+   "title": "Director, M&A and Corporate Law",
+   "url": "https://valmet.wd103.myworkdayjobs.com/External/job/Espoo/Director--M-A-and-Corporate-Law_R62497",
+   "location": "Espoo",
+   "department": "",
+   "posted": "2026-12-14",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-04",
+   "rating": "C",
+   "segment": "oem",
+   "segments_secondary": [],
+   "summary": "We also expect you to align with Valmet’s Leadership Principles - practical behaviours that guide how we lead, collaborate, and succeed together:",
+   "responsibilities": [
+    "Act as a core member of deal teams, providing in-house legal support throughout the entire M&A lifecycle from initial evaluation to closing…",
+    "Draft, review, and negotiate transaction documents, including SPAs, APAs, JV agreements, and related documents.",
+    "Conduct and oversee legal due diligence on target companies, identifying risks and recommending solutions.",
+    "Advise on deal structuring, regulatory compliance, and corporate governance."
+   ],
+   "criteria": [
+    "Beyond M&A work, you will also support broader corporate legal matters, including legal entity governance and financing, as needed and aligned with your…",
+    "Strong expertise in cross-border M&A transactions.",
+    "Solid knowledge of corporate law, contract law, and relevant regulatory frameworks.",
+    "Familiarity with competition law is considered an advantage.",
+    "A solution-oriented, hands-on mindset with a “make things happen” attitude.",
+    "Positive energy and strong communication skills."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "7+ years",
+   "languages": [],
+   "education": "Degree",
+   "skills_matched": [
+    "M&A",
+    "strategy",
+    "english",
+    "energy"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 72,
+   "reasons": [
+    "Title matches “M&A”",
+    "Seniority: executive ✓",
+    "Professional skills 4/54: M&A, strategy, english, energy",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 15%",
+    "Keywords: international",
+    "Location: Espoo",
+    "Company rated C: +1"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-20",
+   "is_new": true,
+   "key": "workday:Valmet:R62497"
   },
   {
    "company": "Fortum",
@@ -10027,7 +10153,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309354"
   },
   {
@@ -10209,7 +10335,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:308883"
   },
   {
@@ -10460,7 +10586,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309303"
   },
   {
@@ -11409,151 +11535,6 @@
    "key": "avature:Siemens Energy:306780"
   },
   {
-   "company": "RWE",
-   "ats": "successfactors",
-   "job_id": "1467710233",
-   "title": "(Senior) Accounting & Data Analyst - Trading d/f/m",
-   "url": "https://jobs.rwe.com/RWE/job/Essen-%28Senior%29-Accounting-&-Data-Analyst-Trading-dfm-NW-45141/1467710233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Essen, NW, DE, 45141",
-   "department": "",
-   "posted": "2026-12-18",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "eu_utilities",
-   "segments_secondary": [
-    "developers",
-    "trading"
-   ],
-   "summary": "RWE is committed to creating a diverse and inclusive environment – we value your passion, your willingness to learn and your desire to thrive. Even if you don't have all the above skills, need flexible working arrangements or other adjustments not yet listed here, we'd love to hear from you.",
-   "responsibilities": [
-    "Take ownership of key Commodity Accounting activities, including month-end closing, P&L analysis and reconciliation of management reporting…",
-    "Analyse complex trading and accounting data, identify discrepancies and root causes, and translate findings into actionable insights.",
-    "Drive end-to-end process optimisation and standardisation, developing efficient, scalable solutions applicable across multiple trading…",
-    "Collaborate with Controlling, Risk, Back Office and Accounting teams to improve data quality, transparency and process efficiency."
-   ],
-   "criteria": [
-    "Join our international Commodity Accounting Gas & LNG team and combine financial expertise with data analytics and process innovation.",
-    "Strong analytical and problem-solving skills, with the ability to quickly understand complex processes, identify root causes and develop solutions.",
-    "Degree or professional qualification in Accounting, Finance, Business Informatics or a comparable field, combined with relevant professional experience.",
-    "Good understanding of financial accounting principles, e.g. IFRS.",
-    "Practical experience in data analytics and working with complex datasets using SQL, Power BI, Power Query, advanced Excel or comparable tools.",
-    "Strong communication and collaboration skills, with fluent written and spoken business English essential for working in our international team."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "Degree",
-   "skills_matched": [
-    "energy trading",
-    "commodities",
-    "risk management",
-    "market analysis",
-    "optimisation",
-    "German",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 64,
-   "reasons": [
-    "Title matches “trading”",
-    "Seniority: senior ✓",
-    "Professional skills 10/54: energy trading, commodities, risk management, market analysis, optimisation, German, english, energy",
-    "Personal skills 1/10: communication",
-    "CV text similarity 26%",
-    "Keywords: P&L, international, flexibility",
-    "Location: Essen, NW, DE, 45141",
-    "Lower-priority role (“data”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-19",
-   "is_new": true,
-   "key": "successfactors:RWE:1467710233"
-  },
-  {
-   "company": "RWE Supply & Trading",
-   "ats": "successfactors",
-   "job_id": "1467710233",
-   "title": "(Senior) Accounting & Data Analyst - Trading d/f/m",
-   "url": "https://jobs.rwe.com/RWE/job/Essen-%28Senior%29-Accounting-&-Data-Analyst-Trading-dfm-NW-45141/1467710233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Essen, NW, DE, 45141",
-   "department": "",
-   "posted": "2026-12-18",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "trading",
-   "segments_secondary": [
-    "eu_utilities"
-   ],
-   "summary": "RWE is committed to creating a diverse and inclusive environment – we value your passion, your willingness to learn and your desire to thrive. Even if you don't have all the above skills, need flexible working arrangements or other adjustments not yet listed here, we'd love to hear from you.",
-   "responsibilities": [
-    "Take ownership of key Commodity Accounting activities, including month-end closing, P&L analysis and reconciliation of management reporting…",
-    "Analyse complex trading and accounting data, identify discrepancies and root causes, and translate findings into actionable insights.",
-    "Drive end-to-end process optimisation and standardisation, developing efficient, scalable solutions applicable across multiple trading…",
-    "Collaborate with Controlling, Risk, Back Office and Accounting teams to improve data quality, transparency and process efficiency."
-   ],
-   "criteria": [
-    "Join our international Commodity Accounting Gas & LNG team and combine financial expertise with data analytics and process innovation.",
-    "Strong analytical and problem-solving skills, with the ability to quickly understand complex processes, identify root causes and develop solutions.",
-    "Degree or professional qualification in Accounting, Finance, Business Informatics or a comparable field, combined with relevant professional experience.",
-    "Good understanding of financial accounting principles, e.g. IFRS.",
-    "Practical experience in data analytics and working with complex datasets using SQL, Power BI, Power Query, advanced Excel or comparable tools.",
-    "Strong communication and collaboration skills, with fluent written and spoken business English essential for working in our international team."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "Degree",
-   "skills_matched": [
-    "energy trading",
-    "commodities",
-    "risk management",
-    "market analysis",
-    "optimisation",
-    "German",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "communication"
-   ],
-   "score": 64,
-   "reasons": [
-    "Title matches “trading”",
-    "Seniority: senior ✓",
-    "Professional skills 10/54: energy trading, commodities, risk management, market analysis, optimisation, German, english, energy",
-    "Personal skills 1/10: communication",
-    "CV text similarity 26%",
-    "Keywords: P&L, international, flexibility",
-    "Location: Essen, NW, DE, 45141",
-    "Lower-priority role (“data”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-19",
-   "is_new": true,
-   "key": "successfactors:RWE Supply & Trading:1467710233"
-  },
-  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "307119",
@@ -11741,7 +11722,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:OX2:1381181855"
   },
   {
@@ -12508,7 +12489,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309427"
   },
   {
@@ -13643,71 +13624,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "303647",
-   "title": "Senior Development Engineer",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Development-Engineer/303647",
-   "location": "",
-   "department": "",
-   "posted": "2026-09-25",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Siemens Energy and Siemens Gamesa are now Omterra",
-   "responsibilities": [
-    "You will own the technical solutions in assigned development projects.",
-    "Collaborate closely with project teams and project managers to ensure that the products meet specified requirements in line with the…",
-    "Ensure delivery on time and within the agreed scope and budget, and communicate clearly with stakeholders on technical matters.",
-    "Support cross-functional collaboration to contribute to the Product Center of Competence."
-   ],
-   "criteria": [
-    "You have a solid base of experience to draw on, which gives you good intuition in your judgments. You are used to evaluation/correcting other engineers'…",
-    "You have experience with fluid systems.",
-    "You hold a university or master's degree in mechanical engineering, mechatronics, energy technology or an equivalent education.",
-    "You have a good command of Swedish and English, both spoken and written.",
-    "You have a strong interest in working with mechanical systems and can help make working methods and processes more efficient.",
-    "You work carefully and methodically, with the ability to analyze and critically assess products and solutions."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "",
-   "languages": [
-    "Swedish",
-    "English"
-   ],
-   "education": "Master's",
-   "skills_matched": [
-    "decarbonization",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 49,
-   "reasons": [
-    "Title matches “development”",
-    "Seniority: senior ✓",
-    "Professional skills 5/54: decarbonization, english, energy, gas, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 30%",
-    "Location: not stated",
-    "Lower-priority role (“engineer”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-19",
-   "is_new": false,
-   "key": "avature:Siemens Energy:303647"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "308934",
    "title": "Supply Quality Engineer - Commodity Expert CAPEX",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Supply-Quality-Engineer-Commodity-Expert-CAPEX/308934",
@@ -14065,7 +13981,7 @@
    ],
    "deadline_source": "text",
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "key": "smartrecruiters:Statkraft:744000167251689"
   },
   {
@@ -14571,6 +14487,124 @@
    "key": "smartrecruiters:Statkraft:744000157783379"
   },
   {
+   "company": "Valmet",
+   "ats": "workday",
+   "job_id": "R62297",
+   "title": "Vice President, Group Controller",
+   "url": "https://valmet.wd103.myworkdayjobs.com/External/job/Espoo/Vice-President--Group-Controller_R62297",
+   "location": "Espoo",
+   "department": "",
+   "posted": "2026-12-15",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-04",
+   "rating": "C",
+   "segment": "oem",
+   "segments_secondary": [],
+   "summary": "In July 2026, Valmet’s Board of Directors initiated a strategic review of a potential separation of Biomaterial Solutions and Services and Process Performance Solutions into two standalone listed companies. No decision has been made.",
+   "responsibilities": [
+    "Lead Group accounting, consolidation, IFRS policies and reporting, ensuring reliable financial information, effective controls and…",
+    "Oversee Country Finance and Group Tax, ensuring statutory and tax compliance while simplifying the legal entity and local compliance…",
+    "Lead Global Finance Operations across order-to-cash, purchase-to-pay and record-to-report processes, improving quality, efficiency…",
+    "Develop Group business control and performance management, including management reporting, forecasting, annual planning and financial…"
+   ],
+   "criteria": [
+    "At least 10 years of relevant Finance experience in demanding international environments, including significant leadership responsibility.",
+    "Broad expertise in Group accounting and reporting, IFRS, controlling, internal controls, finance operations and performance management.",
+    "Experience leading sizeable international Finance organizations, including senior leaders and specialist teams.",
+    "A strong track record in developing people, organizations, processes and ways of working, including global or shared Finance operations.",
+    "Strong business understanding and the ability to connect financial results with operational and commercial drivers, engage senior leaders and challenge…",
+    "Experience working with external auditors and exposure to Audit Committees or Boards, combined with sound judgment and high integrity."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "10+ years",
+   "languages": [],
+   "education": "Master's (or equivalent)",
+   "skills_matched": [
+    "english"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 40,
+   "reasons": [
+    "Title matches “vice president”",
+    "Seniority: executive ✓",
+    "Professional skills 1/54: english",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 18%",
+    "Keywords: AI, international",
+    "Location: Espoo",
+    "Lower-priority role (“controller”): −25",
+    "Company rated C: +1"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-20",
+   "is_new": true,
+   "key": "workday:Valmet:R62297"
+  },
+  {
+   "company": "Nordea",
+   "ats": "successfactors",
+   "job_id": "1467693633",
+   "title": "Head of Business Data Definitions & Requirements",
+   "url": "https://careers.nordea.com/job/K%C3%B8benhavn-S-Head-of-Business-Data-Definitions-&-Requirements-2300/1467693633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "København S, DK, 2300",
+   "department": "",
+   "posted": "2026-12-18",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [],
+   "summary": "We are looking for a Head of Business Data Definitions & Requirements to build and lead the business requirements and compliance function within Strategic Enterprise Data in GBS.",
+   "responsibilities": [
+    "Build and lead the Business Data Definitions & Requirements team, recruiting and developing strong banking-process expertise.",
+    "Own coherent enterprise business definitions, requirements and acceptance criteria for data products and their generating processes.",
+    "Translate regulatory obligations, commercial needs and strategy into product, process, system and control requirements.",
+    "Centralize party and customer data ownership tasks and requirements, including customer lifecycle process change."
+   ],
+   "criteria": [
+    "Experience leading business requirements, banking process or compliance-related change teams.",
+    "Strong knowledge of the banking industry and deep expertise in one or more key banking processes, particularly Credit / IRB, KYC, CDD or financial crime…",
+    "Ability to translate regulatory and commercial requirements into precise business definitions and implementable process, system and control changes.",
+    "Experience working directly with banking subject-matter experts, service areas and data engineers.",
+    "Strong judgement on completeness, consistency, acceptance criteria and implementation evidence.",
+    "A hands-on leadership approach and the ability to build a new team quickly;"
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "strategy"
+   ],
+   "personal_matched": [
+    "leadership"
+   ],
+   "score": 39,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 1/54: strategy",
+    "Personal skills 1/10: leadership",
+    "CV text similarity 23%",
+    "Location: København S, DK, 2300",
+    "Lower-priority role (“data”): −25",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-20",
+   "is_new": true,
+   "key": "successfactors:Nordea:1467693633"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "309132",
@@ -14877,6 +14911,64 @@
    "first_seen": "2026-12-18",
    "is_new": true,
    "key": "avature:Siemens Energy:308206"
+  },
+  {
+   "company": "Nordea",
+   "ats": "successfactors",
+   "job_id": "1467688533",
+   "title": "Head of Data Asset Portfolio Management",
+   "url": "https://careers.nordea.com/job/K%C3%B8benhavn-S-Head-of-Data-Asset-Portfolio-Management-2300/1467688533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "København S, DK, 2300",
+   "department": "",
+   "posted": "2026-12-18",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "2027-01-01",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [],
+   "summary": "We are looking for a Head of Data Asset Portfolio Management to build and lead the delivery coordination function within Strategic Enterprise Data in Group Business Support. You will turn enterprise data priorities into practical plans, budgets and delivery commitments across service areas.",
+   "responsibilities": [
+    "Build and lead the portfolio team, setting clear responsibilities and developing its banking and delivery capabilities.",
+    "Maintain the enterprise data product delivery roadmap and recommend priorities based on regulatory obligations, commercial objectives…",
+    "Manage delivery budgets, including technology investment-related budgets, and prepare funding recommendations for the CEDAO.",
+    "Coordinate delivery plans with service area leads, enterprise architects and project leads, including changes to business processes."
+   ],
+   "criteria": [
+    "Experience leading teams and coordinating complex banking change across organizational boundaries.",
+    "Strong knowledge of banking industry and deep knowledge of one or more key banking processes, such as credit, customer due diligence, financial crime…",
+    "Practical experience managing portfolios, budgets, dependencies and delivery commitments.",
+    "Ability to connect regulatory and commercial requirements with process change and data delivery.",
+    "Sound judgement in prioritization and funding discussions, and clear communication with senior stakeholders.",
+    "A record of following changes through implementation; delivery-method certifications alone are not sufficient."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "strategy"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 36,
+   "reasons": [
+    "Title matches “portfolio”",
+    "Seniority: executive ✓",
+    "Professional skills 1/54: strategy",
+    "Personal skills 1/10: communication",
+    "CV text similarity 21%",
+    "Location: København S, DK, 2300",
+    "Lower-priority role (“data”): −25",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "text",
+   "first_seen": "2026-12-20",
+   "is_new": true,
+   "key": "successfactors:Nordea:1467688533"
   },
   {
    "company": "Siemens Energy",

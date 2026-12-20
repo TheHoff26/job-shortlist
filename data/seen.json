@@ -17,7 +17,6 @@
  "avature:Siemens Energy:303449": "2026-11-11",
  "avature:Siemens Energy:303556": "2026-11-11",
  "avature:Siemens Energy:303630": "2026-11-11",
- "avature:Siemens Energy:303647": "2026-11-19",
  "avature:Siemens Energy:304062": "2026-12-11",
  "avature:Siemens Energy:304173": "2026-11-11",
  "avature:Siemens Energy:304212": "2026-11-11",
@@ -100,6 +99,7 @@
  "avature:Siemens Energy:307891": "2026-12-10",
  "avature:Siemens Energy:307913": "2026-11-28",
  "avature:Siemens Energy:307915": "2026-12-03",
+ "avature:Siemens Energy:307921": "2026-12-20",
  "avature:Siemens Energy:307968": "2026-11-27",
  "avature:Siemens Energy:308000": "2026-12-10",
  "avature:Siemens Energy:308046": "2026-11-28",
@@ -191,10 +191,10 @@
  "smartrecruiters:Statkraft:744000167894519": "2026-12-19",
  "successfactors:Fortum:1381549655": "2026-12-19",
  "successfactors:Nordea:1467612933": "2026-12-18",
+ "successfactors:Nordea:1467688533": "2026-12-20",
+ "successfactors:Nordea:1467693633": "2026-12-20",
  "successfactors:OX2:1376885755": "2026-11-14",
  "successfactors:OX2:1381181855": "2026-12-16",
- "successfactors:RWE Supply & Trading:1467710233": "2026-12-19",
- "successfactors:RWE:1467710233": "2026-12-19",
  "teamtailor:Adven:8772347": "2026-11-21",
  "teamtailor:Alight:8610267": "2026-11-02",
  "teamtailor:Bulk Infrastructure:8848564": "2026-12-18",
@@ -210,5 +210,7 @@
  "teamtailor:atNorth:8670021": "2026-11-11",
  "teamtailor:atNorth:8843920": "2026-12-05",
  "teamtailor:atNorth:8905268": "2026-12-19",
- "workday:Stora Enso:JR113215": "2026-12-18"
+ "workday:Stora Enso:JR113215": "2026-12-18",
+ "workday:Valmet:R62297": "2026-12-20",
+ "workday:Valmet:R62497": "2026-12-20"
 }
