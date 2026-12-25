@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-24T12:12+00:00",
-  "total_matches": 210,
-  "new_matches": 28,
+  "generated": "2026-12-25T12:05+00:00",
+  "total_matches": 214,
+  "new_matches": 29,
   "companies": [
    {
     "company": "Fortum",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 5,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -91,9 +91,9 @@
    {
     "company": "Valmet",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='valmet.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/valmet/External/jobs (Caused by ResponseError('too many 429 error responses')",
+    "ok": true,
+    "count": 20,
+    "error": "",
     "source": "https://valmet.wd103.myworkdayjobs.com/en-US/External",
     "careers_url": "https://valmet.com/careers",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 6,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 6,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -871,9 +871,9 @@
    {
     "company": "MB Energy",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='mabanaft.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mabanaft/Mabanaft/jobs (Caused by ResponseError('too many 429 error responses",
+    "ok": true,
+    "count": 3,
+    "error": "",
     "source": "https://mabanaft.wd3.myworkdayjobs.com/en-US/Mabanaft",
     "careers_url": "https://mabanaft.wd3.myworkdayjobs.com/en-US/Mabanaft/jobs",
     "note": "",
@@ -1965,7 +1965,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "key": "teamtailor:atNorth:8918052"
   },
   {
@@ -2870,78 +2870,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "308965",
-   "title": "Head of Controls & Digitalization Germany (f/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Controls-Digitalization-Germany-f-m-d/308965",
-   "location": "",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As the Head of Gas Services Controls and Digitalization Germany, you will take full strategic, general, and operational leadership of the Controls & Digitalization business across the region. Reporting directly to the Vice President of Controls & Digitalization Europe & Africa, you will be accountable for regional…",
-   "responsibilities": [
-    "Country: Germany",
-    "State/Province/County: Berlin",
-    "City: Berlin",
-    "State/Province/County: North Rhine Westfalia"
-   ],
-   "criteria": [
-    "Bachelor’s degree (or equivalent experience) in Engineering, Technology, Business Management, or a related field.",
-    "Extensive background in sales, service, or project execution within the power generation industry (required).",
-    "Proven track record of strategic planning and execution; prior direct P&L responsibility is highly desirable.",
-    "Strong track record of leading and developing diverse, multicultural teams across remote and local settings.",
-    "Demonstrated success in direct sales, aftermarket services, or complex, multi-disciplinary project execution.",
-    "Exceptional communication and interpersonal skills, with the ability to influence stakeholders at senior executive levels."
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [
-    "English",
-    "German"
-   ],
-   "education": "Bachelor's (or equivalent)",
-   "skills_matched": [
-    "decarbonization",
-    "business development",
-    "partnerships",
-    "strategy",
-    "German",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 96,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 9/54: decarbonization, business development, partnerships, strategy, German, english, energy, gas",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 39%",
-    "Keywords: P&L",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-10",
-   "is_new": false,
-   "key": "avature:Siemens Energy:308965"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "305337",
    "title": "Senior Portfolio Manager (f/m/d) Strategy & Growth",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Portfolio-Manager-f-m-d-Strategy-Growth/305337",
@@ -3213,73 +3141,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "306817",
-   "title": "Head of Incubator (f/m/d)",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Incubator-f-m-d/306817",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-13",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As Head of Incubator (f/m/d) within Omnivise Portfolio & Products, you will lead a small, autonomous and cross-functional team dedicated to turning promising ideas into validated business opportunities. Your day will combine customer discovery, technology scouting, experimentation and stakeholder collaboration across…",
-   "responsibilities": [
-    "Country: Germany",
-    "State/Province/County: Baden-Wuerttemberg",
-    "City: Karlsruhe",
-    "State/Province/County: Berlin"
-   ],
-   "criteria": [
-    "University degree in engineering, computer science, business administration, industrial engineering or a comparable discipline",
-    "Experience in innovation management, venture building, product discovery, technology development, entrepreneurship or new-business creation",
-    "Knowledge of industrial technology, automation, software, digital products and platforms combined with expertise in customer discovery, rapid experimentation…",
-    "Strong commercial understanding, stakeholder management, leadership, storytelling, communication and influencing capabilities in complex cross-functional…",
-    "Pragmatic, hands-on mindset with the ability to work effectively under uncertainty, make evidence-based decisions and drive disciplined execution",
-    "Fluency in English and ability to collaborate successfully within a global and culturally diverse organization"
-   ],
-   "nice_to_have": [],
-   "seniority": "executive",
-   "years_experience": "",
-   "languages": [
-    "English"
-   ],
-   "education": "Degree",
-   "skills_matched": [
-    "decarbonization",
-    "stakeholder management",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 95,
-   "reasons": [
-    "Title matches “head of”",
-    "Seniority: executive ✓",
-    "Professional skills 6/54: decarbonization, stakeholder management, english, energy, gas, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 35%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-18",
-   "is_new": false,
-   "key": "avature:Siemens Energy:306817"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "309072",
    "title": "Head of Production Planning and Control (f/m/d)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Production-Planning-and-Control-f-m-d/309072",
@@ -3406,7 +3267,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309765"
   },
   {
@@ -4344,7 +4205,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "key": "smartrecruiters:Statkraft:744000168202439"
   },
   {
@@ -6674,73 +6535,6 @@
   {
    "company": "EQT Infrastructure",
    "ats": "greenhouse",
-   "job_id": "4969731101",
-   "title": "Team Lead – Evergreen Product Management, Private Capital",
-   "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969731101",
-   "location": "London, England, United Kingdom",
-   "department": "GWS Product Management (Cost Center)",
-   "posted": "2026-09-07",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [
-    "portfolio"
-   ],
-   "summary": "As Team Lead for Private Capital Evergreen Product Management, you will set the strategic direction for a global team while remaining hands-on in shaping product narratives and fundraising deliverables that resonate with investors and distributors worldwide. You will be the senior point of accountability for private…",
-   "responsibilities": [
-    "Lead, mentor and develop the global Private Capital EPM team, establishing clear direction, quality standards and a culture of…",
-    "Own product positioning for EQT's private capital evergreen offerings, ensuring a differentiated, consistent narrative across regions and…",
-    "Oversee core fundraising assets and product lifecycle deliverables, ensuring all materials are accurate, compelling and ready for external…",
-    "Lead EPM's contribution to investor diligence, complex product-related RFI responses, distributor onboarding and selected client…"
-   ],
-   "criteria": [
-    "You are a thoughtful, commercially minded leader with deep private markets knowledge (ideally within private equity) and a genuine commitment to developing…",
-    "You bring both the strategic perspective to set direction and the hands-on rigour to deliver consistently at a high level.",
-    "Significant experience in private markets product management, with a strong understanding of private equitycapital products, fundraising processes and investor…",
-    "Proven experience in a senior product management role, with demonstrated ability to own complex deliverables end-to-end.",
-    "Experience leading and developing a team, with the ability to set clear priorities, foster collaboration and hold high standards.",
-    "Strong commercial judgement and the ability to translate complex information into clear, compelling product narratives for diverse audiences."
-   ],
-   "nice_to_have": [
-    "Familiarity with evergreen or semi-liquid fund structures and their specific fundraising and distribution dynamics.",
-    "Private wealth experience.",
-    "Experience working across multiple geographies or within a global organisation."
-   ],
-   "seniority": "lead",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "partnerships",
-    "strategy",
-    "optimisation"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication",
-    "entrepreneurial"
-   ],
-   "score": 83,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: lead ✓",
-    "Professional skills 3/54: partnerships, strategy, optimisation",
-    "Personal skills 3/10: leadership, communication, entrepreneurial",
-    "CV text similarity 18%",
-    "Location: London, England, United Kingdom",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "greenhouse:EQT Infrastructure:4969731101"
-  },
-  {
-   "company": "EQT Infrastructure",
-   "ats": "greenhouse",
    "job_id": "4969805101",
    "title": "Team Lead – Evergreen Product Management, Private Capital",
    "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969805101",
@@ -6804,6 +6598,73 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "greenhouse:EQT Infrastructure:4969805101"
+  },
+  {
+   "company": "EQT Infrastructure",
+   "ats": "greenhouse",
+   "job_id": "4969731101",
+   "title": "Team Lead – Evergreen Product Management, Private Capital",
+   "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969731101",
+   "location": "London, England, United Kingdom",
+   "department": "GWS Product Management (Cost Center)",
+   "posted": "2026-09-07",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [
+    "portfolio"
+   ],
+   "summary": "As Team Lead for Private Capital Evergreen Product Management, you will set the strategic direction for a global team while remaining hands-on in shaping product narratives and fundraising deliverables that resonate with investors and distributors worldwide. You will be the senior point of accountability for private…",
+   "responsibilities": [
+    "Lead, mentor and develop the global Private Capital EPM team, establishing clear direction, quality standards and a culture of…",
+    "Own product positioning for EQT's private capital evergreen offerings, ensuring a differentiated, consistent narrative across regions and…",
+    "Oversee core fundraising assets and product lifecycle deliverables, ensuring all materials are accurate, compelling and ready for external…",
+    "Lead EPM's contribution to investor diligence, complex product-related RFI responses, distributor onboarding and selected client…"
+   ],
+   "criteria": [
+    "You are a thoughtful, commercially minded leader with deep private markets knowledge (ideally within private equity) and a genuine commitment to developing…",
+    "You bring both the strategic perspective to set direction and the hands-on rigour to deliver consistently at a high level.",
+    "Significant experience in private markets product management, with a strong understanding of private equitycapital products, fundraising processes and investor…",
+    "Proven experience in a senior product management role, with demonstrated ability to own complex deliverables end-to-end.",
+    "Experience leading and developing a team, with the ability to set clear priorities, foster collaboration and hold high standards.",
+    "Strong commercial judgement and the ability to translate complex information into clear, compelling product narratives for diverse audiences."
+   ],
+   "nice_to_have": [
+    "Familiarity with evergreen or semi-liquid fund structures and their specific fundraising and distribution dynamics.",
+    "Private wealth experience.",
+    "Experience working across multiple geographies or within a global organisation."
+   ],
+   "seniority": "lead",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "partnerships",
+    "strategy",
+    "optimisation"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication",
+    "entrepreneurial"
+   ],
+   "score": 83,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: lead ✓",
+    "Professional skills 3/54: partnerships, strategy, optimisation",
+    "Personal skills 3/10: leadership, communication, entrepreneurial",
+    "CV text similarity 18%",
+    "Location: London, England, United Kingdom",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-11-11",
+   "is_new": false,
+   "key": "greenhouse:EQT Infrastructure:4969731101"
   },
   {
    "company": "Siemens Energy",
@@ -7824,6 +7685,76 @@
    "first_seen": "2026-12-24",
    "is_new": true,
    "key": "workday:Stora Enso:JR113215"
+  },
+  {
+   "company": "MB Energy",
+   "ats": "workday",
+   "job_id": "REQ5000309636",
+   "title": "Business Development Manager – Commercial Road Transport (m/f/d)",
+   "url": "https://mabanaft.wd3.myworkdayjobs.com/Mabanaft/job/Hamburg---Am-Strandkai/Business-Development-Manager---Commercial-Road-Transport--m-f-d-_REQ5000309636",
+   "location": "Hamburg - Am Strandkai",
+   "department": "",
+   "posted": "2026-11-26",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "trading",
+   "segments_secondary": [
+    "portfolio"
+   ],
+   "summary": "Let’s shape the future of the energy industry together!",
+   "responsibilities": [
+    "Drive acquisition projects: Take ownership of assigned acquisition projects, from initial assessment and business case development through…",
+    "Assess opportunities: Evaluate acquisition targets for commercial fit, value and risk, challenge key assumptions and translate your…",
+    "Lead due diligence: Coordinate cross-functional workstreams, identify gaps and risks and ensure open issues are resolved or escalated with…",
+    "Contribute to negotiations: Prepare commercial negotiations and take an active role in discussions with sellers and partners within your…"
+   ],
+   "criteria": [
+    "Ability to work freely: flexible working hours and individual remote work arrangement",
+    "Open corporate culture: at heart, a family-owned company with drive, a culture of lived tolerance, speak-up mentality and strong team spirit on the path to a…",
+    "Educational background: A degree in engineering, business administration, IT, marketing, or a related field.",
+    "Acquisition experience: You bring hands-on experience in acquisitions or M&A and have independently owned transaction steps or workstreams.",
+    "Relevant industry exposure: Experience in fuels, service stations, truckstops, fuel cards or adjacent energy or mobility businesses is an advantage, but not a…",
+    "International perspective: Experience working across countries or supporting integration projects is beneficial."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "education": "Degree",
+   "skills_matched": [
+    "business development",
+    "M&A",
+    "strategy",
+    "German",
+    "english",
+    "energy",
+    "gas",
+    "biofuels"
+   ],
+   "personal_matched": [
+    "entrepreneurial"
+   ],
+   "score": 77,
+   "reasons": [
+    "Title matches “business development”",
+    "Seniority: not stated",
+    "Professional skills 8/54: business development, M&A, strategy, German, english, energy, gas, biofuels",
+    "Personal skills 1/10: entrepreneurial",
+    "CV text similarity 34%",
+    "Keywords: international",
+    "Location: Hamburg - Am Strandkai",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "key": "workday:MB Energy:REQ5000309636"
   },
   {
    "company": "Siemens Energy",
@@ -9670,6 +9601,68 @@
    "key": "avature:Siemens Energy:305866"
   },
   {
+   "company": "Valmet",
+   "ats": "workday",
+   "job_id": "R62497",
+   "title": "Director, M&A and Corporate Law",
+   "url": "https://valmet.wd103.myworkdayjobs.com/External/job/Espoo/Director--M-A-and-Corporate-Law_R62497",
+   "location": "Espoo",
+   "department": "",
+   "posted": "2026-12-14",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-04",
+   "rating": "C",
+   "segment": "oem",
+   "segments_secondary": [],
+   "summary": "We also expect you to align with Valmet’s Leadership Principles - practical behaviours that guide how we lead, collaborate, and succeed together:",
+   "responsibilities": [
+    "Act as a core member of deal teams, providing in-house legal support throughout the entire M&A lifecycle from initial evaluation to closing…",
+    "Draft, review, and negotiate transaction documents, including SPAs, APAs, JV agreements, and related documents.",
+    "Conduct and oversee legal due diligence on target companies, identifying risks and recommending solutions.",
+    "Advise on deal structuring, regulatory compliance, and corporate governance."
+   ],
+   "criteria": [
+    "Beyond M&A work, you will also support broader corporate legal matters, including legal entity governance and financing, as needed and aligned with your…",
+    "Strong expertise in cross-border M&A transactions.",
+    "Solid knowledge of corporate law, contract law, and relevant regulatory frameworks.",
+    "Familiarity with competition law is considered an advantage.",
+    "A solution-oriented, hands-on mindset with a “make things happen” attitude.",
+    "Positive energy and strong communication skills."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "7+ years",
+   "languages": [],
+   "education": "Degree",
+   "skills_matched": [
+    "M&A",
+    "strategy",
+    "english",
+    "energy"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 72,
+   "reasons": [
+    "Title matches “M&A”",
+    "Seniority: executive ✓",
+    "Professional skills 4/54: M&A, strategy, english, energy",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 15%",
+    "Keywords: international",
+    "Location: Espoo",
+    "Company rated C: +1"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "key": "workday:Valmet:R62497"
+  },
+  {
    "company": "Fortum",
    "ats": "successfactors",
    "job_id": "1381549655",
@@ -10370,7 +10363,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "key": "smartrecruiters:Statkraft:744000168178269"
   },
   {
@@ -10619,6 +10612,68 @@
    "first_seen": "2026-12-18",
    "is_new": false,
    "key": "avature:Siemens Energy:308784"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "302316",
+   "title": "Commercial Project Officer",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Project-Officer/302316",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-25",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Siemens Energy High Voltage Switchgear Co., Ltd., Shanghai",
+   "responsibilities": [
+    "You will support bidding activities by reviewing commercial contract deviations, validating project costs and profitability, and…",
+    "You will collaborate with legal and tax experts to clarify contract terms, export business requirements, and onshore service-related topics.",
+    "You will manage key SAP transactions including order intake, billing, delivery notes, change orders, and customer claim management.",
+    "You will partner with Project Managers to monitor project costs, identify commercial risks, prepare risk reports, and support revenue…"
+   ],
+   "criteria": [
+    "You hold a Bachelor's degree or above in Finance, Contract Law, International Trade, or a related field, supported by solid practical knowledge.",
+    "You bring more than 3 years of professional experience in commercial project management, business controlling, or a similar commercial finance role.",
+    "You have strong communication and negotiation skills and work effectively with cross-functional stakeholders.",
+    "You are comfortable working in English in a professional environment.",
+    "Experience with SAP SD, CO, and FI modules is a plus. Digital capabilities such as Power BI, SQL, or experience applying AI solutions are highly valued."
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "3+ years",
+   "languages": [],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "energy transition",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 68,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 4/54: energy transition, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 32%",
+    "Keywords: AI, international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "key": "avature:Siemens Energy:302316"
   },
   {
    "company": "Siemens Energy",
@@ -11756,7 +11811,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "key": "teamtailor:Danske Commodities:8918200"
   },
   {
@@ -14032,6 +14087,70 @@
    "key": "smartrecruiters:Statkraft:744000167251689"
   },
   {
+   "company": "MB Energy",
+   "ats": "workday",
+   "job_id": "REQ5000309641",
+   "title": "Senior Manager People Strategy (m/w/d)",
+   "url": "https://mabanaft.wd3.myworkdayjobs.com/Mabanaft/job/Hamburg---Am-Strandkai/People-Manager-Strategy_REQ5000309641-1",
+   "location": "Hamburg - Am Strandkai",
+   "department": "",
+   "posted": "2026-12-09",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "trading",
+   "segments_secondary": [
+    "portfolio"
+   ],
+   "summary": "Als Senior Manager People Strategy (m/w/d) arbeitest du eng mit unserer Head of People & Communications zusammen und gestaltest die strategische Weiterentwicklung unserer globalen People Agenda aktiv mit. Du übersetzt langfristige Ziele in konkrete Initiativen, schaffst Transparenz über Prioritäten und Fortschritte…",
+   "responsibilities": [
+    "People Strategy gestalten: Du entwickelst unsere People-Strategie weiter und übersetzt strategische Prioritäten in eine integrierte Roadmap…",
+    "Strategische Projekte steuern: Du leitest ausgewählte People-Projekte von der Konzeption bis zur erfolgreichen Umsetzung.",
+    "Portfolio Management etablieren: Du schaffst Transparenz über Fortschritt, Risiken, Abhängigkeiten und Ressourcen innerhalb unseres…",
+    "Management Reporting verantworten: Du bereitest Entscheidungsgrundlagen, Präsentationen und Executive Briefings für das Senior Management…"
+   ],
+   "criteria": [
+    "Studium: Du hast ein erfolgreich abgeschlossenes Studium, beispielsweise in Betriebswirtschaft, Wirtschaftspsychologie, Human Resources oder in einem…",
+    "Strategie & Umsetzung: Du hast Erfahrung darin, strategische Ziele in Roadmaps, Governance-Strukturen und messbare Initiativen zu übersetzen und erfolgreich…",
+    "Projekt- und Programmmanagement: Du steuerst komplexe Projekte souverän und bringst Erfahrung im Stakeholder- sowie Risikomanagement mit.",
+    "Hands-on-Mentalität: Du entwickelst nicht nur Konzepte, sondern übernimmst Verantwortung für die Umsetzung und sorgst dafür, dass Projekte erfolgreich ins Ziel…",
+    "Auch wenn du nicht alle der oben genannten Anforderungen erfüllst, ermutigen wir dich zu einer Bewerbung, wenn du in deinen Erfahrungen einen Mehrwert für…"
+   ],
+   "nice_to_have": [
+    "Studium: Du hast ein erfolgreich abgeschlossenes Studium, beispielsweise in Betriebswirtschaft, Wirtschaftspsychologie, Human Resources…",
+    "Berufserfahrung: Du verfügst über mehrjährige Berufserfahrung in den Bereichen Strategy, Transformation, Portfolio Management oder einer…",
+    "Strategie & Umsetzung: Du hast Erfahrung darin, strategische Ziele in Roadmaps, Governance-Strukturen und messbare Initiativen zu…"
+   ],
+   "seniority": "senior",
+   "years_experience": "",
+   "languages": [
+    "English (plus)",
+    "German (plus)"
+   ],
+   "education": "Degree (or equivalent)",
+   "skills_matched": [
+    "strategy",
+    "energy"
+   ],
+   "personal_matched": [],
+   "score": 46,
+   "reasons": [
+    "Title matches “strategy”",
+    "Seniority: senior ✓",
+    "Professional skills 2/54: strategy, energy",
+    "Personal skills 0/10",
+    "CV text similarity 10%",
+    "Location: Hamburg - Am Strandkai",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "key": "workday:MB Energy:REQ5000309641"
+  },
+  {
    "company": "Bulk Infrastructure",
    "ats": "teamtailor",
    "job_id": "8848564",
@@ -14400,6 +14519,66 @@
    "key": "smartrecruiters:Statkraft:744000157783379"
   },
   {
+   "company": "Valmet",
+   "ats": "workday",
+   "job_id": "R62297",
+   "title": "Vice President, Group Controller",
+   "url": "https://valmet.wd103.myworkdayjobs.com/External/job/Espoo/Vice-President--Group-Controller_R62297",
+   "location": "Espoo",
+   "department": "",
+   "posted": "2026-12-15",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-04",
+   "rating": "C",
+   "segment": "oem",
+   "segments_secondary": [],
+   "summary": "In July 2026, Valmet’s Board of Directors initiated a strategic review of a potential separation of Biomaterial Solutions and Services and Process Performance Solutions into two standalone listed companies. No decision has been made.",
+   "responsibilities": [
+    "Lead Group accounting, consolidation, IFRS policies and reporting, ensuring reliable financial information, effective controls and…",
+    "Oversee Country Finance and Group Tax, ensuring statutory and tax compliance while simplifying the legal entity and local compliance…",
+    "Lead Global Finance Operations across order-to-cash, purchase-to-pay and record-to-report processes, improving quality, efficiency…",
+    "Develop Group business control and performance management, including management reporting, forecasting, annual planning and financial…"
+   ],
+   "criteria": [
+    "At least 10 years of relevant Finance experience in demanding international environments, including significant leadership responsibility.",
+    "Broad expertise in Group accounting and reporting, IFRS, controlling, internal controls, finance operations and performance management.",
+    "Experience leading sizeable international Finance organizations, including senior leaders and specialist teams.",
+    "A strong track record in developing people, organizations, processes and ways of working, including global or shared Finance operations.",
+    "Strong business understanding and the ability to connect financial results with operational and commercial drivers, engage senior leaders and challenge…",
+    "Experience working with external auditors and exposure to Audit Committees or Boards, combined with sound judgment and high integrity."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "10+ years",
+   "languages": [],
+   "education": "Master's (or equivalent)",
+   "skills_matched": [
+    "english"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 40,
+   "reasons": [
+    "Title matches “vice president”",
+    "Seniority: executive ✓",
+    "Professional skills 1/54: english",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 18%",
+    "Keywords: AI, international",
+    "Location: Espoo",
+    "Lower-priority role (“controller”): −25",
+    "Company rated C: +1"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "key": "workday:Valmet:R62297"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "309132",
@@ -14706,6 +14885,72 @@
    "first_seen": "2026-12-18",
    "is_new": false,
    "key": "avature:Siemens Energy:308206"
+  },
+  {
+   "company": "MB Energy",
+   "ats": "workday",
+   "job_id": "REQ5000309655",
+   "title": "M&A Volljurist (m/w/d)",
+   "url": "https://mabanaft.wd3.myworkdayjobs.com/Mabanaft/job/Hamburg---Am-Strandkai/M-A-Volljurist--m-w-d-_REQ5000309655",
+   "location": "Hamburg - Am Strandkai",
+   "department": "",
+   "posted": "2026-12-10",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "trading",
+   "segments_secondary": [
+    "portfolio"
+   ],
+   "summary": "Als M&A Volljurist (m/w/d) bist du Teil unseres Legal Teams und unterstützt gleichzeitig eine dedizierte M&A-Taskforce bei der Umsetzung unserer Wachstumsstrategie. In dieser neu geschaffenen Position begleitest du Unternehmensakquisitionen von der ersten Prüfung bis zur erfolgreichen Integration und arbeitest eng mit…",
+   "responsibilities": [
+    "M&A-Transaktionen begleiten: Du berätst bei Unternehmens- und Beteiligungserwerben und verantwortest rechtliche Teilprojekte entlang des…",
+    "Legal Due Diligence steuern: Du koordinierst und führst rechtliche Due-Diligence-Prüfungen durch, identifizierst Risiken und entwickelst…",
+    "Vertragsverhandlungen führen: Du erstellst, prüfst und verhandelst Transaktionsdokumente wie Share Purchase Agreements (SPAs), Asset…",
+    "Rechtliche Risiken bewerten: Du berätst interne Stakeholder zu rechtlichen Fragestellungen und unterstützt bei der Entwicklung…"
+   ],
+   "criteria": [
+    "Volljurist*in: Du hast das erste und zweite Staatsexamen erfolgreich abgeschlossen.",
+    "Berufserfahrung: Du verfügst über mehrere Jahre Erfahrung im Bereich M&A und Gesellschaftsrecht, idealerweise in einer Wirtschaftskanzlei und/oder einem…",
+    "Transaktionserfahrung: Du hast praktische Erfahrung bei Unternehmenskäufen, Due-Diligence-Prozessen und komplexen Transaktionsprojekten gesammelt.",
+    "Juristische Expertise: Du verfügst über sehr gute Kenntnisse im Gesellschafts- und Vertragsrecht.",
+    "Hands-on-Mentalität: Du übernimmst Verantwortung und trägst aktiv zum Erfolg von Projekten bei.",
+    "Auch wenn du nicht alle der oben genannten Anforderungen erfüllst, ermutigen wir dich zu einer Bewerbung, wenn du in deinen Erfahrungen einen Mehrwert für…"
+   ],
+   "nice_to_have": [
+    "Volljurist*in: Du hast das erste und zweite Staatsexamen erfolgreich abgeschlossen.",
+    "Berufserfahrung: Du verfügst über mehrere Jahre Erfahrung im Bereich M&A und Gesellschaftsrecht, idealerweise in einer Wirtschaftskanzlei…",
+    "Transaktionserfahrung: Du hast praktische Erfahrung bei Unternehmenskäufen, Due-Diligence-Prozessen und komplexen Transaktionsprojekten…"
+   ],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English (plus)",
+    "German (plus)"
+   ],
+   "education": "",
+   "skills_matched": [
+    "M&A",
+    "strategy",
+    "energy"
+   ],
+   "personal_matched": [],
+   "score": 36,
+   "reasons": [
+    "Title matches “M&A”",
+    "Seniority: not stated",
+    "Professional skills 3/54: M&A, strategy, energy",
+    "Personal skills 0/10",
+    "CV text similarity 6%",
+    "Location: Hamburg - Am Strandkai",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-25",
+   "is_new": true,
+   "key": "workday:MB Energy:REQ5000309655"
   },
   {
    "company": "Siemens Energy",
