@@ -4,7 +4,6 @@
  "avature:Siemens Energy:302181": "2026-11-11",
  "avature:Siemens Energy:302316": "2026-12-25",
  "avature:Siemens Energy:302471": "2026-12-04",
- "avature:Siemens Energy:302655": "2026-11-11",
  "avature:Siemens Energy:302855": "2026-11-11",
  "avature:Siemens Energy:302881": "2026-12-04",
  "avature:Siemens Energy:302941": "2026-11-18",
@@ -93,7 +92,6 @@
  "avature:Siemens Energy:307891": "2026-12-10",
  "avature:Siemens Energy:307913": "2026-11-28",
  "avature:Siemens Energy:307915": "2026-12-03",
- "avature:Siemens Energy:307921": "2026-12-20",
  "avature:Siemens Energy:307968": "2026-11-27",
  "avature:Siemens Energy:308000": "2026-12-10",
  "avature:Siemens Energy:308059": "2026-12-18",
@@ -186,6 +184,7 @@
  "successfactors:Fortum:1381549655": "2026-12-19",
  "successfactors:Neste:1460942800": "2026-12-24",
  "successfactors:Nordea:1459782133": "2026-12-24",
+ "successfactors:OMV:1386412033": "2026-12-26",
  "successfactors:OX2:1376885755": "2026-11-14",
  "successfactors:OX2:1381181855": "2026-12-16",
  "successfactors:OX2:1382073555": "2026-12-23",
@@ -206,11 +205,5 @@
  "teamtailor:atNorth:8670021": "2026-11-11",
  "teamtailor:atNorth:8843920": "2026-12-05",
  "teamtailor:atNorth:8905268": "2026-12-19",
- "teamtailor:atNorth:8918052": "2026-12-21",
- "workday:MB Energy:REQ5000309636": "2026-12-25",
- "workday:MB Energy:REQ5000309641": "2026-12-25",
- "workday:MB Energy:REQ5000309655": "2026-12-25",
- "workday:Stora Enso:JR113215": "2026-12-24",
- "workday:Valmet:R62297": "2026-12-25",
- "workday:Valmet:R62497": "2026-12-25"
+ "teamtailor:atNorth:8918052": "2026-12-21"
 }
