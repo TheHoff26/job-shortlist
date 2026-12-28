@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-27T11:43+00:00",
-  "total_matches": 208,
-  "new_matches": 11,
+  "generated": "2026-12-28T13:55+00:00",
+  "total_matches": 209,
+  "new_matches": 7,
   "companies": [
    {
     "company": "Fortum",
@@ -20,7 +20,7 @@
     "company": "Neste",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 4,
     "error": "",
     "source": "https://jobs.neste.com",
     "careers_url": "https://www.neste.com/careers",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 6,
+    "count": 8,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -104,8 +104,8 @@
     "company": "Metso",
     "ats": "successfactors",
     "ok": true,
-    "count": 1,
-    "error": "",
+    "count": 0,
+    "error": "no matching open positions (or wrong id)",
     "source": "https://careers.metso.com",
     "careers_url": "https://www.metso.com/careers",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 7,
+    "count": 6,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 7,
+    "count": 6,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -512,7 +512,7 @@
     "company": "atNorth",
     "ats": "teamtailor",
     "ok": true,
-    "count": 5,
+    "count": 4,
     "error": "",
     "source": "https://careers.atnorth.com",
     "careers_url": "https://careers.atnorth.com/jobs",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 4,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -1619,7 +1619,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:310078"
   },
   {
@@ -2520,7 +2520,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:Neste:1460942800"
   },
   {
@@ -4542,7 +4542,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309606"
   },
   {
@@ -5133,7 +5133,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309814"
   },
   {
@@ -5664,7 +5664,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309345"
   },
   {
@@ -6541,73 +6541,6 @@
   {
    "company": "EQT Infrastructure",
    "ats": "greenhouse",
-   "job_id": "4969731101",
-   "title": "Team Lead – Evergreen Product Management, Private Capital",
-   "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969731101",
-   "location": "London, England, United Kingdom",
-   "department": "GWS Product Management (Cost Center)",
-   "posted": "2026-09-07",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [
-    "portfolio"
-   ],
-   "summary": "As Team Lead for Private Capital Evergreen Product Management, you will set the strategic direction for a global team while remaining hands-on in shaping product narratives and fundraising deliverables that resonate with investors and distributors worldwide. You will be the senior point of accountability for private…",
-   "responsibilities": [
-    "Lead, mentor and develop the global Private Capital EPM team, establishing clear direction, quality standards and a culture of…",
-    "Own product positioning for EQT's private capital evergreen offerings, ensuring a differentiated, consistent narrative across regions and…",
-    "Oversee core fundraising assets and product lifecycle deliverables, ensuring all materials are accurate, compelling and ready for external…",
-    "Lead EPM's contribution to investor diligence, complex product-related RFI responses, distributor onboarding and selected client…"
-   ],
-   "criteria": [
-    "You are a thoughtful, commercially minded leader with deep private markets knowledge (ideally within private equity) and a genuine commitment to developing…",
-    "You bring both the strategic perspective to set direction and the hands-on rigour to deliver consistently at a high level.",
-    "Significant experience in private markets product management, with a strong understanding of private equitycapital products, fundraising processes and investor…",
-    "Proven experience in a senior product management role, with demonstrated ability to own complex deliverables end-to-end.",
-    "Experience leading and developing a team, with the ability to set clear priorities, foster collaboration and hold high standards.",
-    "Strong commercial judgement and the ability to translate complex information into clear, compelling product narratives for diverse audiences."
-   ],
-   "nice_to_have": [
-    "Familiarity with evergreen or semi-liquid fund structures and their specific fundraising and distribution dynamics.",
-    "Private wealth experience.",
-    "Experience working across multiple geographies or within a global organisation."
-   ],
-   "seniority": "lead",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "partnerships",
-    "strategy",
-    "optimisation"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication",
-    "entrepreneurial"
-   ],
-   "score": 83,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: lead ✓",
-    "Professional skills 3/54: partnerships, strategy, optimisation",
-    "Personal skills 3/10: leadership, communication, entrepreneurial",
-    "CV text similarity 18%",
-    "Location: London, England, United Kingdom",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "greenhouse:EQT Infrastructure:4969731101"
-  },
-  {
-   "company": "EQT Infrastructure",
-   "ats": "greenhouse",
    "job_id": "4969805101",
    "title": "Team Lead – Evergreen Product Management, Private Capital",
    "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969805101",
@@ -6671,6 +6604,73 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "key": "greenhouse:EQT Infrastructure:4969805101"
+  },
+  {
+   "company": "EQT Infrastructure",
+   "ats": "greenhouse",
+   "job_id": "4969731101",
+   "title": "Team Lead – Evergreen Product Management, Private Capital",
+   "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4969731101",
+   "location": "London, England, United Kingdom",
+   "department": "GWS Product Management (Cost Center)",
+   "posted": "2026-09-07",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "pe",
+   "segments_secondary": [
+    "portfolio"
+   ],
+   "summary": "As Team Lead for Private Capital Evergreen Product Management, you will set the strategic direction for a global team while remaining hands-on in shaping product narratives and fundraising deliverables that resonate with investors and distributors worldwide. You will be the senior point of accountability for private…",
+   "responsibilities": [
+    "Lead, mentor and develop the global Private Capital EPM team, establishing clear direction, quality standards and a culture of…",
+    "Own product positioning for EQT's private capital evergreen offerings, ensuring a differentiated, consistent narrative across regions and…",
+    "Oversee core fundraising assets and product lifecycle deliverables, ensuring all materials are accurate, compelling and ready for external…",
+    "Lead EPM's contribution to investor diligence, complex product-related RFI responses, distributor onboarding and selected client…"
+   ],
+   "criteria": [
+    "You are a thoughtful, commercially minded leader with deep private markets knowledge (ideally within private equity) and a genuine commitment to developing…",
+    "You bring both the strategic perspective to set direction and the hands-on rigour to deliver consistently at a high level.",
+    "Significant experience in private markets product management, with a strong understanding of private equitycapital products, fundraising processes and investor…",
+    "Proven experience in a senior product management role, with demonstrated ability to own complex deliverables end-to-end.",
+    "Experience leading and developing a team, with the ability to set clear priorities, foster collaboration and hold high standards.",
+    "Strong commercial judgement and the ability to translate complex information into clear, compelling product narratives for diverse audiences."
+   ],
+   "nice_to_have": [
+    "Familiarity with evergreen or semi-liquid fund structures and their specific fundraising and distribution dynamics.",
+    "Private wealth experience.",
+    "Experience working across multiple geographies or within a global organisation."
+   ],
+   "seniority": "lead",
+   "years_experience": "",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "partnerships",
+    "strategy",
+    "optimisation"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication",
+    "entrepreneurial"
+   ],
+   "score": 83,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: lead ✓",
+    "Professional skills 3/54: partnerships, strategy, optimisation",
+    "Personal skills 3/10: leadership, communication, entrepreneurial",
+    "CV text similarity 18%",
+    "Location: London, England, United Kingdom",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-11-11",
+   "is_new": false,
+   "key": "greenhouse:EQT Infrastructure:4969731101"
   },
   {
    "company": "Siemens Energy",
@@ -6926,8 +6926,71 @@
    ],
    "deadline_source": "text",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:Nordea:1459782133"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "302004",
+   "title": "Production Manager - Investment Casting",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Production-Manager-Investment-Casting/302004",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-18",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Manufacturing Manager with Omterra, you guide and lead a diverse and dedicated workforce in the manufacturing of critical components through the investment casting process! You will own the manufacturing effort by working closely with other departments to ensure the highest levels of quality are achieved!",
+   "responsibilities": [
+    "Drive improvements in operational efficiency by reducing work content and implementing automation initiatives that streamline processes and…",
+    "Provide comprehensive mentorship in developing manufacturing process plans, addressing personnel, material, subcontract, facility, tooling…",
+    "Ensure that all production goals for costs, quality, and delivery are consistently met, aligning operations with company objectives and…",
+    "Review production and operational reports regularly, advising solutions for manufacturing and maintenance challenges to minimize costs and…"
+   ],
+   "criteria": [
+    "High school diploma or equivalent experience; BS or higher in Engineering or Business field preferred.",
+    "Experience: Over 5 years of leadership experience in manufacturing, ideally with operational exposure at a Fortune 500 manufacturing company.",
+    "Expertise: Highly organized with strong project management skills, in-depth product and operational knowledge, sound decision-making abilities, and sharp…",
+    "Service orientation: A strong customer advocate who develops others, communicates assertively yet optimally, and demonstrates excellent written and verbal…",
+    "Adaptability: Process-driven, resourceful, and flexible, with a focus on results and continuous improvement; skilled at setting priorities and meeting…",
+    "Leadership: Exhibits emotional maturity and resilience under pressure, sets a high standard for the organization, and leads by example while encouraging the…"
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "5+ years",
+   "languages": [],
+   "education": "",
+   "skills_matched": [
+    "decarbonization",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 82,
+   "reasons": [
+    "Title matches “investment”",
+    "Seniority: senior ✓",
+    "Professional skills 4/54: decarbonization, energy, gas, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 20%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-28",
+   "is_new": true,
+   "key": "avature:Siemens Energy:302004"
   },
   {
    "company": "Statkraft",
@@ -8744,7 +8807,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309310"
   },
   {
@@ -9538,6 +9601,67 @@
    "first_seen": "2026-12-19",
    "is_new": false,
    "key": "successfactors:Fortum:1381549655"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309893",
+   "title": "Commercial Project Manager",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Project-Manager/309893",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-28",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Commercial Project Manager (CPM) in the Gas Services Central organization at Siemens Energy, you will target experienced finance professionals with a strong background in managing complex projects. You will lead meaningful initiatives focused on delivering long-term parts and service contracts, directly impacting…",
+   "responsibilities": [
+    "Take ownership of Annual and Quarterly Financial Plans for the business.",
+    "Deliver high-quality financial forecasts for various stakeholders.",
+    "Lead Internal Audits and ensure compliance with RIC and external audits.",
+    "Prepare for and participate in Monthly and Quarterly Project Review Meetings."
+   ],
+   "criteria": [
+    "5-7 years of experience as a CPM for long-term, complex “B/C” category projects.",
+    "Bachelor’s degree in accounting/finance; Master’s or Global Accounting Certification preferred.",
+    "Familiarity with Project Management, Sales, and related business processes.",
+    "Proficient in AI and Power BI tools for finance functions.",
+    "Strong understanding of IFRS/FRGs and accounting for cross-border projects.",
+    "Experience with budgeting, forecasting, reporting, and SAP data entry modules."
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "5–7 years",
+   "languages": [],
+   "education": "Master's",
+   "skills_matched": [
+    "decarbonization",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [],
+   "score": 71,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: senior ✓",
+    "Professional skills 4/54: decarbonization, energy, gas, electricity",
+    "Personal skills 0/10",
+    "CV text similarity 34%",
+    "Keywords: AI",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-28",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309893"
   },
   {
    "company": "Siemens Energy",
@@ -10749,71 +10873,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "307891",
-   "title": "Commodity Manager",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commodity-Manager/307891",
-   "location": "",
-   "department": "",
-   "posted": "2026-12-10",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Your role will involve analyzing risks in the supply chain, including geopolitical and financial factors, while leveraging market analysis support to inform your strategies. You will engage with suppliers, gather insights, and lead negotiations to establish favorable business terms.",
-   "responsibilities": [
-    "Lead the development and execution of procurement strategies for packaging materials across various production areas.",
-    "Collaborate with internal customers and cross-functional teams to ensure alignment on procurement objectives.",
-    "Analyze purchasing data to assess performance and identify opportunities for improvement.",
-    "Manage risks within the supply chain, ensuring a robust supplier base for volume requirements."
-   ],
-   "criteria": [
-    "A degree in Engineering or Finance or a related field.",
-    "A strong interest in technology and procurement, with a willingness to learn about products over time.",
-    "Fluent English skills, proficiency in Swedish is meritorious.",
-    "Proficiency in Microsoft Office tools, particularly PowerPoint and Excel for presentations and data analysis.",
-    "A collaborative mindset, with the ability to work effectively in a team environment."
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [
-    "English",
-    "Swedish"
-   ],
-   "education": "Degree",
-   "skills_matched": [
-    "decarbonization",
-    "strategy",
-    "market analysis",
-    "english",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 67,
-   "reasons": [
-    "Title matches “commodity”",
-    "Seniority: not stated",
-    "Professional skills 7/54: decarbonization, strategy, market analysis, english, energy, gas, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 27%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-10",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307891"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "306973",
    "title": "Fleet Commercial & Technical Risk Management Specialist",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Fleet-Commercial-Technical-Risk-Management-Specialist/306973",
@@ -11827,6 +11886,72 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "309850",
+   "title": "Head of Digital Project Management Europe 2",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Digital-Project-Management-Europe-2/309850",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-28",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Job ID",
+   "responsibilities": [
+    "Lead, coach, and develop a diverse team of Project Managers, enhancing their skills and professional standards.",
+    "Strengthen project management capabilities and ensure adherence to our internal methodology based on PMI.",
+    "Oversee the digital project portfolio, ensuring effective governance, financial transparency, and risk management.",
+    "Translate global Digital Project Management priorities into actionable plans, fostering local ownership and measurable progress."
+   ],
+   "criteria": [
+    "A Bachelor’s degree in Information Technology, Computer Science, Business Administration, or a related field; a Master’s degree is preferred.",
+    "Over 10 years of extensive experience in IT project and program management, with a proven track record in leading a PMO or managing project teams.",
+    "Certifications such as Project Management Professional (PMP) and Agile Certified Practitioner (PMI-ACP).",
+    "Strong understanding of AI applications in project management, including building AI agents and skills.",
+    "Exceptional leadership, stakeholder management, and influencing skills, with a focus on fostering collaboration and high performance."
+   ],
+   "nice_to_have": [],
+   "seniority": "executive",
+   "years_experience": "10+ years",
+   "languages": [],
+   "education": "Master's",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "project portfolio",
+    "stakeholder management",
+    "risk management",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership"
+   ],
+   "score": 63,
+   "reasons": [
+    "Title matches “head of”",
+    "Seniority: executive ✓",
+    "Professional skills 7/54: energy transition, decarbonization, project portfolio, stakeholder management, risk management, energy, electricity",
+    "Personal skills 1/10: leadership",
+    "CV text similarity 33%",
+    "Keywords: AI",
+    "Location: not stated",
+    "Lower-priority role (“digital”): −25",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-28",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309850"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "306200",
    "title": "Power Plant Control System Administrator",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Power-Plant-Control-System-Administrator/306200",
@@ -12336,75 +12461,6 @@
    "first_seen": "2026-12-23",
    "is_new": false,
    "key": "avature:Siemens Energy:309468"
-  },
-  {
-   "company": "atNorth",
-   "ats": "teamtailor",
-   "job_id": "8670021",
-   "title": "Power Engineering Manager, Finland",
-   "url": "https://careers.atnorth.com/jobs/8670021-power-engineering-manager-finland",
-   "location": "Espoo, Finland",
-   "department": "Development",
-   "posted": "2026-11-05",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "data_centers",
-   "segments_secondary": [
-    "portfolio",
-    "energy_intensive"
-   ],
-   "summary": "With sustainability at our core, our data centers run on renewable energy and are designed according to circular economy principles. Through innovative design, power efficiency, and intelligent operations, we deliver reliable, secure, and high-performance infrastructure.",
-   "responsibilities": [
-    "Ensure a consistent and high-quality engineering standard for substations, grid connections, HV and MV systems, power lines and campus…",
-    "Lead and coordinate power infrastructure design activities, including requirements definition, concept design, detailed design, technical…",
-    "Manage external engineering consultants, architecture and engineering partners, grid-interface designers, OEMs and contractors.",
-    "Support power infrastructure projects throughout site selection, feasibility studies, grid connection development, design, procurement…"
-   ],
-   "criteria": [
-    "A bachelor’s or master’s degree in electrical engineering or a related field.",
-    "Approximately 5 to 7 years of experience in high-voltage infrastructure engineering.",
-    "Solid knowledge of HV substations, transformers, HV and MV switchgear, grid connections and high-voltage power lines.",
-    "Experience in engineering and construction projects, preferably covering design, build, testing and commissioning.",
-    "A strong understanding of the design, construction and commissioning of HV substations and power infrastructure.",
-    "Experience managing technical consultants, designers, suppliers or contractors."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "5–7 years",
-   "languages": [
-    "English",
-    "Finnish"
-   ],
-   "education": "Master's",
-   "skills_matched": [
-    "renewable energy",
-    "data center",
-    "data centre",
-    "english",
-    "energy"
-   ],
-   "personal_matched": [
-    "leadership"
-   ],
-   "score": 58,
-   "reasons": [
-    "Title matches “power”",
-    "Seniority: senior ✓",
-    "Professional skills 5/54: renewable energy, data center, data centre, english, energy",
-    "Personal skills 1/10: leadership",
-    "CV text similarity 23%",
-    "Keywords: international, data center",
-    "Location: Espoo, Finland",
-    "Lower-priority role (“engineering”): −25",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "teamtailor:atNorth:8670021"
   },
   {
    "company": "Siemens Energy",
@@ -13794,54 +13850,6 @@
    "key": "smartrecruiters:Statkraft:744000162279819"
   },
   {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "305921",
-   "title": "EAD Factory Commercial Officer",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/EAD-Factory-Commercial-Officer/305921",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "We’re looking for people who like rolling up their sleeves and making progress happen. People who are curious, enjoy working with others, and want their work to make a difference.",
-   "responsibilities": [],
-   "criteria": [
-    "Experience Level"
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 48,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: not stated",
-    "Professional skills 2/54: energy, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 23%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:305921"
-  },
-  {
    "company": "Statkraft",
    "ats": "smartrecruiters",
    "job_id": "744000167251689",
@@ -13902,6 +13910,67 @@
    "first_seen": "2026-12-16",
    "is_new": false,
    "key": "smartrecruiters:Statkraft:744000167251689"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309851",
+   "title": "AI Transformation Manager for Digital Project Management",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/AI-Transformation-Manager-for-Digital-Project-Management/309851",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-28",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Job ID",
+   "responsibilities": [
+    "Identify, evaluate, and prioritize high-value AI use-cases within the Digital Project Management domain.",
+    "Translate conceptual ideas into practical, production-ready features and automated agents tailored for project execution.",
+    "Drive the adoption and scaling of AI usage across the global Digital Project Manager community.",
+    "Develop enablement materials, best practices, and training programs to upskill PMs on AI tools and agentic workflows."
+   ],
+   "criteria": [
+    "A Project Management Professional (PMP) certification or equivalent, along with PMI Agile Certified Practitioner (PMI-ACP) or Scrum Master Certification.",
+    "A Certified AI Professional or Digital Transformation Certificate.",
+    "A Bachelor’s or Master’s degree in Computer Science, Information Systems, Business Administration, or a related field.",
+    "A minimum of 5 to 8 years of professional experience in project management, PMO, or digital transformation, with a focus on driving AI use-cases and automation.",
+    "Strong skills in AI use-case identification, agentic workflows, digital product management, and change management."
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "5–8 years",
+   "languages": [],
+   "education": "Master's (or equivalent)",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [],
+   "score": 46,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: senior ✓",
+    "Professional skills 4/54: energy transition, decarbonization, energy, electricity",
+    "Personal skills 0/10",
+    "CV text similarity 28%",
+    "Keywords: AI",
+    "Location: not stated",
+    "Lower-priority role (“digital”): −25",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-28",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309851"
   },
   {
    "company": "Bulk Infrastructure",
@@ -14751,7 +14820,7 @@
    ],
    "deadline_source": "text",
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:299584"
   }
  ]
