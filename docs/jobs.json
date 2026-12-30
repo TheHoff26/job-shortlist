@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated": "2026-12-29T13:19+00:00",
-  "total_matches": 210,
-  "new_matches": 11,
+  "generated": "2026-12-30T12:32+00:00",
+  "total_matches": 208,
+  "new_matches": 13,
   "companies": [
    {
     "company": "Fortum",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 4,
     "error": "",
     "source": "https://jobs.fortum.com",
     "careers_url": "https://www.fortum.com/careers",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 9,
+    "count": 5,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -104,7 +104,7 @@
     "company": "Metso",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://careers.metso.com",
     "careers_url": "https://www.metso.com/careers",
@@ -139,9 +139,9 @@
    {
     "company": "Centrica Energy Trading",
     "ats": "workday",
-    "ok": true,
-    "count": 6,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='centrica.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/centrica/Centrica/jobs (Caused by ResponseError('too many 429 error responses",
     "source": "https://centrica.wd3.myworkdayjobs.com/Centrica",
     "careers_url": "https://centricaenergy.com",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 7,
+    "count": 4,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -236,7 +236,7 @@
     "company": "Statkraft",
     "ats": "smartrecruiters",
     "ok": true,
-    "count": 23,
+    "count": 24,
     "error": "",
     "source": "Statkraft1",
     "careers_url": "https://careers.smartrecruiters.com/Statkraft1",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 7,
+    "count": 4,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -367,9 +367,9 @@
    {
     "company": "European Energy",
     "ats": "workday",
-    "ok": true,
-    "count": 3,
-    "error": "",
+    "ok": false,
+    "count": 0,
+    "error": "RetryError: HTTPSConnectionPool(host='europeanenergy.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/europeanenergy/European_Energy/jobs (Caused by ResponseError('too man",
     "source": "https://europeanenergy.wd103.myworkdayjobs.com/European_Energy",
     "careers_url": "https://europeanenergy.com",
     "note": "",
@@ -632,8 +632,8 @@
     "company": "Caruna",
     "ats": "teamtailor",
     "ok": true,
-    "count": 0,
-    "error": "no matching open positions (or wrong id)",
+    "count": 1,
+    "error": "",
     "source": "https://minjonoy.teamtailor.com",
     "careers_url": "https://caruna.fi",
     "note": "",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 5,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 234,
+    "count": 237,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1201,80 +1201,6 @@
   }
  },
  "jobs": [
-  {
-   "company": "European Energy",
-   "ats": "workday",
-   "job_id": "JR100385",
-   "title": "(Senior) Commercial Asset Manager, European Energy",
-   "url": "https://europeanenergy.wd103.myworkdayjobs.com/European_Energy/job/Denmark-HQ-Sborg/XMLNAME--Senior--Commercial-Asset-Manager--European-Energy_JR100385",
-   "location": "Denmark, HQ Søborg",
-   "department": "",
-   "posted": "2026-12-18",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "developers",
-   "segments_secondary": [],
-   "summary": "As a person, you are proactive, collaborative, improvement oriented and you are eager to develop yourself personally and professionally across commercial and technical domains. You are curious and have a commercial mindset and are passionate about renewables as a core DNA is that we love our operating assets",
-   "responsibilities": [
-    "Take commercial ownership of a renewable energy portfolio of Wind, PV and BESS and shape asset strategies that maximise long-term value…",
-    "Run and optimise the daily commercial operations of assets and manage offtakers, traders and financing stakeholders",
-    "Drive workstreams across the whole project model from structuring, FID and to CoD for the areas on OPEX and Operational Strategy.",
-    "Drive asset performance through strategic budgeting, revenue optimisation, cost efficiency and cash flow management."
-   ],
-   "criteria": [
-    "We are an innovative and strategic team where expertise, digital development and open dialogues describe the very core of our collaboration.",
-    "You have a master’s degree in Finance, Business Administration or Economy – or equivalent experience",
-    "You have at least 4+ years of experience and relevant work experience, for example as an Asset or Commercial Manager for high value assets, M&A or alike",
-    "You are fluent in English and have a professional work proficiency in Polish."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "4+ years",
-   "languages": [
-    "English",
-    "Polish"
-   ],
-   "education": "Master's (or equivalent)",
-   "skills_matched": [
-    "Power-to-X",
-    "renewables",
-    "renewable energy",
-    "wind",
-    "solar",
-    "carbon capture",
-    "BESS",
-    "partnerships",
-    "M&A",
-    "strategy",
-    "project development",
-    "optimisation",
-    "english",
-    "energy"
-   ],
-   "personal_matched": [
-    "leadership",
-    "entrepreneurial",
-    "initiative"
-   ],
-   "score": 100,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: senior ✓",
-    "Professional skills 14/54: Power-to-X, renewables, renewable energy, wind, solar, carbon capture, BESS, partnerships",
-    "Personal skills 3/10: leadership, entrepreneurial, initiative",
-    "CV text similarity 35%",
-    "Keywords: AI, international, BESS",
-    "Location: Denmark, HQ Søborg",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-29",
-   "is_new": true,
-   "key": "workday:European Energy:JR100385"
-  },
   {
    "company": "Siemens Energy",
    "ats": "avature",
@@ -3406,6 +3332,78 @@
    "key": "avature:Siemens Energy:308429"
   },
   {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "301659",
+   "title": "Project Management Office (PMO) Lead (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Management-Office-PMO-Lead-f-m-d/301659",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-17",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As Project Management Office (PMO) Lead, you will establish and drive the operational PMO for the Omterra Real Estate function in Southern Germany, with a particular focus on the Nuremberg Katzwanger Straße site. You will bring structure, transparency, and control to a growing portfolio of real estate initiatives by…",
+   "responsibilities": [
+    "Establish and lead the operational Project Management Office (PMO) for the Omterra Real Estate function in Southern Germany, with a focus…",
+    "Coordinate and manage a growing portfolio of real estate and construction projects, ensuring effective planning, prioritization, risk…",
+    "Act as the central interface for internal and external stakeholders, ensuring transparent communication, alignment, and effective…",
+    "Develop and implement standardized project management processes, methodologies, tools, and reporting structures to increase transparency…"
+   ],
+   "criteria": [
+    "Master’s degree in Business Administration, Real Estate Management, Engineering, Architecture, or a related field.",
+    "Extensive experience in project, program, or portfolio management, ideally within a PMO, corporate real estate, construction, or comparable environment. Proven…",
+    "Strong stakeholder management and communication skills, with the ability to effectively align diverse internal and external stakeholders.",
+    "Solid knowledge of project planning, risk management, process improvement, financial management, and reporting.",
+    "A structured, proactive, and solution-oriented approach, combined with strong leadership and organizational skills.",
+    "Full professional proficiency in German and English."
+   ],
+   "nice_to_have": [
+    "Professional project management certification such as PMP or PRINCE2 is an advantage."
+   ],
+   "seniority": "lead",
+   "years_experience": "",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "education": "Master's",
+   "skills_matched": [
+    "strategy",
+    "project portfolio",
+    "stakeholder management",
+    "risk management",
+    "German",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "leadership",
+    "communication"
+   ],
+   "score": 95,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: lead ✓",
+    "Professional skills 8/54: strategy, project portfolio, stakeholder management, risk management, German, english, energy, electricity",
+    "Personal skills 2/10: leadership, communication",
+    "CV text similarity 29%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "key": "avature:Siemens Energy:301659"
+  },
+  {
    "company": "OMV",
    "ats": "successfactors",
    "job_id": "1386412033",
@@ -3468,7 +3466,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-26",
-   "is_new": true,
+   "is_new": false,
    "key": "successfactors:OMV:1386412033"
   },
   {
@@ -6807,12 +6805,12 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "307363",
-   "title": "Team Lead - Commercial Project Management",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Team-Lead-Commercial-Project-Management/307363",
+   "job_id": "301630",
+   "title": "Project Procurement Manager",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Procurement-Manager/301630",
    "location": "",
    "department": "",
-   "posted": "2026-11-17",
+   "posted": "2026-08-17",
    "workplace": "",
    "employment_type": "",
    "salary": "",
@@ -6822,50 +6820,55 @@
    "segments_secondary": [
     "others"
    ],
-   "summary": "Omterra Gas Services Central Large Generator Manufacturing is seeking a Team Lead, Commercial Project Management, to lead project controlling and support the commercial execution of New App and Service projects. As a member of the finance team, you will collaborate with technical and financial partners to oversee…",
+   "summary": "On a day-to-day basis, you will own end-to-end procurement delivery for assigned projects across the full project lifecycle (bid-phase, handover through execution and close-out). You will develop and maintain the project procurement plan and procurement schedule, ensuring the cost-effective and timely supply of…",
    "responsibilities": [
-    "Lead the commercial aspects of generator New App & Service project execution, including cost controlling, margin analysis, sales…",
-    "Oversee invoicing for Service and New App projects, ensuring timely and accurate billing.",
-    "Manage project financials from order entry through project closeout, ensuring proper revenue recognition and timely invoicing while…",
-    "Partner with Technical Project/Order Managers, Planning, Procurement, and other stakeholders to support order and project execution."
+    "Drive cost savings and supplier performance to support Grid Technology’s business goals",
+    "Lead supplier negotiations and contract implementation and management, ensuring optimal performance, compliance, safety and customer…",
+    "Collaborate cross-functionally with Engineering, Project Management, Quality, Sales, Logistics and Legal to deliver best-in-class…",
+    "Develop and execute project procurement plans aligned to the project schedules and work breakdown structure"
    ],
    "criteria": [
-    "A bachelor’s degree in Accounting, Finance, or a related field is required.",
-    "At least 5 years of experience in finance or accounting.",
-    "Thorough understanding of GAAP and IFRS, with strong proficiency in SAP and Microsoft Office applications.",
-    "Experience in forecasting, budgeting, monthly reporting, and variance analysis.",
-    "Understanding of revenue recognition, transfer pricing, and related accounting concepts.",
-    "Strong analytical and problem-solving skills, with the ability to engage stakeholders at all organizational levels and resolve issues independently and…"
+    "Degree in supply chain, business or related field",
+    "6+ years’ experience in procurement of engineered products and/or services within a project environment",
+    "Advanced analytical, negotiation and stakeholder management skills",
+    "Proficiency in Microsoft Office, SAP (or equivalent ERP), and analytical tools; demonstrated success delivering digitalization/continuous improvement…",
+    "Experience of a service or project business environment",
+    "Demonstrated ability to manage contractual risks, supplier claims and variations, working with project teams to protect schedule"
    ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "5+ years",
-   "languages": [],
-   "education": "Bachelor's",
+   "nice_to_have": [
+    "Excellent written and verbal communication skills in English language skills are required with any additional European languages being a…"
+   ],
+   "seniority": "senior",
+   "years_experience": "6+ years",
+   "languages": [
+    "English (plus)"
+   ],
+   "education": "Degree (or equivalent)",
    "skills_matched": [
-    "decarbonization",
+    "strategy",
+    "stakeholder management",
+    "english",
     "energy",
-    "gas",
     "electricity"
    ],
    "personal_matched": [
-    "leadership",
     "communication"
    ],
    "score": 83,
    "reasons": [
-    "Title matches “commercial”",
-    "Seniority: lead ✓",
-    "Professional skills 4/54: decarbonization, energy, gas, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 22%",
+    "Title matches “procurement”",
+    "Seniority: senior ✓",
+    "Professional skills 5/54: strategy, stakeholder management, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 23%",
+    "Keywords: international, flexibility",
     "Location: not stated",
     "Company rated A: +6"
    ],
    "deadline_source": "",
-   "first_seen": "2026-11-18",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307363"
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "key": "avature:Siemens Energy:301630"
   },
   {
    "company": "atNorth",
@@ -6932,69 +6935,6 @@
    "first_seen": "2026-11-02",
    "is_new": false,
    "key": "teamtailor:atNorth:8640831"
-  },
-  {
-   "company": "European Energy",
-   "ats": "workday",
-   "job_id": "JR100364",
-   "title": "Senior Project Manager, Ammongas – a part of European Energy",
-   "url": "https://europeanenergy.wd103.myworkdayjobs.com/European_Energy/job/Denmark-HQ-Sborg/Senior-Project-Manager--Ammongas---a-part-of-European-Energy_JR100364",
-   "location": "Denmark, HQ Søborg",
-   "department": "",
-   "posted": "2026-12-11",
-   "workplace": "",
-   "employment_type": "Full time",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "developers",
-   "segments_secondary": [],
-   "summary": "Ammongas, a strategic business unit within European Energy, designs and delivers biogas upgrading, carbon capture, and liquid CO₂ (LCO₂) solutions for customers seeking sustainable fuel production and high-purity green CO₂. As global demand for circular carbon solutions grows, we are expanding our project organization…",
-   "responsibilities": [
-    "Lead end-to-end execution of large-scale projects within: biogas upgrading, carbon capture from biogas and industrial sources, LCO₂…",
-    "Establish and control project schedules, budgets, risk registers, and resource plans.",
-    "Coordinate multidisciplinary teams across engineering, procurement, construction, commissioning, service, sales, and finance.",
-    "Manage suppliers and subcontractors, including contracts, quality assurance, and delivery performance."
-   ],
-   "criteria": [
-    "Knowledge of biogas upgrading, polishing processes and conditioning/liquefaction systems.",
-    "Knowledge of carbon capture processes and CO₂ conditioning/liquefaction systems.",
-    "Familiarity with relevant standards and codes (ASME, HazLoc, UL).",
-    "Understanding of control and automation systems (I/O lists, consumption data, PID control).",
-    "Experience navigating regulatory frameworks for biogas, CO₂, pressure equipment, and gas systems in European and/or US markets.",
-    "Strong IT skills and experience with project management tools."
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "10+ years",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "renewable energy",
-    "carbon capture",
-    "project portfolio",
-    "english",
-    "energy",
-    "gas"
-   ],
-   "personal_matched": [
-    "entrepreneurial"
-   ],
-   "score": 82,
-   "reasons": [
-    "Title matches “energy”",
-    "Seniority: senior ✓",
-    "Professional skills 6/54: renewable energy, carbon capture, project portfolio, english, energy, gas",
-    "Personal skills 1/10: entrepreneurial",
-    "CV text similarity 19%",
-    "Keywords: international",
-    "Location: Denmark, HQ Søborg",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-29",
-   "is_new": true,
-   "key": "workday:European Energy:JR100364"
   },
   {
    "company": "Nordea",
@@ -7122,68 +7062,6 @@
    "first_seen": "2026-12-28",
    "is_new": true,
    "key": "avature:Siemens Energy:302004"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "309735",
-   "title": "Project Management Coordinator",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Management-Coordinator/309735",
-   "location": "",
-   "department": "",
-   "posted": "2026-12-17",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "As a Project Management Coordinator, you will support the successful execution of substation service projects across North America. You’ll work closely with project managers and cross-functional teams to coordinate schedules, track resources and budgets, maintain project documentation, and provide regular status…",
-   "responsibilities": [
-    "Country: United States",
-    "State/Province/County: North Carolina",
-    "City: Raleigh",
-    "Coordinate project schedules, milestones, and deliverables to support timely execution of substation service projects."
-   ],
-   "criteria": [
-    "Bachelor's degree in business administration, Engineering, Project Management, or a related field.",
-    "6+ years of experience in project coordination or project management, preferably in an engineering, substation, utilities, or service environment.",
-    "Strong organizational and project coordination skills, including schedule management, milestone tracking, and resource planning.",
-    "Experience with budget tracking, cost control, project reporting, and contract administration.",
-    "Strong communication and collaboration skills, with the ability to work effectively across cross-functional teams and manage stakeholder relationships.",
-    "Proficiency with project management tools such as MS Project or Primavera, ERP systems such as SAP, and Microsoft Office applications, particularly Excel…"
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "6+ years",
-   "languages": [],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "energy transition",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 82,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: senior ✓",
-    "Professional skills 3/54: energy transition, energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 25%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-29",
-   "is_new": true,
-   "key": "avature:Siemens Energy:309735"
   },
   {
    "company": "Statkraft",
@@ -7765,6 +7643,77 @@
    "first_seen": "2026-11-21",
    "is_new": false,
    "key": "teamtailor:Adven:8772347"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "310046",
+   "title": "CP Bid Management Specialist (Package)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/CP-Bid-Management-Specialist-Package/310046",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-30",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Bid Manager Specialist (Package), you'll shape the technical and commercial proposals that win new equipment business for Omterra. You'll bring deep technical expertise to Centrifugal Compressor applications, guide clients through complex decisions, and translate engineering solutions into compelling, competitive…",
+   "responsibilities": [
+    "Country: China",
+    "State/Province/County: Shaanxi Sheng",
+    "City: Xian"
+   ],
+   "criteria": [
+    "Bachelor degree or above in Engineering, preferably Mechanical or Process Engineering from an accredited institution",
+    "5+ years in a relevant role, such as Package and Systems Engineer, with a concentration in turbo- machinery or related rotating equipment (e.g., Centrifugal…",
+    "Strong problem-solving and critical thinking skills.",
+    "Excellent written, verbal, and presentation communication skills.",
+    "A global mindset and comfort collaborating across cultures and time zones.",
+    "Willingness to travel up to 20% globally for project presentations, bid clarifications, training, and kickoff meetings."
+   ],
+   "nice_to_have": [
+    "Experience with OEMs, LNG, or EPC projects",
+    "Understanding of pricing, costing and equipment selection.",
+    "Knowledge of commercial or technical bidding or quoting."
+   ],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English (plus)"
+   ],
+   "education": "Bachelor's",
+   "skills_matched": [
+    "decarbonization",
+    "electrification",
+    "strategy",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 78,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: not stated",
+    "Professional skills 7/54: decarbonization, electrification, strategy, english, energy, gas, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 28%",
+    "Keywords: international, electrification",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "key": "avature:Siemens Energy:310046"
   },
   {
    "company": "Siemens Energy",
@@ -9339,70 +9288,6 @@
    "key": "smartrecruiters:Statkraft:744000129203437"
   },
   {
-   "company": "Wärtsilä",
-   "ats": "successfactors",
-   "job_id": "1468938433",
-   "title": "Business Development Manager, Agreements (Energy)",
-   "url": "https://careers.wartsila.com/job/Vaasa-Business-Development-Manager%2C-Agreements-%28Energy%29-65170/1468938433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Vaasa, FI, 65170",
-   "department": "",
-   "posted": "2026-12-23",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "B",
-   "segment": "oem",
-   "segments_secondary": [
-    "energy_services"
-   ],
-   "summary": "As a Business Development Manager, Agreements, your work will include international travel for approximately 50% of your working time. The tasks can also be adjusted based on your individual skills and interests.",
-   "responsibilities": [
-    "Lead the agreement opportunity team(s)",
-    "Be responsible for contract negotiations and sales meetings with customers",
-    "Carry out proper risk analysis and ensure that risks are appropriately managed",
-    "Lead management, turning assigned leads into won deals in cooperation with key stakeholders such as the Regions and New Sales"
-   ],
-   "criteria": [
-    "We are looking for a Business Development Manager, Agreements with experience in demanding solution sales in a multi-national business environment in the…",
-    "An understanding of customer business (energy customers) and a customer success mindset",
-    "Solid technical knowledge of power generation (off-grid and/or grid-connected), including an understanding of power plant operations, energy management systems…",
-    "Ability to analyse technical and commercial data and make business decisions based on it",
-    "Ability to demonstrate seamless collaboration and strong presentation and communication skills",
-    "Several year of experience in relevant B2B sales and the ambition to meet sales targets"
-   ],
-   "nice_to_have": [],
-   "seniority": "",
-   "years_experience": "",
-   "languages": [],
-   "education": "",
-   "skills_matched": [
-    "energy transition",
-    "decarbonisation",
-    "business development",
-    "energy"
-   ],
-   "personal_matched": [
-    "communication",
-    "initiative"
-   ],
-   "score": 74,
-   "reasons": [
-    "Title matches “business development”",
-    "Seniority: not stated",
-    "Professional skills 4/54: energy transition, decarbonisation, business development, energy",
-    "Personal skills 2/10: communication, initiative",
-    "CV text similarity 35%",
-    "Keywords: international",
-    "Location: Vaasa, FI, 65170",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-23",
-   "is_new": false,
-   "key": "successfactors:Wärtsilä:1468938433"
-  },
-  {
    "company": "EQT Infrastructure",
    "ats": "greenhouse",
    "job_id": "5079367101",
@@ -9993,66 +9878,6 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
-   "job_id": "305810",
-   "title": "Commercial Project Manager",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Project-Manager/305810",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Our Gas Service organization is looking for a highly driven, self-motivated Project Controller / Commercial Project Manager to join our team of CPMs. In this role, you will be responsible for all commercial aspects and project financials (controlling, reporting, and forecasting).",
-   "responsibilities": [
-    "Fully responsible for all commercial and finance-related matters, including Accounting, Legal, Tax, Foreign Exchange, and NCM topics.",
-    "Manage and optimize financial results with due professional care, including revenue, project gross profit, cash flow, assets, and financing…",
-    "Lead all aspects of monthly revenue recognition, contractual invoicing, and ensure compliance with IFRS15, local GAAP, reporting…",
-    "Prepare commercial documentation for project status meetings, ensuring accuracy in project data, forecasts, cash flow, and financial…"
-   ],
-   "criteria": [
-    "Bachelor’s degree or equivalent experience in Finance/ Business Administration/ Accounting is required.",
-    "5+ years of professional experience in Business administration or in Finance, preferably with experience in Project Management.",
-    "Strong understanding of GAAP and IFRS, with proficiency in SAP, Microsoft Office, and analytical tools like Alteryx and Tableau (preferred).",
-    "Ability to optimally communicate financial information to non-financial partners, work in a team-oriented environment, and lead multiple tasks under pressure…",
-    "Must be able to travel approximately 5%.",
-    "Applicants must be legally authorized for employment in the United States without need for current or future employer-sponsored work authorization. Omterra…"
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "5+ years",
-   "languages": [],
-   "education": "Bachelor's (or equivalent)",
-   "skills_matched": [
-    "decarbonization",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 70,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: senior ✓",
-    "Professional skills 4/54: decarbonization, energy, gas, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 25%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:305810"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
    "job_id": "302471",
    "title": "Commercial Sales Manager",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Sales-Manager/302471",
@@ -10241,69 +10066,6 @@
    "first_seen": "2026-12-11",
    "is_new": false,
    "key": "avature:Siemens Energy:308954"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "306428",
-   "title": "Project Manager - Prefabricated Power Solutions（项目经理-预装式电力解决方案）",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Project-Manager-Prefabricated-Power-Solutions/306428",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-29",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "Imagine shaping complex prefabricated power solutions from the earliest customer discussions through tendering and project execution. You bring together HV/LV equipment, control and protection, SCADA, auxiliary power, and mechanical solutions to create customer-tailored concepts for international markets.",
-   "responsibilities": [
-    "You independently analyze prefabricated substation tenders, break down equipment and service requirements, and lead technical integration…",
-    "You lead technical complexity and risk assessments with regional and HQ teams, manage technical deviations and clarifications, and…",
-    "You coordinate E-house structural design and multidisciplinary interfaces, including modular steel structures, equipment supports and…",
-    "You shape sales approaches and pricing strategies, lead customer technical workshops, factory audits, events, seminars, and sales training…"
-   ],
-   "criteria": [
-    "You hold a Bachelor’s degree or above, preferably in Electrical Engineering, Mechanical Engineering, Structural Engineering, or a related engineering…",
-    "You have at least 5 years of experience in the power systems industry, including a minimum of 2 years of project management or technical relevant experience in…",
-    "You understand prefabricated power solutions; relevant sales training or commercial experience is preferred.",
-    "Hands-on E-house structural design experience or a strong structural engineering background is preferred, particularly experience with modular steel…",
-    "You are fluent in written and spoken English and can collaborate effectively with international customers, suppliers, and teams.",
-    "You are proficient in MS 365; experience with AutoCAD, ELCAD, Pro/E, Tekla Structures, or similar engineering tools is an advantage. You are willing and able…"
-   ],
-   "nice_to_have": [],
-   "seniority": "senior",
-   "years_experience": "5+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "Bachelor's (or equivalent)",
-   "skills_matched": [
-    "energy transition",
-    "english",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 70,
-   "reasons": [
-    "Title matches “power”",
-    "Seniority: senior ✓",
-    "Professional skills 4/54: energy transition, english, energy, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 24%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:306428"
   },
   {
    "company": "Statkraft",
@@ -10999,6 +10761,71 @@
    "first_seen": "2026-12-16",
    "is_new": false,
    "key": "avature:Siemens Energy:309303"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309704",
+   "title": "Commercial Sales Manager - Omterra, Dammam KSA",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Sales-Manager-Omterra-Dammam-KSA/309704",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-30",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "We’re looking for people who like rolling up their sleeves and making progress happen. People who are curious, enjoy working with others, and want their work to make a difference.",
+   "responsibilities": [
+    "Prepare and manage budgetary and firm bids in collaboration with Technical Sales and bid management teams.",
+    "Conduct thorough tender analysis to identify and mitigate commercial, financial, and legal risks.",
+    "Structure bids to align with customer specifications, regional tax requirements, and internal costing policies.",
+    "Implement and manage financial and commercial activities throughout the sales phase, focusing on gross profit and cash flow."
+   ],
+   "criteria": [
+    "Strong academic background in business or finance, with relevant certifications (ACCA, CA, CIMA).",
+    "Extensive professional experience in commercial bid and sales management for complex industrial projects.",
+    "Expertise in contract negotiation, financial controlling, and risk management.",
+    "Proficiency in financial structuring, pricing, and sales phase financial management.",
+    "Excellent cross-functional collaboration and stakeholder management skills.",
+    "Professional proficiency in English; Arabic proficiency is preferred."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English"
+   ],
+   "education": "",
+   "skills_matched": [
+    "decarbonization",
+    "stakeholder management",
+    "risk management",
+    "english",
+    "energy",
+    "gas",
+    "electricity"
+   ],
+   "personal_matched": [],
+   "score": 67,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: not stated",
+    "Professional skills 7/54: decarbonization, stakeholder management, risk management, english, energy, gas, electricity",
+    "Personal skills 0/10",
+    "CV text similarity 30%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309704"
   },
   {
    "company": "Siemens Energy",
@@ -12270,74 +12097,6 @@
    "first_seen": "2026-11-19",
    "is_new": false,
    "key": "smartrecruiters:Statkraft:744000162296454"
-  },
-  {
-   "company": "Wärtsilä",
-   "ats": "successfactors",
-   "job_id": "1460256633",
-   "title": "Development Engineer, Electrical Systems",
-   "url": "https://careers.wartsila.com/job/Vaasa-Development-Engineer%2C-Electrical-Systems-65170/1460256633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "Vaasa, FI, 65170",
-   "department": "",
-   "posted": "2026-12-23",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "B",
-   "segment": "oem",
-   "segments_secondary": [
-    "energy_services"
-   ],
-   "summary": "As a Development Engineer, you will work alongside experienced specialists on the development and implementation of electrical and control solutions for Wärtsilä power plants and product platforms. You will be a member of a dynamic team of development managers and experts, reporting to the General Manager, Electrical…",
-   "responsibilities": [
-    "Development of electrical and control system solutions",
-    "Electrical and control system design, including control cabinets, wiring, interfaces, and supporting engineering documentation",
-    "Hardware and system integration across products, platforms, and plant solutions",
-    "Functional safety and safety-related plant solutions"
-   ],
-   "criteria": [
-    "We help our partners accelerate their decarbonisation journeys through our market-leading technologies and power system modelling expertise.",
-    "Depending on your experience and interests, your work may focus on different areas within electrical systems, control systems, hardware and system integration…",
-    "A BSc or MSc degree in electrical engineering, automation, control engineering, or a related field",
-    "Around 2–3 years of relevant hands-on experience in electrical systems, control systems, embedded systems, or industrial engineering",
-    "Solid understanding of electrical and control system design and drawings, system interfaces, and technical documentation",
-    "Good communication, collaboration, and presentation skills in English"
-   ],
-   "nice_to_have": [],
-   "seniority": "mid",
-   "years_experience": "2–3 years",
-   "languages": [],
-   "education": "Master's",
-   "skills_matched": [
-    "renewable energy",
-    "decarbonisation",
-    "electrification",
-    "optimisation",
-    "english",
-    "energy"
-   ],
-   "personal_matched": [
-    "communication",
-    "presentation skills",
-    "initiative"
-   ],
-   "score": 61,
-   "reasons": [
-    "Title matches “development”",
-    "Seniority: mid (close to your target)",
-    "Professional skills 6/54: renewable energy, decarbonisation, electrification, optimisation, english, energy",
-    "Personal skills 3/10: communication, presentation skills, initiative",
-    "CV text similarity 23%",
-    "Keywords: electrification",
-    "Location: Vaasa, FI, 65170",
-    "Lower-priority role (“engineer”): −25",
-    "Company rated B: +3"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-23",
-   "is_new": false,
-   "key": "successfactors:Wärtsilä:1460256633"
   },
   {
    "company": "Siemens Energy",
@@ -13980,6 +13739,73 @@
    "key": "smartrecruiters:Statkraft:744000162279819"
   },
   {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309684",
+   "title": "Finance Commercial Project Manager / Project Controller (f/m/d) for Germany",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Finance-Commercial-Project-Manager-Project-Controller-f-m-d-for-Germany/309684",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-30",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Project Controller / Commercial Project Manager (f/m/d), you will be the financial lead for a portfolio of complex real estate construction projects within Omterra. Acting as the trusted finance business partner to the Real Estate Project Management organization, you will oversee budgeting, forecasting…",
+   "responsibilities": [
+    "Lead the commercial execution of a dedicated portfolio of real estate construction projects, including budgeting, forecasting, cost…",
+    "Prepare robust investment approvals by developing business cases, profitability analyses, and discounted cash flow models for strategic…",
+    "Establish accurate financial project structures in SAP, including Work Breakdown Structures (WBS), and ensure alignment with approved…",
+    "Ensure timely month-end closing, accurate project accounting, and full compliance with IFRS and Local GAAP throughout the project lifecycle"
+   ],
+   "criteria": [
+    "A bachelor’s degree in Finance, Accounting, Business Administration, or Economics; a master's degree or CPA qualification is an advantage",
+    "Longstanding professional experience in Finance, Controlling, or Project Finance, ideally within construction, infrastructure, or capital investment projects",
+    "Strong understanding of Financial Planning & Analysis/Business Case Models in preparation of investment approvals (e.g. proof of profitability & discounted…",
+    "Proven experience managing CAPEX projects, annual budgets, forecasting, free cash flow, depreciation, and financial reporting for complex project portfolios",
+    "Solid knowledge of IFRS and Local GAAP, with hands-on experience in PP&E (CAPEX) accounting and strong SAP expertise, ideally across PS, CO, and FI modules",
+    "Business fluent English and German communication skills"
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "education": "Master's",
+   "skills_matched": [
+    "strategy",
+    "German",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 47,
+   "reasons": [
+    "Title matches “commercial”",
+    "Seniority: not stated",
+    "Professional skills 5/54: strategy, German, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 29%",
+    "Location: not stated",
+    "Lower-priority role (“controller”): −25",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309684"
+  },
+  {
    "company": "Statkraft",
    "ats": "smartrecruiters",
    "job_id": "744000167251689",
@@ -14715,6 +14541,62 @@
    "first_seen": "2026-12-18",
    "is_new": false,
    "key": "avature:Siemens Energy:308206"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "309920",
+   "title": "Portfolio Sales Manager Grid Technologies Service – Region Deutschland (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Portfolio-Sales-Manager-Grid-Technologies-Service-Region-Deutschland-w-m-d/309920",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-30",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Sie sind die Brücke zwischen der deutschen Vertriebsorganisation für das Netzinfrastrukturgeschäft und unserer Execution Unit für Service in Deutschland. Sie suchen aktiv nach neuen Marktmöglichkeiten für Service-Leistungen rund um GridTechnologies-Produkte und -Lösungen (GT) und entwickeln gemeinsam mit dem…",
+   "responsibilities": [
+    "Country: Germany",
+    "State/Province/County: Berlin",
+    "City: Berlin",
+    "State/Province/County: Hamburg"
+   ],
+   "criteria": [
+    "Experience Level",
+    "Die Verantwortung für die Kundenbeziehung und die Entwicklung des Accounts liegt beim kundenverantwortlichen Vertrieb. Als Portfolio Sales Service arbeiten Sie…",
+    "Abgeschlossenes Studium, vorzugsweise Elektrotechnik, Wirtschaftsingenieurwesen oder ein vergleichbarer Abschluss"
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "Degree (or equivalent)",
+   "skills_matched": [
+    "renewables",
+    "business development",
+    "energy"
+   ],
+   "personal_matched": [],
+   "score": 37,
+   "reasons": [
+    "Title matches “portfolio”",
+    "Seniority: not stated",
+    "Professional skills 3/54: renewables, business development, energy",
+    "Personal skills 0/10",
+    "CV text similarity 8%",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309920"
   },
   {
    "company": "Siemens Energy",
