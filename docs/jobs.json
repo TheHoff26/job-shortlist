@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated": "2026-12-30T12:32+00:00",
-  "total_matches": 208,
-  "new_matches": 13,
+  "generated": "2026-12-31T12:58+00:00",
+  "total_matches": 210,
+  "new_matches": 16,
   "companies": [
    {
     "company": "Fortum",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 5,
     "error": "",
     "source": "https://jobs.fortum.com",
     "careers_url": "https://www.fortum.com/careers",
@@ -20,7 +20,7 @@
     "company": "Neste",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 5,
     "error": "",
     "source": "https://jobs.neste.com",
     "careers_url": "https://www.neste.com/careers",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 4,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -79,9 +79,9 @@
    {
     "company": "Metsä Group",
     "ats": "workday",
-    "ok": false,
-    "count": 0,
-    "error": "RetryError: HTTPSConnectionPool(host='metsagroup.wd103.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/metsagroup/MetsaGroup_Careers/jobs (Caused by ResponseError('too many 429",
+    "ok": true,
+    "count": 1,
+    "error": "",
     "source": "https://metsagroup.wd103.myworkdayjobs.com/en-US/MetsaGroup_Careers",
     "careers_url": "https://metsagroup.com/careers/work-with-us/open-jobs",
     "note": "",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 3,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -236,7 +236,7 @@
     "company": "Statkraft",
     "ats": "smartrecruiters",
     "ok": true,
-    "count": 24,
+    "count": 23,
     "error": "",
     "source": "Statkraft1",
     "careers_url": "https://careers.smartrecruiters.com/Statkraft1",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 3,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -272,7 +272,7 @@
     "company": "Ørsted",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 2,
     "error": "",
     "source": "https://applyforjob.orsted.com",
     "careers_url": "https://orsted.com/en/careers/vacancies-list",
@@ -404,7 +404,7 @@
     "company": "Kyon Energy",
     "ats": "personio",
     "ok": true,
-    "count": 3,
+    "count": 2,
     "error": "",
     "source": "kyon-energy-gmbh",
     "careers_url": "https://www.kyon-energy.de",
@@ -415,9 +415,9 @@
    {
     "company": "Eco Stor",
     "ats": "teamtailor",
-    "ok": true,
+    "ok": false,
     "count": 0,
-    "error": "no matching open positions (or wrong id)",
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://ecostor.teamtailor.com/jobs.rss?per_page=100&offset=0",
     "source": "https://ecostor.teamtailor.com",
     "careers_url": "https://www.eco-stor.com",
     "note": "",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 5,
+    "count": 3,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -812,7 +812,7 @@
     "company": "OMV",
     "ats": "successfactors",
     "ok": true,
-    "count": 2,
+    "count": 3,
     "error": "",
     "source": "https://careers.omv.com",
     "careers_url": "https://careers.omv.com/",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 237,
+    "count": 240,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1900,74 +1900,6 @@
    "key": "teamtailor:atNorth:8918052"
   },
   {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "307613",
-   "title": "Regional Product Development Manager - RLA",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Regional-Product-Development-Manager-RLA/307613",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "The Regional Product Development Manager (RPDM) serves as the primary commercial and technical leader for Integrated Powertrain Solutions (IPS) across the Latin America region. As part of Omterra Gas Services' strategic growth initiative, the RPDM is responsible for driving the expansion of lifecycle services…",
-   "responsibilities": [
-    "Country: Mexico",
-    "State/Province/County: Queretaro",
-    "Drive regional business growth by developing and executing IPS sales strategies, identifying opportunities across power generation, oil &…",
-    "Build and maintain executive-level customer and stakeholder relationships, lead opportunity qualification and capture strategies, manage…"
-   ],
-   "criteria": [
-    "Bachelor's degree in Engineering, Business, or related technical discipline.",
-    "10+ years of relevant experience in gas turbine services, power generation, rotating equipment, or related industries.",
-    "Extensive experience within OEM, OOEM, operator, or major service organizations, with deep expertise in LM2500 gas turbines, powertrain systems, lifecycle…",
-    "Proven success in technical sales, business development, product management, and commercial leadership, including the development and execution of complex…",
-    "Strong technical and commercial capabilities supporting offshore oil & gas, LNG, pipeline, industrial, marine, and power generation markets, with expertise in…",
-    "Applicants must be legally authorized for employment in the United States without need for current or future employer-sponsored work authorization. Omterra…"
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "10+ years",
-   "languages": [
-    "Spanish",
-    "Portuguese"
-   ],
-   "education": "Bachelor's",
-   "skills_matched": [
-    "business development",
-    "market intelligence",
-    "energy",
-    "gas",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "strategic thinking",
-    "initiative"
-   ],
-   "score": 99,
-   "reasons": [
-    "Title matches “development”",
-    "Seniority: lead ✓",
-    "Professional skills 5/54: business development, market intelligence, energy, gas, electricity",
-    "Personal skills 3/10: leadership, strategic thinking, initiative",
-    "CV text similarity 34%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-23",
-   "is_new": false,
-   "key": "avature:Siemens Energy:307613"
-  },
-  {
    "company": "Alight",
    "ats": "teamtailor",
    "job_id": "8610267",
@@ -2861,7 +2793,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-27",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:301911"
   },
   {
@@ -6937,70 +6869,6 @@
    "key": "teamtailor:atNorth:8640831"
   },
   {
-   "company": "Nordea",
-   "ats": "successfactors",
-   "job_id": "1459782133",
-   "title": "1LoD Credit Quality Assurance Team Lead in Group Credit Management (GCM) (permanent position)",
-   "url": "https://careers.nordea.com/job/K%C3%B8benhavn-S-1LoD-Credit-Quality-Assurance-Team-Lead-in-Group-Credit-Management-%28GCM%29-%28permanent-position%29-2300/1459782133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "location": "København S, DK, 2300",
-   "department": "",
-   "posted": "2026-12-24",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "2027-01-10",
-   "rating": "A",
-   "segment": "pe",
-   "segments_secondary": [],
-   "summary": "We are looking for a senior 1LoD Credit Quality Assurance Lead for Corporates to lead a team of specialists responsible for first-line testing of credit processes and controls across the credit life cycle, you will combine functional or people leadership with credit risk expertise, developing your team while driving…",
-   "responsibilities": [
-    "Own and evolve the assurance plan for your segment or portfolio, bringing the functions framework and standards to life and equipping the…",
-    "Safeguard the quality and consistency of conclusions through calibration, review and sound judgement on complex cases, so that results…",
-    "Lead high frequency testing across dynamic and specialised risk areas, delivering timely assurance and insights on emerging control risks.",
-    "Provide assurance over automated and system-driven credit risk controls, identifying control gaps and enhancement opportunities."
-   ],
-   "criteria": [
-    "This is the right role for you if you are a composed, structured and well-rounded professional who turns complexity into clear direction.",
-    "You combine sound credit judgement with a flair for building alignment.",
-    "You enjoy developing people, creating clarity and empowering your team to take ownership and deliver results.",
-    "You are comfortable leading with or without formal authority, and you move easily between the detail of a framework and the bigger picture of what is best for…",
-    "You take ownership, challenge constructively and help colleagues grow.",
-    "Academic degree in finance, economics, risk management, law or related discipline, or equivalent experience."
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "8+ years",
-   "languages": [
-    "English"
-   ],
-   "education": "Degree (or equivalent)",
-   "skills_matched": [
-    "strategy",
-    "risk management",
-    "english"
-   ],
-   "personal_matched": [
-    "leadership",
-    "coaching",
-    "communication"
-   ],
-   "score": 82,
-   "reasons": [
-    "Title matches “management”",
-    "Seniority: lead ✓",
-    "Professional skills 3/54: strategy, risk management, english",
-    "Personal skills 3/10: leadership, coaching, communication",
-    "CV text similarity 13%",
-    "Keywords: AI, international",
-    "Location: København S, DK, 2300",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "text",
-   "first_seen": "2026-12-24",
-   "is_new": false,
-   "key": "successfactors:Nordea:1459782133"
-  },
-  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "302004",
@@ -7666,7 +7534,8 @@
    "responsibilities": [
     "Country: China",
     "State/Province/County: Shaanxi Sheng",
-    "City: Xian"
+    "City: Xian",
+    "State/Province/County: Zhejiang Sheng"
    ],
    "criteria": [
     "Bachelor degree or above in Engineering, preferably Mechanical or Process Engineering from an accredited institution",
@@ -7705,7 +7574,7 @@
     "Seniority: not stated",
     "Professional skills 7/54: decarbonization, electrification, strategy, english, energy, gas, electricity",
     "Personal skills 1/10: communication",
-    "CV text similarity 28%",
+    "CV text similarity 27%",
     "Keywords: international, electrification",
     "Location: not stated",
     "Company rated A: +6"
@@ -8483,6 +8352,75 @@
   {
    "company": "Siemens Energy",
    "ats": "avature",
+   "job_id": "309425",
+   "title": "CP Project development manager for Recip/往复机销售经理",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/CP-Project-development-manager-for-Recip/309425",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-31",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "As a Sales / Business Development Manager for Reciprocating Compressors, you will win orders by connecting customers and partners in China with our reciprocating compressor team, including the technical team and colleagues abroad. Your day may include discussing new opportunities with customers, shaping solutions with…",
+   "responsibilities": [
+    "Country: China",
+    "State/Province/County: Shaanxi Sheng",
+    "City: Xian"
+   ],
+   "criteria": [
+    "Bachelor’s degree or above in Engineering, Automation or a related field; Master’s degree is a plus.",
+    "At least 3 years of sales experience (technical sales, business development or other customer-facing roles) in compressors, rotating equipment, industrial…",
+    "Reciprocating compressor experience is a strong plus: sales, application or project experience, and knowledge of applications, key suppliers and competition.",
+    "Understanding of chemical project sales cycles and customer needs, with tender preparation and commercial negotiation experience; customer networks or…",
+    "Strong technical and commercial communication with customers and colleagues in China and abroad; good spoken and written English and Chinese.",
+    "Proactive, collaborative and commercially minded; spots opportunities, organizes market intelligence and drives cross-functional follow-up; willing to travel…"
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "3+ years",
+   "languages": [
+    "English",
+    "Mandarin"
+   ],
+   "education": "Master's",
+   "skills_matched": [
+    "business development",
+    "partnerships",
+    "strategy",
+    "project development",
+    "market intelligence",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 75,
+   "reasons": [
+    "Title matches “development”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 8/54: business development, partnerships, strategy, project development, market intelligence, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 33%",
+    "Keywords: international",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-31",
+   "is_new": true,
+   "key": "avature:Siemens Energy:309425"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
    "job_id": "302855",
    "title": "Commercial project manager",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-project-manager/302855",
@@ -8822,6 +8760,72 @@
    "first_seen": "2026-11-19",
    "is_new": false,
    "key": "avature:Siemens Energy:307480"
+  },
+  {
+   "company": "Siemens Energy",
+   "ats": "avature",
+   "job_id": "301381",
+   "title": "Regional Fleet Management Professional",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Regional-Fleet-Management-Professional/301381",
+   "location": "",
+   "department": "",
+   "posted": "2026-08-13",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "oem",
+   "segments_secondary": [
+    "others"
+   ],
+   "summary": "Join Siemens Energy as a Regional Fleet Management Professional and take charge of managing our vehicle fleet across Southern Europe! Imagine coordinating with leasing companies and overseeing operational aspects in countries like Portugal, Spain, Italy, Greece, Turkey, and Austria.",
+   "responsibilities": [
+    "Country: Spain",
+    "State/Province/County: Navarra/Nafarroa",
+    "City: Pamplona",
+    "You will manage the company’s vehicle fleet for Southern Europe, supporting business area executives and technical teams."
+   ],
+   "criteria": [
+    "You have a minimum of 2-3 years of experience in vehicle management.",
+    "Strong communication skills are essential for effectively managing internal stakeholders and executives.",
+    "Negotiation skills are a must for developing vehicle policies that align with CO2 objectives.",
+    "Proficiency in English is mandatory, as it will be the primary working language.",
+    "A background in business management, purchasing, logistics, engineering, or supply chain is preferred."
+   ],
+   "nice_to_have": [],
+   "seniority": "mid",
+   "years_experience": "2–3 years",
+   "languages": [
+    "English"
+   ],
+   "education": "",
+   "skills_matched": [
+    "energy transition",
+    "decarbonization",
+    "electrification",
+    "english",
+    "energy",
+    "electricity"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 75,
+   "reasons": [
+    "Title matches “management”",
+    "Seniority: mid (close to your target)",
+    "Professional skills 6/54: energy transition, decarbonization, electrification, english, energy, electricity",
+    "Personal skills 1/10: communication",
+    "CV text similarity 32%",
+    "Keywords: electrification",
+    "Location: not stated",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-31",
+   "is_new": true,
+   "key": "avature:Siemens Energy:301381"
   },
   {
    "company": "Siemens Energy",
@@ -12533,6 +12537,68 @@
    "key": "teamtailor:Danske Commodities:8902261"
   },
   {
+   "company": "Fortum",
+   "ats": "successfactors",
+   "job_id": "1379314055",
+   "title": "Senior Expert, Competence Development & Training",
+   "url": "https://jobs.fortum.com/Fortum/job/Espoo-Senior-Expert%2C-Competence-Development-&-Training/1379314055/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "location": "Espoo, FI",
+   "department": "",
+   "posted": "2026-12-31",
+   "workplace": "",
+   "employment_type": "",
+   "salary": "",
+   "deadline": "",
+   "rating": "A",
+   "segment": "utilities",
+   "segments_secondary": [
+    "trading"
+   ],
+   "summary": "At Fortum, we believe in a better future and want to be involved in shaping it. Safe and reliable nuclear operations depend not only on technology, but also on competent people, effective organisations and continuous learning.",
+   "responsibilities": [
+    "Defining organisational roles, tasks, competence requirements and qualification criteria.",
+    "Developing competence management processes, competence matrices and assessment methods.",
+    "Developing training strategies, structured programmes and role-specific training paths using SAT or similar methods.",
+    "Supporting operational readiness and training-function development in new nuclear projects."
+   ],
+   "criteria": [
+    "Engineering & Projects provides technical expertise and delivers projects across our Nuclear Businesses, employing around 200 professionals.",
+    "A relevant university degree in engineering, education, organisational development, human resource development or a related field.",
+    "Several years of relevant experience in competence development, training development or organisational development.",
+    "Experience from the nuclear industry or another safety-critical or highly regulated industrial environment.",
+    "Experience in identifying competence needs and developing systematic training, qualification or competence assessment approaches.",
+    "A structured and solution-oriented approach, with the ability to lead expert assignments and collaborate with customers and multidisciplinary teams."
+   ],
+   "nice_to_have": [],
+   "seniority": "senior",
+   "years_experience": "",
+   "languages": [
+    "English (plus)",
+    "Finnish (plus)"
+   ],
+   "education": "Degree",
+   "skills_matched": [
+    "english",
+    "energy"
+   ],
+   "personal_matched": [],
+   "score": 56,
+   "reasons": [
+    "Title matches “development”",
+    "Seniority: senior ✓",
+    "Professional skills 2/54: english, energy",
+    "Personal skills 0/10",
+    "CV text similarity 18%",
+    "Keywords: international",
+    "Location: Espoo, FI",
+    "Company rated A: +6"
+   ],
+   "deadline_source": "",
+   "first_seen": "2026-12-31",
+   "is_new": true,
+   "key": "successfactors:Fortum:1379314055"
+  },
+  {
    "company": "Siemens Energy",
    "ats": "avature",
    "job_id": "306909",
@@ -13419,6 +13485,58 @@
    "first_seen": "2026-12-08",
    "is_new": false,
    "key": "avature:Siemens Energy:308719"
+  },
+  {
+   "company": "Metsä Group",
+   "ats": "workday",
+   "job_id": "R0006921",
+   "title": "Supply Chain Development Manager, Pulp",
+   "url": "https://metsagroup.wd103.myworkdayjobs.com/MetsaGroup_Careers/job/Espoo/Supply-Chain-Development-Manager--Pulp_R0006921-2",
+   "location": "Espoo",
+   "department": "",
+   "posted": "2026-12-23",
+   "workplace": "",
+   "employment_type": "Full time",
+   "salary": "",
+   "deadline": "2027-01-11",
+   "rating": "B",
+   "segment": "energy_intensive",
+   "segments_secondary": [],
+   "summary": "As Supply Chain Development Manager, Pulp, you will drive the end-to-end development of our supply chain to create differentiated customer value while optimizing cost-to-serve, working capital and supply chain resilience. You will develop customer-centric supply models that translate customer needs into effective…",
+   "responsibilities": [],
+   "criteria": [
+    "You have a Master's degree in Supply Chain Management, Engineering, Business, Technology or another relevant field, combined with 10+ years in supply chain…",
+    "You have a customer-oriented and commercially minded approach, combined with strong analytical and conceptual thinking.",
+    "You embrace experimentation, iterative development and continuous learning while maintaining a strong focus on tangible business results.",
+    "Your collaborative working style, communication skills and ability to influence across organisational boundaries enable you to build alignment and drive change…",
+    "Our competitiveness is built on skilled and committed people, responsible operations and strong businesses."
+   ],
+   "nice_to_have": [],
+   "seniority": "",
+   "years_experience": "",
+   "languages": [],
+   "education": "Master's",
+   "skills_matched": [
+    "business development"
+   ],
+   "personal_matched": [
+    "communication"
+   ],
+   "score": 49,
+   "reasons": [
+    "Title matches “development”",
+    "Seniority: not stated",
+    "Professional skills 1/54: business development",
+    "Personal skills 1/10: communication",
+    "CV text similarity 21%",
+    "Keywords: AI",
+    "Location: Espoo",
+    "Company rated B: +3"
+   ],
+   "deadline_source": "board",
+   "first_seen": "2026-12-31",
+   "is_new": true,
+   "key": "workday:Metsä Group:R0006921"
   },
   {
    "company": "Siemens Energy",
