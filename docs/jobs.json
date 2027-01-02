@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2027-01-01T13:26+00:00",
-  "total_matches": 202,
-  "new_matches": 35,
+  "generated": "2027-01-02T11:57+00:00",
+  "total_matches": 200,
+  "new_matches": 33,
   "companies": [
    {
     "company": "Fortum",
@@ -56,7 +56,7 @@
     "company": "Wärtsilä",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 4,
     "error": "",
     "source": "https://careers.wartsila.com",
     "careers_url": "https://www.wartsila.com/careers",
@@ -152,7 +152,7 @@
     "company": "RWE Supply & Trading",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 4,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -260,7 +260,7 @@
     "company": "RWE",
     "ats": "successfactors",
     "ok": true,
-    "count": 3,
+    "count": 4,
     "error": "",
     "source": "https://jobs.rwe.com",
     "careers_url": "https://jobs.rwe.com",
@@ -692,7 +692,7 @@
     "company": "Nordea",
     "ats": "successfactors",
     "ok": true,
-    "count": 4,
+    "count": 3,
     "error": "",
     "source": "https://careers.nordea.com",
     "careers_url": "https://careers.nordea.com",
@@ -860,7 +860,7 @@
     "company": "Siemens Energy",
     "ats": "avature",
     "ok": true,
-    "count": 228,
+    "count": 225,
     "error": "",
     "source": "https://jobs.siemens-energy.com/en_US/jobs/Jobs",
     "careers_url": "https://jobs.siemens-energy.com/",
@@ -1403,7 +1403,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-29",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309875"
   },
   {
@@ -4946,7 +4946,7 @@
    ],
    "deadline_source": "",
    "first_seen": "2026-12-29",
-   "is_new": true,
+   "is_new": false,
    "key": "avature:Siemens Energy:309876"
   },
   {
@@ -5406,69 +5406,6 @@
    "first_seen": "2026-12-10",
    "is_new": false,
    "key": "avature:Siemens Energy:308000"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "305625",
-   "title": "Lead Commercial Claim Manager",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Lead-Commercial-Claim-Manager/305625",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-26",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "We are looking for a Lead Contract and Claim Manager to establish and lead this critical capability within our Project Management Finance organization. You will establish and lead a team of Contract and Claim Managers supporting our portfolio of complex high-voltage substation and infrastructure projects.",
-   "responsibilities": [
-    "Lead and develop the Contract and Claim Management team, setting priorities across the project portfolio, and drive the early…",
-    "Strengthen subcontracting strategies through early flow-down, clear scopes, risk allocation, measurable performance, and effective change…",
-    "Partner with Site Management and Engineering to strengthen quantity, progress, and performance management. Lead significant customer…",
-    "Guide the evaluation and defense of claims asserted against the business by customers, subcontractors, and suppliers. Support complex…"
-   ],
-   "criteria": [
-    "Degree in Business, Finance, Engineering, Construction Management, Commercial Management, or a related field; relevant professional qualifications are a plus.",
-    "5+ years of experience in commercial, contract, claim, or cost management within construction, EPC, or infrastructure projects.",
-    "Demonstrated experience leading professionals or specialist teams in complex project environments.",
-    "Strong experience with construction and engineering contracts and subcontracts, including contractual entitlement, notices, risk allocation, variations, and…",
-    "Hands-on understanding of quantity verification, progress measurement, and valuation of changes in a construction project environment, with proven experience…",
-    "Experience with quantum and delay analysis and assessing cost and schedule impacts, alongside a strong commercial understanding of project cost, forecast…"
-   ],
-   "nice_to_have": [],
-   "seniority": "lead",
-   "years_experience": "5+ years",
-   "languages": [],
-   "education": "Degree",
-   "skills_matched": [
-    "energy transition",
-    "project portfolio",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [
-    "leadership",
-    "communication"
-   ],
-   "score": 87,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: lead ✓",
-    "Professional skills 4/54: energy transition, project portfolio, energy, electricity",
-    "Personal skills 2/10: leadership, communication",
-    "CV text similarity 26%",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-11-11",
-   "is_new": false,
-   "key": "avature:Siemens Energy:305625"
   },
   {
    "company": "Siemens Energy",
@@ -9776,69 +9713,6 @@
    "first_seen": "2026-11-02",
    "is_new": false,
    "key": "smartrecruiters:Statkraft:744000153729979"
-  },
-  {
-   "company": "Siemens Energy",
-   "ats": "avature",
-   "job_id": "302471",
-   "title": "Commercial Sales Manager",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Commercial-Sales-Manager/302471",
-   "location": "",
-   "department": "",
-   "posted": "2026-09-08",
-   "workplace": "",
-   "employment_type": "",
-   "salary": "",
-   "deadline": "",
-   "rating": "A",
-   "segment": "oem",
-   "segments_secondary": [
-    "others"
-   ],
-   "summary": "In this finance role, as a Commercial Sales Manager, you will work on interesting and challenging opportunities in a highly motivated, cross functional team. You will be managing all commercial and financial aspects throughout the whole sales and bid process and be responsible to produce complex bids from a commercial…",
-   "responsibilities": [
-    "Country: United States",
-    "State/Province/County: Texas",
-    "City: Houston",
-    "State/Province/County: North Carolina"
-   ],
-   "criteria": [
-    "BS/BA degree or in higher finance, business administration or related field, or equivalent work experience required.",
-    "5+ years of experience working in commercial sales or commercial project management role.",
-    "Experience within contract negotiations, commercial project management and financial project controlling, or cost estimations.",
-    "Strong writing, presentation & meeting facilitation skills. Excellent communications skills; able to clearly and concisely express information & requirements…",
-    "Strong analytical and problem-solving skills.",
-    "Resilience and positive attitude when working under pressure, due to multiple bid assignments with varying degrees of complexity and deadlines."
-   ],
-   "nice_to_have": [
-    "Experience with EPC Projects and/or Data Centers is a plus."
-   ],
-   "seniority": "senior",
-   "years_experience": "5+ years",
-   "languages": [],
-   "education": "Bachelor's (or equivalent)",
-   "skills_matched": [
-    "strategy",
-    "risk management",
-    "energy",
-    "electricity"
-   ],
-   "personal_matched": [],
-   "score": 70,
-   "reasons": [
-    "Title matches “commercial”",
-    "Seniority: senior ✓",
-    "Professional skills 4/54: strategy, risk management, energy, electricity",
-    "Personal skills 0/10",
-    "CV text similarity 24%",
-    "Keywords: international",
-    "Location: not stated",
-    "Company rated A: +6"
-   ],
-   "deadline_source": "",
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "key": "avature:Siemens Energy:302471"
   },
   {
    "company": "Siemens Energy",
